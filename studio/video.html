@@ -1,0 +1,10 @@
+<html><head><style>body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+const v = new URLSearchParams(location.search).get('v');
+const mod = await import(`./scenes/${v}.js`);
+const caps = await (await fetch(`timing/${mod.CAPS}_caps.json`)).json();
+const cfg = await mod.config(caps);
+const E = await import(mod.ENGINE || './engine.js');
+try { await E.setup(cfg); } catch (e) { window.err = String(e) + e.stack; }
+</script></body></html>

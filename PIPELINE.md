@@ -1,0 +1,61 @@
+# Ancient Skies autopost pipeline
+
+Matthew only does two things: **picks/approves** and **records voice**. Everything else runs here.
+
+## The weekly loop
+1. **Ideas (scheduled task)**
+   - Mon–Fri around noon CT: 5–10 Short ideas built on trends, holidays and big space news.
+   - Mon + Fri: also 3–5 long-form ideas.
+   - Each idea is tagged **NEWS – same day** or **EVERGREEN – schedule ahead**.
+2. **Matthew picks** ideas in that chat.
+3. **Scripts**: written in his tone (laid-back, curious, never know-it-all).
+   - Shorts use the short-form-script skill; long-form uses the ancient-skies-script skill.
+   - Every script comes with a read-aloud .txt.
+4. **Matthew records** and sends the voiceover.
+5. **Build**:
+   - Clean the audio: cut flubs and his spoken notes; pauses 0.5–1 s; never clip word ends (studio/audio/*).
+   - Make the scene (studio/, three.js engine), send stills, render, and send the video for approval.
+   - **Quality stop**: nothing goes in the queue until he says it's approved.
+6. **Queue**: on approval, commit `queue/approved/<YYYY-MM-DD>-<slug>/` with `meta.json` (+ `video.mp4` for Shorts). For long-form, upload the mp4 as a GitHub Release asset (≤2 GB) and reference it in `release_asset`.
+7. **Post**: `.github/workflows/upload.yml` runs hourly and on every approval push.
+   - Posts at `post_at` to YouTube + Facebook + Instagram, records the IDs in `uploaded.json`, then moves the folder to `queue/posted/`.
+
+## Schedule rules
+- Everything posts Monday–Friday, between 11 AM and 6 PM CT.
+- Shorts: 1–2 per day (default slots 12:00 and 17:00 CT). Evergreen Shorts go into future days.
+- Big hard-hitting news is the exception: post it the same day, at the next open slot once approved.
+- Long-form: at most one per day, preferably every other day so they're spaced out (default 15:00 CT).
+- Check queue/approved/ for what's already booked before picking a time.
+
+## meta.json
+```json
+{
+  "kind": "short",
+  "post_at": "2026-12-08T18:00:00Z",
+  "title": "…",
+  "description": "… (long, ~500 chars; long-form adds website + Audible links)",
+  "tags": ["space", "astronomy"],
+  "reel_caption": "… #space #astronomy",
+  "platforms": ["youtube", "facebook", "instagram"],
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg"
+}
+```
+
+For long-form, replace `"video"` with:
+
+```json
+"release_asset": {"tag": "long-2026-12-08-slug", "name": "video.mp4"}
+```
+
+## Toolkit
+- `studio/engine16.js`: 16:9 long-form engine.
+- `studio/engine.js`: 9:16 Shorts engine.
+- `studio/render.py`: Playwright frame renderer (WIDE=1 for 16:9).
+- `studio/scenes/`: past scenes to reuse.
+- `studio/assets/`: NASA 3D models.
+- `studio/tex/`: planet textures.
+- `studio/audio/`: voiceover cleanup, clip spacing and the music bed (from The Real Sounds of Space).
+- `tools/upload.py`: the poster.
+- `tools/check_connections.py`: read-only check of every connection.
+- `tools/connect_youtube.py`: one-time YouTube sign-in through a GitHub issue.
