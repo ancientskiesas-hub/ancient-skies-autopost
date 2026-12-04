@@ -55,9 +55,28 @@ def video_path(folder, spec):
     """Shorts sit in the folder; long-form videos are downloaded from their GitHub Release."""
     if spec.get("video") and (folder / spec["video"]).exists():
         return folder / spec["video"]
+    pb = spec.get("parts_branch")
+    if pb:
+        # Big long-form files arrive as <100 MB pieces on their own branch (deleted after posting).
+        out = pathlib.Path("/tmp") / f"{folder.name}.mp4"
+        if not out.exists():
+            r = subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", pb], capture_output=True, text=True)
+            if r.returncode:
+                raise RuntimeError(f"couldn't fetch {pb}: {r.stderr[:300]}")
+            names = sorted(subprocess.run(["git", "ls-tree", "--name-only", "FETCH_HEAD", "parts/"],
+                                          capture_output=True, text=True).stdout.split())
+            with open(out, "wb") as w:
+                for n in names:
+                    w.write(subprocess.run(["git", "show", f"FETCH_HEAD:{n}"], capture_output=True).stdout)
+            import hashlib
+            h = hashlib.sha256(out.read_bytes()).hexdigest()
+            if spec.get("sha256") and h != spec["sha256"]:
+                out.unlink()
+                raise RuntimeError("rebuilt video doesn't match its checksum")
+        return out
     ra = spec.get("release_asset")
     if not ra:
-        raise RuntimeError("no video file and no release_asset in meta.json")
+        raise RuntimeError("no video file, parts_branch or release_asset in meta.json")
     out = pathlib.Path("/tmp") / f"{folder.name}-{ra['name']}"
     if not out.exists():
         r = subprocess.run(["gh", "release", "download", ra["tag"], "--repo", REPO, "--pattern", ra["name"],
@@ -242,6 +261,8 @@ def main():
             save(f"{folder.name} {name}")
         if all(n in done for n in wanted):
             POSTED.mkdir(parents=True, exist_ok=True)
+            if spec.get("parts_branch"):
+                git("push", "-q", "origin", "--delete", spec["parts_branch"])  # free the space
             for big in folder.glob("*.mp4"):
                 big.unlink()  # keep the repo small once it's posted
             shutil.move(str(folder), str(POSTED / folder.name))

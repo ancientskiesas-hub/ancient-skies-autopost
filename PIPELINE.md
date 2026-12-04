@@ -17,7 +17,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
    - Make the scene (studio/, three.js engine), send stills, render, and send the video for approval.
    - **Quality stop**: nothing goes in the queue until he says it's approved.
 6. **Thumbnails**: once a batch is approved, Claude sends all its ChatGPT thumbnail prompts in one message. Matthew makes them in ChatGPT and sends the images back; each becomes `thumbnail.jpg` in its video's folder.
-7. **Queue**: on approval, commit `queue/approved/<YYYY-MM-DD>-<slug>/` with `meta.json` (+ `video.mp4` for Shorts). For long-form, upload the mp4 as a GitHub Release asset (≤2 GB) and reference it in `release_asset`.
+7. **Queue**: on approval, commit `queue/approved/<YYYY-MM-DD>-<slug>/` with `meta.json` (+ `video.mp4` for Shorts). For long-form, push the video as 95 MB pieces (`split -b 95M -d -a 2 video.mp4 parts/part`) on its own branch `media/<slug>`, a few pieces per push. Then set `parts_branch` and `sha256` in meta.json. The uploader rebuilds the video, checks it, and deletes the branch after posting. Claude sessions can't create GitHub Releases.
 8. **Post**: `.github/workflows/upload.yml` runs hourly and on every approval push.
    - Posts at `post_at` to YouTube + Facebook + Instagram, records the IDs in `uploaded.json`, then moves the folder to `queue/posted/`.
 
@@ -57,7 +57,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 For long-form, replace `"video"` with:
 
 ```json
-"release_asset": {"tag": "long-2026-12-08-slug", "name": "video.mp4"}
+"parts_branch": "media/slug", "sha256": "<sha256 of the full mp4>"
 ```
 
 ## Toolkit
