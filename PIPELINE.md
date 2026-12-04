@@ -35,7 +35,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
   - Shorts: built in Blender, rendered with the browser renderer (studio/render.py), as Matthew chose on Nov 12, 2026.
   - Long-form: rendered in Blender for the highest quality. If a full Blender render would take too long, ask him before using the browser renderer instead.
 - Never fall back to a simpler 2D/flat or low-detail pipeline without asking him first.
-- Quality bar: every scene must look at least as good as the What If Shorts #14–#18 quality pass and "The Real Sounds of Space". Before rendering, compare your stills against that bar. If a shot looks flat, plasticky, low-poly or empty, fix it before sending stills. Sending him weak stills is worse than taking longer.
+- Quality bar: every scene must look at least as good as the What If Shorts #14–#18 quality pass and "The Real Sounds of Space". Real example frames from "The Real Sounds of Space" are in `studio/reference/`: open them and compare your stills side by side before sending anything (lighting, detail, labels, caption size and position, logo placement). If a shot looks flat, plasticky, low-poly or empty, fix it before sending stills. Sending him weak stills is worse than taking longer.
 
 **Visuals**
 - Keep his original Ancient Skies style (the ZackDFilms look was scrapped). Use the established studio pipeline in this repo; never switch to a different pipeline (e.g. a 2D/Python compositor) without asking him first.
