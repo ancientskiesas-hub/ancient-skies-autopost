@@ -19,7 +19,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
    - **Quality stop**: nothing goes in the queue until he says it's approved.
 6. **Thumbnails**: once a batch is approved, Claude sends all its ChatGPT thumbnail prompts in one message. Matthew makes them in ChatGPT and sends the images back; each becomes `thumbnail.jpg` in its video's folder.
 7. **Queue**: on approval, commit `queue/approved/<YYYY-MM-DD>-<slug>/` with `meta.json` (+ `video.mp4` for Shorts). For long-form, push the video as 95 MB pieces (`split -b 95M -d -a 2 video.mp4 parts/part`) on its own branch `media/<slug>`, a few pieces per push. Then set `parts_branch` and `sha256` in meta.json. The uploader rebuilds the video, checks it, and deletes the branch after posting. Claude sessions can't create GitHub Releases.
-8. **Post**: `.github/workflows/upload.yml` runs hourly and on every approval push.
+8. **Post**: `.github/workflows/upload.yml` starts on every approval push, then waits for each video's `post_at` itself (`tools/upload_loop.py`), handing over to a fresh run before GitHub's 6-hour limit. A half-hourly schedule restarts it if the chain ever stops.
    - Posts at `post_at` to YouTube + Facebook + Instagram, records the IDs in `uploaded.json`, then moves the folder to `queue/posted/`.
 
 ## Video defaults (apply to EVERY video unless Matthew says otherwise)

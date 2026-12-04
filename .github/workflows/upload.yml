@@ -1,4 +1,6 @@
 # Posts approved videos (queue/approved/*) to YouTube, Facebook and Instagram when they're due.
+# Each run waits for the next due video itself (tools/upload_loop.py) and hands over to a
+# fresh run before the 6-hour limit, because GitHub's schedule alone skips runs for hours.
 name: Upload approved videos
 
 on:
@@ -6,7 +8,7 @@ on:
     branches: [main]
     paths: ["queue/approved/**/meta.json"]
   schedule:
-    - cron: "7 * * * *"   # hourly check for anything that's now due
+    - cron: "7,37 * * * *"   # backup only: restarts the waiting chain if it ever stops
   workflow_dispatch:
 
 concurrency:
@@ -15,11 +17,12 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write   # lets a run start the next one when it nears its time limit
 
 jobs:
   upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,4 +39,4 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python tools/upload.py
+        run: python tools/upload_loop.py
