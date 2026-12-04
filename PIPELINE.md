@@ -16,8 +16,9 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
    - Clean the audio: cut flubs and his spoken notes; pauses 0.5–1 s; never clip word ends (studio/audio/*).
    - Make the scene (studio/, three.js engine), send stills, render, and send the video for approval.
    - **Quality stop**: nothing goes in the queue until he says it's approved.
-6. **Queue**: on approval, commit `queue/approved/<YYYY-MM-DD>-<slug>/` with `meta.json` (+ `video.mp4` for Shorts). For long-form, upload the mp4 as a GitHub Release asset (≤2 GB) and reference it in `release_asset`.
-7. **Post**: `.github/workflows/upload.yml` runs hourly and on every approval push.
+6. **Thumbnails**: once a batch is approved, Claude sends all its ChatGPT thumbnail prompts in one message. Matthew makes them in ChatGPT and sends the images back; each becomes `thumbnail.jpg` in its video's folder.
+7. **Queue**: on approval, commit `queue/approved/<YYYY-MM-DD>-<slug>/` with `meta.json` (+ `video.mp4` for Shorts). For long-form, upload the mp4 as a GitHub Release asset (≤2 GB) and reference it in `release_asset`.
+8. **Post**: `.github/workflows/upload.yml` runs hourly and on every approval push.
    - Posts at `post_at` to YouTube + Facebook + Instagram, records the IDs in `uploaded.json`, then moves the folder to `queue/posted/`.
 
 ## Schedule rules
