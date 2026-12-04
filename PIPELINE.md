@@ -22,6 +22,38 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 8. **Post**: `.github/workflows/upload.yml` runs hourly and on every approval push.
    - Posts at `post_at` to YouTube + Facebook + Instagram, records the IDs in `uploaded.json`, then moves the folder to `queue/posted/`.
 
+## Video defaults (apply to EVERY video unless Matthew says otherwise)
+**Script**
+- Hook grabs attention in the first second but is strictly true: no clickbait. It sounds human (no AI-ish phrasing), makes a promise the script pays off, and never confuses anyone. No flat label-style openers.
+- Laid-back, curious tone, like talking with a friend; never know-it-all.
+- Advertiser-friendly and politically neutral. Avoid baby/pregnant/birth framing ("young star", not "baby star").
+- Every script comes with a plain read-aloud .txt (only the words he says).
+
+**Visuals**
+- Keep his original Ancient Skies style (the ZackDFilms look was scrapped). Use the established studio pipeline in this repo; never switch to a different pipeline (e.g. a 2D/Python compositor) without asking him first.
+- "High high quality" by default: surface detail (normal/bump relief), sharp high-res textures, realistic reflections on metal/glass/visors, sparkle and atmosphere/fog where it fits, detailed models, smooth edges.
+- Use real NASA 3D models (NASA 3D Resources on GitHub) whenever one exists; otherwise code a detailed, high-quality model, never low-poly.
+- Pick the camera angle that makes the shot best: the object's own POV, a first-person ground view when that's the golden shot, or another angle when it's stronger. Nothing floats: plant models on the ground.
+- Real photos whenever the script says what something really looks like, with a small credit and a slow push-in (see Real images rule). Never present an AI-made image as real.
+- People in scenes: every figure unique (different shirt colours, hairstyles, hair colours), realistic movement (actually walking, not static), no facial hair on figures with female hair. Reuse his rigged astronaut ("astronaut" by Antropik) for spacesuits and the PS1-style character (vinrax, plus the female version) for casual clothes; ask him to attach them if they're not in studio/assets.
+- If a better source asset is needed (e.g. a higher-res texture) and it can't be fetched, ask him to download/attach it.
+
+**On-screen text**
+- Captions a bit smaller and never cut off by the screen edges. In 16:9 videos, captions sit centered, not tucked in a bottom corner.
+- Follow card: a Follow button only (no Subscribe), text "Follow for more space videos", appears at exactly 5 seconds, confetti burst when Follow is clicked, never covers text or anything important.
+
+**Audio**
+- Ancient Skies music bed under every voiceover (studio/audio/add_music.py), faded out around real sound clips.
+- Use sound effects where they fit (his Matty Sound Effects pack: TechKeyFi pack, Incorrect, Fahh meme, Correct ding, caption whoosh); ask him to attach the pack if it isn't in the repo.
+- Voice cleanup: follow his spoken notes, pauses 0.5–1 s, never clip word endings.
+
+**Review and delivery**
+- Send stills before the full render, then the finished video for his approval. Nothing is queued without his OK.
+- Big files too large for chat: if his PC is connected, also deliver to Videos\Ancient Skies Renders, split into pieces under 400 MB plus a JOIN-FULL-VIDEO.bat.
+- Packaging with every video: YouTube title, long description (~500 characters) and hashtags, Facebook/Instagram Reels caption and hashtags (no TikTok). Long-form descriptions always include "My website: https://www.ancientskies.org/" and the Audible link https://amzn.to/4r41CtB with the current deal (3 months at $0.99/mo + $20 bonus, renews at $8.99/mo, ends Dec 28, 2026). Shorts never mention Audible.
+- Thumbnails: batch of ChatGPT prompts after approval (see the loop above).
+- Never use his last name anywhere. Never mention Grand Theft Matty or Planet Multiverse.
+
 ## Real images rule
 - When the script says what something really looks like, show a real photo on screen, not just the model.
   - Examples: "this is what it looks like right now", "here's a real image of…", "this is the actual photo".
