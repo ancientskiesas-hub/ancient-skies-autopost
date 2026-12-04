@@ -20,5 +20,6 @@
     "youtube"
   ],
   "parts_branch": "media/real-sounds-of-space",
-  "sha256": "eaa0b923c528a0d071d516f96cd700f8655297fe7ad9b35b6fe1ee5779f77c5d"
+  "sha256": "eaa0b923c528a0d071d516f96cd700f8655297fe7ad9b35b6fe1ee5779f77c5d",
+  "thumbnail": "thumbnail.jpg"
 }
