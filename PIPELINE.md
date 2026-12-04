@@ -46,13 +46,16 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - People in scenes: every figure unique (different shirt colours, hairstyles, hair colours), realistic movement (actually walking, not static), no facial hair on figures with female hair. Reuse his rigged astronaut ("astronaut" by Antropik) for spacesuits and the PS1-style character (vinrax, plus the female version) for casual clothes; ask him to attach them if they're not in studio/assets.
 - If a better source asset is needed (e.g. a higher-res texture) and it can't be fetched, ask him to download/attach it.
 
+**Branding**
+- Logo: `studio/brand/logo_mark_transparent.png` (white glowing mark, transparent) for on-video use, and `studio/brand/logo_full_space_bg.jpg` (mark on the starry purple background) for cards and end screens. Use only these; never redraw or alter the logo.
+
 **On-screen text**
 - Captions a bit smaller and never cut off by the screen edges. In 16:9 videos, captions sit centered, not tucked in a bottom corner.
 - Follow card: a Follow button only (no Subscribe), text "Follow for more space videos", appears at exactly 5 seconds, confetti burst when Follow is clicked, never covers text or anything important.
 
 **Audio**
 - Ancient Skies music bed under every voiceover (studio/audio/add_music.py), faded out around real sound clips.
-- Use sound effects where they fit (his Matty Sound Effects pack: TechKeyFi pack, Incorrect, Fahh meme, Correct ding, caption whoosh); ask him to attach the pack if it isn't in the repo.
+- Use sound effects where they fit, from his Matty Sound Effects pack in `studio/sfx/`. `studio/sfx/index.json` lists every file plus suggested uses (caption pop-up whoosh, correct ding, incorrect, Fahh meme, cinematic hit, suspense, glitch and so on). Keep them subtle under the voice and don't overuse them.
 - Voice cleanup: follow his spoken notes, pauses 0.5–1 s, never clip word endings.
 
 **Review and delivery**
