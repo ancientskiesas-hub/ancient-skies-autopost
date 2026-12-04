@@ -13,7 +13,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
    - Every script comes with a read-aloud .txt.
 4. **Matthew records** and sends the voiceover.
 5. **Build**:
-   - Clean the audio: cut flubs and his spoken notes; pauses 0.5–1 s; never clip word ends (studio/audio/*).
+   - Clean the audio: cut flubs and his spoken notes; keep ad-libs; best full take of repeated lines; pauses max ~0.3 s; never clip word ends (studio/audio/*).
    - Always add the Ancient Skies music bed under the cleaned voice: `python studio/audio/add_music.py voice.wav final_audio.wav` (add `--clips clips.json` so the music fades out around real NASA sound clips). Use `final_audio.wav` as the video's audio track.
    - Make the scene (studio/, three.js engine), send stills, render, and send the video for approval.
    - **Quality stop**: nothing goes in the queue until he says it's approved.
@@ -56,7 +56,10 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 **Audio**
 - Ancient Skies music bed under every voiceover (studio/audio/add_music.py), faded out around real sound clips.
 - Use sound effects where they fit, from his Matty Sound Effects pack in `studio/sfx/`. `studio/sfx/index.json` lists every file plus suggested uses (caption pop-up whoosh, correct ding, incorrect, Fahh meme, cinematic hit, suspense, glitch and so on). Keep them subtle under the voice and don't overuse them.
-- Voice cleanup: follow his spoken notes, pauses 0.5–1 s, never clip word endings.
+- Voice cleanup: follow his spoken notes, never clip word endings.
+  - Pauses between lines (breaths, transitions) are at most ~0.3 s (Matthew, Dec 4, 2026): run `python studio/audio/max_pause.py in.wav out.wav map.json` on the cleaned voice, then retime words with `studio/audio/retime.py`.
+  - Keep his ad-libs unless he says in a voice note not to.
+  - When he repeats a line, keep the best, most complete take and cut every other take.
 
 **Review and delivery**
 - Send stills before the full render, then the finished video for his approval. Nothing is queued without his OK.
@@ -115,3 +118,23 @@ For long-form, replace `"video"` with:
 - `tools/upload.py`: the poster.
 - `tools/check_connections.py`: read-only check of every connection.
 - `tools/connect_youtube.py`: one-time YouTube sign-in through a GitHub issue.
+
+## Pending voiceovers (check on EVERY scheduled run)
+Every scheduled idea run must open with a short reminder listing any picked scripts below whose voiceover hasn't come in yet (long-form and Shorts), including on Mondays and Fridays, until each one is submitted. When a voiceover arrives, move it to "Received". Keep this list current.
+
+Scripts sent Dec 4, 2026 (all in the Dec 4 idea chat):
+- Long-form, waiting for voiceover:
+  - The Star of Bethlehem: What Astronomers Think It Really Was
+  - The Milky Way's Sleeping Black Holes
+  - The Monsters at the Dawn of Time
+  - Titan: The Moon NASA Is Sending a Drone To
+- Shorts, waiting for voiceover:
+  - Gaia Found a Real Planet With Two Suns
+- Received (being built):
+  - The Closest Black Hole to Earth Just Changed
+  - NASA Is Sending a Drone to Titan
+  - The Closest Full Moon Since 2018 Is on Christmas Eve
+  - The Most Distant Quasar Ever Found
+  - The Heaviest Star Black Hole in Our Galaxy Was Asleep
+  - The Best Meteor Shower of 2026 Comes From a Rock, Not a Comet
+  - The Shortest Day of the Year Isn't the Coldest. Here's Why

@@ -388,8 +388,84 @@ def cake():
     export(os.path.join(OUT, "cake.glb"))
 
 
+def gaia():
+    """ESA Gaia: 10 m deployable sunshield (12 panels), gold-MLI service module, faceted thermal tent, antenna."""
+    reset()
+    B = Builder()
+    gold = mat("gaia_gold_mli", (0.86, 0.62, 0.22), 0.28, metal=0.95)
+    gold2 = mat("gaia_gold_mli_dark", (0.66, 0.44, 0.14), 0.36, metal=0.9)
+    silver = mat("gaia_silver_mli", (0.78, 0.8, 0.84), 0.22, metal=0.95)
+    frame = mat("gaia_frame", (0.16, 0.17, 0.19), 0.45, metal=0.6)
+    tent = mat("gaia_tent", (0.05, 0.055, 0.065), 0.55, metal=0.2)
+    cell = mat("gaia_solar_cell", (0.04, 0.07, 0.2), 0.18, metal=0.6)
+    cellgrid = mat("gaia_cell_grid", (0.55, 0.57, 0.6), 0.3, metal=0.9)
+    white = mat("gaia_white", (0.85, 0.86, 0.88), 0.45)
+    glass = mat("gaia_mirror", (0.9, 0.92, 0.95), 0.05, metal=1.0)
+    R0, R1, N = 1.75, 5.0, 12
+    # sunshield: 12 trapezoid panels, slightly cupped, silver top / solar cells underneath near centre
+    for i in range(N):
+        a0, a1 = i / N * math.tau + 0.01, (i + 1) / N * math.tau - 0.01
+        P = lambda a, r, z: (math.cos(a) * r, math.sin(a) * r, z)
+        zr = lambda r: -0.02 * (r - R0)
+        top = [P(a0, R0, 0.02), P(a1, R0, 0.02), P(a1, R1, zr(R1) + 0.02), P(a0, R1, zr(R1) + 0.02)]
+        B.poly(silver, (top, [(0, 1, 2, 3)]))
+        bot = [P(a0, R0, -0.02), P(a0, R1, zr(R1) - 0.02), P(a1, R1, zr(R1) - 0.02), P(a1, R0, -0.02)]
+        B.poly(frame, (bot, [(0, 1, 2, 3)]))
+        # quilted MLI seams on the top
+        for k in range(1, 5):
+            r = R0 + (R1 - R0) * k / 5
+            B.box(frame, P((a0 + a1) / 2, r, zr(r) + 0.035), (0.03, 2 * r * math.sin((a1 - a0) / 2) * 0.98, 0.012), rot_z=(a0 + a1) / 2)
+        # radial ribs (frame) between panels
+        am = a1 + 0.01
+        for s in range(10):
+            r = R0 + (R1 - R0) * (s + 0.5) / 10
+            B.box(frame, P(am, r, zr(r)), ((R1 - R0) / 10 + 0.01, 0.07, 0.07), rot_z=am)
+        # solar cells on the underside (inner ring) with grid lines
+        rc0, rc1 = R0 + 0.05, R0 + 1.5
+        cp = [P(a0 + 0.03, rc0, -0.035), P(a0 + 0.03, rc1, zr(rc1) - 0.035), P(a1 - 0.03, rc1, zr(rc1) - 0.035), P(a1 - 0.03, rc0, -0.035)]
+        B.poly(cell, (cp, [(0, 1, 2, 3)]))
+        for k in range(1, 6):
+            r = rc0 + (rc1 - rc0) * k / 6
+            B.box(cellgrid, P((a0 + a1) / 2, r, zr(r) - 0.04), (0.012, 2 * r * math.sin((a1 - a0) / 2 - 0.03), 0.006), rot_z=(a0 + a1) / 2)
+    B.torus(frame, (0, 0, 0), R1, 0.05, 192, 8)
+    B.torus(frame, (0, 0, 0), R0, 0.06, 96, 8)
+    # service module: 12-sided gold MLI prism with panel seams
+    hs = 1.3
+    B.cyl(gold, (0, 0, hs / 2 + 0.02), R0 * 0.98, hs, seg=12, smooth=False)
+    for i in range(12):
+        a = (i + 0.5) / 12 * math.tau
+        B.box(gold2, (math.cos(a) * R0 * 0.985, math.sin(a) * R0 * 0.985, hs / 2 + 0.02), (0.05, 0.05, hs), rot_z=a)
+        for z in (0.35, 0.75, 1.15):
+            B.box(gold2, (math.cos(a + math.pi / 12) * R0 * 0.955, math.sin(a + math.pi / 12) * R0 * 0.955, z), (0.03, 0.85, 0.02), rot_z=a + math.pi / 12)
+    B.cyl(white, (0, 0, hs + 0.06), R0 * 0.99, 0.08, seg=12, smooth=False)
+    # payload module thermal tent: faceted frustum + dome cap
+    B.cyl(tent, (0, 0, hs + 0.1 + 1.1), R0 * 0.94, 2.2, seg=24, r2=R0 * 0.7, smooth=False)
+    for i in range(24):
+        a = i / 24 * math.tau
+        r = R0 * 0.82
+        B.box(frame, (math.cos(a) * r, math.sin(a) * r, hs + 1.2), (0.03, 0.03, 2.25), rot=Matrix.Rotation(a, 4, "Z") @ Matrix.Rotation(-0.105, 4, "Y"))
+    B.sphere(tent, (0, 0, hs + 2.2), R0 * 0.7, seg=24, rings=12, scale=(1, 1, 0.35))
+    for z in (hs + 0.4, hs + 1.2, hs + 1.95):
+        rr = R0 * 0.94 - (z - hs - 0.1) / 2.2 * R0 * 0.24
+        B.torus(frame, (0, 0, z), rr + 0.01, 0.025, 96, 6)
+    # two telescope apertures (glinting mirror slots)
+    for a in (0.6, 0.6 + math.radians(106.5)):
+        B.box(glass, (math.cos(a) * R0 * 0.8, math.sin(a) * R0 * 0.8, hs + 1.35), (0.05, 0.7, 0.32), rot_z=a)
+        B.box(frame, (math.cos(a) * R0 * 0.81, math.sin(a) * R0 * 0.81, hs + 1.35), (0.06, 0.8, 0.42), rot_z=a)
+    # phased-array antenna and thrusters under the shield
+    B.cyl(white, (0, 0, -0.25), 0.9, 0.18, seg=48)
+    for i in range(14):
+        a = i / 14 * math.tau
+        B.box(cellgrid, (math.cos(a) * 0.55, math.sin(a) * 0.55, -0.35), (0.12, 0.12, 0.02), rot_z=a)
+    for i in range(6):
+        a = i / 6 * math.tau + 0.3
+        B.cyl(frame, (math.cos(a) * 1.4, math.sin(a) * 1.4, hs * 0.5), 0.07, 0.25, 12, rot=Matrix.Rotation(math.pi / 2, 4, "Y") @ Matrix.Rotation(a, 4, "X"), r2=0.12)
+    B.finish()
+    export(os.path.join(OUT, "gaia.glb"))
+
+
 if __name__ == "__main__":
-    for name, fn in [("neighborhood", neighborhood), ("ladder_house", ladder_house), ("candy", candy), ("chamber", chamber), ("cake", cake)]:
+    for name, fn in [("neighborhood", neighborhood), ("ladder_house", ladder_house), ("candy", candy), ("chamber", chamber), ("cake", cake), ("gaia", gaia)]:
         if not ONLY or name in ONLY:
             MATS.clear()
             fn()
