@@ -1,0 +1,36 @@
+# Downloads space-agency images/sounds (NASA, ESA, Webb, Hubble...) for the video pipeline.
+# Push requests/<id>.json; results land in media/fetched/<id>/ about a minute later.
+name: Fetch media
+
+on:
+  push:
+    branches: [main]
+    paths: ["requests/*.json"]
+  workflow_dispatch:
+
+concurrency:
+  group: fetch-media
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python tools/fetch_media.py
+      - name: Save results
+        run: |
+          git config user.name "ancient-skies-fetcher"
+          git config user.email "fetcher@users.noreply.github.com"
+          git add -A media requests
+          git diff --cached --quiet && exit 0
+          git commit -m "Fetched media"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done

@@ -29,8 +29,8 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Show a small credit on screen while the photo is up (e.g. "Image: NASA/JPL-Caltech").
 - Give each photo a slow push-in so the shot stays alive.
 - The shell can't reach NASA or ESA.
-  - Fetch images through the built-in browser on Matthew's PC (download to Downloads, then stage).
-  - If that's not possible, ask him to download the exact image and give him the link.
+  - Use the repo's media fetcher (works from any session): push `requests/<id>.json` containing `{"urls": [...]}` and/or `{"nasa_search": "Dimorphos", "count": 5}`. About a minute later, `git pull`; the files plus an index.json (titles, credits, source pages) are in `media/fetched/<id>/`. Only NASA, ESA, Webb/Hubble, JPL and similar space-agency sites are allowed. Delete the folder once the video is done.
+  - If that fails, use the built-in browser on Matthew's PC, or ask him to download the exact image and give him the link.
 - Never invent or AI-generate an image and present it as real.
 
 ## Schedule rules
