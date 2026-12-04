@@ -21,6 +21,17 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 8. **Post**: `.github/workflows/upload.yml` runs hourly and on every approval push.
    - Posts at `post_at` to YouTube + Facebook + Instagram, records the IDs in `uploaded.json`, then moves the folder to `queue/posted/`.
 
+## Real images rule
+- When the script says what something really looks like, show a real photo on screen, not just the model.
+  - Examples: "this is what it looks like right now", "here's a real image of…", "this is the actual photo".
+- Use real NASA, ESA, JWST, Hubble or observatory images that are free to use.
+- Show a small credit on screen while the photo is up (e.g. "Image: NASA/JPL-Caltech").
+- Give each photo a slow push-in so the shot stays alive.
+- The shell can't reach NASA or ESA.
+  - Fetch images through the built-in browser on Matthew's PC (download to Downloads, then stage).
+  - If that's not possible, ask him to download the exact image and give him the link.
+- Never invent or AI-generate an image and present it as real.
+
 ## Schedule rules
 - Everything posts Monday–Friday, between 11 AM and 6 PM CT.
 - Shorts: 1–2 per day (default slots 12:00 and 17:00 CT). Evergreen Shorts go into future days.
