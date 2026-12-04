@@ -14,6 +14,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 4. **Matthew records** and sends the voiceover.
 5. **Build**:
    - Clean the audio: cut flubs and his spoken notes; pauses 0.5–1 s; never clip word ends (studio/audio/*).
+   - Always add the Ancient Skies music bed under the cleaned voice: `python studio/audio/add_music.py voice.wav final_audio.wav` (add `--clips clips.json` so the music fades out around real NASA sound clips). Use `final_audio.wav` as the video's audio track.
    - Make the scene (studio/, three.js engine), send stills, render, and send the video for approval.
    - **Quality stop**: nothing goes in the queue until he says it's approved.
 6. **Thumbnails**: once a batch is approved, Claude sends all its ChatGPT thumbnail prompts in one message. Matthew makes them in ChatGPT and sends the images back; each becomes `thumbnail.jpg` in its video's folder.
