@@ -22,6 +22,7 @@ while true; do
     --window-position=0,0 --window-size="$WIDTH,$HEIGHT" --autoplay-policy=no-user-gesture-required \
     --user-data-dir="/tmp/chrome-$NAME" --disable-features=Translate,MediaRouter --hide-scrollbars \
     --disable-background-timer-throttling --disable-renderer-backgrounding --force-device-scale-factor=1 \
+    --ignore-gpu-blocklist --enable-unsafe-swiftshader --use-angle=swiftshader --enable-webgl \
     "$URL" >/dev/null 2>&1 & CPID=$!
   sleep 20   # let the page, videos and music load before going live
 
@@ -30,7 +31,7 @@ while true; do
     ffmpeg -hide_banner -loglevel error -nostdin \
       -thread_queue_size 1024 -f x11grab -framerate "$FPS" -video_size "${WIDTH}x${HEIGHT}" -draw_mouse 0 -i "$DISPLAY.0" \
       -thread_queue_size 1024 -f pulse -i out.monitor \
-      -c:v libx264 -preset veryfast -profile:v high -level 4.1 -r "$FPS" -b:v "$VBITRATE" -maxrate "$VBITRATE" -bufsize "$VBITRATE" \
+      -c:v libx264 -preset "${PRESET:-veryfast}" -profile:v high -level 4.1 -r "$FPS" -b:v "$VBITRATE" -maxrate "$VBITRATE" -bufsize "$VBITRATE" \
       -pix_fmt yuv420p -g $((FPS*2)) -keyint_min $((FPS*2)) -sc_threshold 0 -x264-params "nal-hrd=cbr:force-cfr=1" \
       -c:a aac -b:a 128k -ar 48000 -ac 2 \
       -flvflags no_duration_filesize -f flv "rtmp://a.rtmp.youtube.com/live2/$KEY" 2>>"/tmp/stream-$NAME.err"
