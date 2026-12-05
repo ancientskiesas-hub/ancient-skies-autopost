@@ -9,7 +9,7 @@ Each approved video lives in queue/approved/<id>/ with a meta.json:
     "platforms": ["youtube", "facebook", "instagram"],
     "video": "video.mp4",                     # file in this folder (Shorts, under 100 MB)
     "release_asset": {"tag": "long-...", "name": "video.mp4"},   # big long-form files live in a GitHub Release
-    "thumbnail": "thumbnail.jpg"              # optional, YouTube only
+    "thumbnail": "thumbnail.jpg"              # optional: YouTube thumbnail, Facebook thumbnail, Instagram Reel cover
   }
 Progress is saved to uploaded.json after every platform, so nothing ever posts twice.
 When everything is done the folder moves to queue/posted/.
@@ -95,6 +95,31 @@ def yt_token():
     return r["access_token"]
 
 
+def yt_thumbnail(tok, vid, path):
+    """Set the custom thumbnail AFTER YouTube finishes processing the video.
+    A thumbnail set while the video is still processing is accepted (HTTP 200) but can be
+    replaced by YouTube's auto-picked frame when processing ends, which is what happened
+    to 'The Closest Black Hole' Short on Dec 4, 2026. So: wait, set it, then set it again."""
+    data = path.read_bytes()
+    def put():
+        r = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                          headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"}, data=data, timeout=120)
+        return r
+    for _ in range(40):  # up to ~10 minutes
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "processingDetails,status", "id": vid},
+                         headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+        items = r.json().get("items", []) if r.ok else []
+        st = items[0].get("processingDetails", {}).get("processingStatus") if items else None
+        if st in ("succeeded", "failed", "terminated"):
+            break
+        time.sleep(15)
+    r = put()
+    print(f"  thumbnail (after processing: {st}): {'set' if r.ok else 'not set (' + r.text[:200] + ')'}")
+    time.sleep(30)
+    r2 = put()  # second pass in case the first raced YouTube's own thumbnail step
+    print(f"  thumbnail re-applied: {'ok' if r2.ok else r2.text[:200]}")
+
+
 def post_youtube(folder, spec):
     tok = yt_token()
     status = {"privacyStatus": "public", "selfDeclaredMadeForKids": False}
@@ -140,10 +165,7 @@ def post_youtube(folder, spec):
     vid = v["id"]
     thumb = spec.get("thumbnail")
     if thumb and (folder / thumb).exists():
-        tr = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
-                           headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"},
-                           data=(folder / thumb).read_bytes(), timeout=120)
-        print(f"  thumbnail: {'set' if tr.ok else 'not set (' + tr.text[:150] + ')'}")
+        yt_thumbnail(tok, vid, folder / thumb)
     got = v.get("status", {})
     note = ""
     if got.get("privacyStatus") == "private" and not got.get("publishAt"):
@@ -162,7 +184,14 @@ def post_facebook(folder, spec):
         r = requests.post(f"{GRAPH_VIDEO}/{page}/videos", data={
             "description": cap, "title": spec["title"][:100], "access_token": token},
             files={"source": (path.name, f, "video/mp4")}, timeout=1800)
-    return check(r, "Facebook video").get("id")
+    fid = check(r, "Facebook video").get("id")
+    thumb = spec.get("thumbnail")
+    if fid and thumb and (folder / thumb).exists():
+        with open(folder / thumb, "rb") as t:
+            tr = requests.post(f"{GRAPH}/{fid}/thumbnails", data={"is_preferred": "true", "access_token": token},
+                               files={"source": ("thumbnail.jpg", t, "image/jpeg")}, timeout=120)
+        print(f"  facebook thumbnail: {'set' if tr.ok else 'not set (' + tr.text[:200] + ')'}")
+    return fid
 
 
 # ---------------- Instagram Reel (resumable upload, no public URL needed) ----------------
@@ -175,6 +204,16 @@ def ig_existing(caption, token, ig):
     return None
 
 
+def ig_cover(folder, spec):
+    """Reel cover = our thumbnail, served from the public repo (the folder is on main while it posts)."""
+    thumb = spec.get("thumbnail")
+    repo = os.environ.get("GITHUB_REPOSITORY", "ancientskiesas-hub/ancient-skies-autopost")
+    if thumb and (folder / thumb).exists():
+        rel = (folder / thumb).as_posix().split("queue/", 1)[-1]
+        return {"cover_url": f"https://raw.githubusercontent.com/{repo}/main/queue/{rel}"}
+    return {}
+
+
 def post_instagram(folder, spec):
     token, ig = os.environ["FB_PAGE_TOKEN"], os.environ["IG_USER_ID"]
     cap = spec["reel_caption"]
@@ -184,7 +223,7 @@ def post_instagram(folder, spec):
     path = video_path(folder, spec)
     c = check(requests.post(f"{GRAPH}/{ig}/media", data={
         "media_type": "REELS", "upload_type": "resumable", "caption": cap, "share_to_feed": "true",
-        "access_token": token}, timeout=60), "IG reel container")
+        "access_token": token, **ig_cover(folder, spec)}, timeout=60), "IG reel container")
     data = path.read_bytes()
     check(requests.post(f"https://rupload.facebook.com/ig-api-upload/v21.0/{c['id']}", data=data, timeout=900,
                         headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))}),
