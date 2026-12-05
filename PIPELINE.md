@@ -38,6 +38,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Quality bar: every scene must look at least as good as the What If Shorts #14–#18 quality pass and "The Real Sounds of Space". Real example frames from "The Real Sounds of Space" are in `studio/reference/`: open them and compare your stills side by side before sending anything (lighting, detail, labels, caption size and position, logo placement). If a shot looks flat, plasticky, low-poly or empty, fix it before sending stills. Sending him weak stills is worse than taking longer.
 
 **Visuals**
+- Matthew, Dec 4, 2026: he loves the visuals and editing of the Dec 4 Shorts batch (closest/heaviest black hole, quasar, Geminids, Titan drone). Keep that exact visual and editing style; don't change how the visuals are done.
 - Keep his original Ancient Skies style (the ZackDFilms look was scrapped). Use the established studio pipeline in this repo; never switch to a different pipeline (e.g. a 2D/Python compositor) without asking him first.
 - "High high quality" by default: surface detail (normal/bump relief), sharp high-res textures, realistic reflections on metal/glass/visors, sparkle and atmosphere/fog where it fits, detailed models, smooth edges.
 - Use real NASA 3D models (NASA 3D Resources on GitHub) whenever one exists; otherwise code a detailed, high-quality model, never low-poly.
