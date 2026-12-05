@@ -15,7 +15,7 @@ while true; do
   Xvfb "$DISPLAY" -screen 0 "${WIDTH}x${HEIGHT}x24" -nolisten tcp >/dev/null 2>&1 & XPID=$!
   pulseaudio -n --daemonize=no --exit-idle-time=-1 --disallow-exit \
     -L "module-native-protocol-unix socket=$XDG_RUNTIME_DIR/pulse.sock auth-anonymous=1" \
-    -L "module-null-sink sink_name=out rate=44100" >/dev/null 2>&1 & PPID2=$!
+    -L "module-null-sink sink_name=out rate=48000" >/dev/null 2>&1 & PPID2=$!
   sleep 3; pactl set-default-sink out 2>/dev/null
 
   google-chrome --no-first-run --no-default-browser-check --disable-infobars --kiosk --noerrdialogs \
@@ -30,9 +30,10 @@ while true; do
     ffmpeg -hide_banner -loglevel error -nostdin \
       -thread_queue_size 1024 -f x11grab -framerate "$FPS" -video_size "${WIDTH}x${HEIGHT}" -draw_mouse 0 -i "$DISPLAY.0" \
       -thread_queue_size 1024 -f pulse -i out.monitor \
-      -c:v libx264 -preset veryfast -b:v "$VBITRATE" -maxrate "$VBITRATE" -bufsize 7000k -pix_fmt yuv420p -g $((FPS*2)) -keyint_min $((FPS*2)) \
-      -c:a aac -b:a 128k -ar 44100 \
-      -f flv "rtmp://a.rtmp.youtube.com/live2/$KEY" 2>>"/tmp/stream-$NAME.err"
+      -c:v libx264 -preset veryfast -profile:v high -level 4.1 -r "$FPS" -b:v "$VBITRATE" -maxrate "$VBITRATE" -bufsize "$VBITRATE" \
+      -pix_fmt yuv420p -g $((FPS*2)) -keyint_min $((FPS*2)) -sc_threshold 0 -x264-params "nal-hrd=cbr:force-cfr=1" \
+      -c:a aac -b:a 128k -ar 48000 -ac 2 \
+      -flvflags no_duration_filesize -f flv "rtmp://a.rtmp.youtube.com/live2/$KEY" 2>>"/tmp/stream-$NAME.err"
   RC=$?
   echo "Broadcast ended $(date -u +%FT%TZ) (exit $RC). Next one starts in ${PAUSE_SECS}s." > "$LOG"
   cleanup
