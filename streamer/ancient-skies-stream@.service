@@ -1,0 +1,14 @@
+[Unit]
+Description=Ancient Skies live stream (%i)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=streamer
+ExecStart=/opt/ancient-skies/streamer/run-stream.sh %i
+Restart=always
+RestartSec=20
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target
