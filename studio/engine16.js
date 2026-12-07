@@ -8,6 +8,7 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
 export const W = 1920, H = 1080, FPS = 30;
+export let renderer = null;
 export { THREE };
 
 // ---------- math helpers ----------
@@ -317,7 +318,7 @@ export async function setup(cfg) {
   await document.fonts.load('900 64px Inter'); await document.fonts.load('86px Anton'); await document.fonts.load('800 40px Inter');
   LOGO = await img('assets/logo.png');
   const gl = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: false });
-  const RS = cfg.renderScale ?? 1; gl.setPixelRatio(1); gl.setSize(Math.round(W*RS), Math.round(H*RS), false);
+  const RS = cfg.renderScale ?? 1; gl.setPixelRatio(1); gl.setSize(Math.round(W*RS), Math.round(H*RS), false); renderer = gl;
   gl.toneMapping = THREE.ACESFilmicToneMapping; gl.toneMappingExposure = 1.0;
   gl.outputColorSpace = THREE.SRGBColorSpace;
   gl.shadowMap.enabled = true; gl.shadowMap.type = THREE.PCFSoftShadowMap; gl.shadowMap.autoUpdate = false; let lastShot = null;
