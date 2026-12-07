@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://images-assets.nasa.gov/image/PIA06909/PIA06909~large.jpg",
+    "title": "Kepler Supernova Remnant: A View from Hubble Space Telescope",
+    "credit": "NASA/ESA/Johns Hopkins University",
+    "date": "2004-10-06",
+    "page": "https://images.nasa.gov/details/PIA06909",
+    "file": "PIA06909_large.jpg",
+    "bytes": 693769
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/PIA06907/PIA06907~orig.jpg",
+    "title": "Three Great Eyes on Kepler Supernova   Remnant",
+    "credit": "NASA/ESA/Johns Hopkins University",
+    "date": "2004-10-06",
+    "page": "https://images.nasa.gov/details/PIA06907",
+    "file": "PIA06907_orig.jpg",
+    "bytes": 39167
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/PIA06910/PIA06910~orig.jpg",
+    "title": "Kepler Supernova Remnant: A View from Spitzer Space Telescope",
+    "credit": "NASA/JPL-Caltech",
+    "date": "2004-10-06",
+    "page": "https://images.nasa.gov/details/PIA06910",
+    "file": "PIA06910_orig.jpg",
+    "bytes": 115715
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/PIA06908/PIA06908~large.jpg",
+    "title": "Kepler Supernova Remnant: A View from Chandra X-Ray Observatory",
+    "credit": "Chandra X-Ray Observatory",
+    "date": "2004-10-06",
+    "page": "https://images.nasa.gov/details/PIA06908",
+    "file": "PIA06908_large.jpg",
+    "bytes": 198868
+  }
+]
