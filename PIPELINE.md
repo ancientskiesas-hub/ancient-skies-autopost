@@ -130,6 +130,19 @@ Scripts sent Dec 4, 2026 (all in the Dec 4 idea chat):
   - Titan: The Moon NASA Is Sending a Drone To
 - Shorts, waiting for voiceover:
   - Gaia Found a Real Planet With Two Suns
+
+Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
+- Long-form, waiting for voiceover:
+  - The Space Station's Final Chapter
+  - Roman: The Telescope That Will Map a Billion Galaxies (script pending, after first images)
+- Shorts, waiting for voiceover:
+  - You Can See Stars Being Born Tonight (Orion Nebula; must post Dec 8)
+  - The Space Station Just Got Its Last New Solar Wing
+  - The Moon Meets Mars and Jupiter After Christmas (post ~Dec 22-23)
+  - Two Out of Three Satellites Are Starlink
+  - How Far Can Your Eyes Actually See?
+  - NASA's Newest Telescope Just Opened Its Eyes (Roman; script pending, after first images)
+
 - Received (being built):
   - The Star of Bethlehem: What Astronomers Think It Really Was (long-form, voiceover received Dec 7)
   - The Closest Black Hole to Earth Just Changed
