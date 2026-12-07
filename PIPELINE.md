@@ -125,13 +125,13 @@ Every scheduled idea run must open with a short reminder listing any picked scri
 
 Scripts sent Dec 4, 2026 (all in the Dec 4 idea chat):
 - Long-form, waiting for voiceover:
-  - The Star of Bethlehem: What Astronomers Think It Really Was
   - The Milky Way's Sleeping Black Holes
   - The Monsters at the Dawn of Time
   - Titan: The Moon NASA Is Sending a Drone To
 - Shorts, waiting for voiceover:
   - Gaia Found a Real Planet With Two Suns
 - Received (being built):
+  - The Star of Bethlehem: What Astronomers Think It Really Was (long-form, voiceover received Dec 7)
   - The Closest Black Hole to Earth Just Changed
   - NASA Is Sending a Drone to Titan
   - The Closest Full Moon Since 2018 Is on Christmas Eve
