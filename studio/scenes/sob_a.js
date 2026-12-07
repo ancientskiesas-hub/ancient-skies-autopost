@@ -373,7 +373,7 @@ export async function partShots(caps) {
   const a = {
     broom: T('a broom star'), year7: T('and for the year 7'), clay: T('and on clay'), jup: T('that jupiter and saturn'), once: T('not once'), twice: T('not twice'), three: T('but 3 times'),
     somewhere: T('and somewhere in that'), gospel: T('according to the gospel'), magi: T('a group of magi'), trip: T('on a long trip'), see: T('so what did they actually'), arguing: T('astronomers have been arguing'),
-    years400: T('for 400 years'), interesting: T('and the astronomers are way'), card: T('christmas card'), stick: T('now stick with me'), herod: T('that suggests king herod'), powerful: T('the most powerful man'),
+    years400: T('for 400 years'), interesting: T('and the answers are way'), card: T('christmas card'), stick: T('now stick with me'), herod: T('that suggests king herod'), powerful: T('the most powerful man'),
     noticed: T("hadn't even noticed"), night: T("there's a night when"), blazing: T('looked like one blazing'), cand: T('and the candidate a lot'), nobody: T("it's one that basically"), eyes: T('own eyes'),
     today: T("so today we're looking"), history: T('as a piece'), prove: T('not trying to prove'), asking: T("we're basically just asking"), mideast: T('middle east between'), upthere: T('what was actually up there'),
     which: T('and which of those'), quick: T('real quick'), deal: T("there's a deal where"), credit20: T('$20 bonus credit'), renews: T('it renews at'), ends: T('and the deal ends'), catalog: T('you get a huge catalog'),
