@@ -141,9 +141,9 @@ Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
   - The Moon Meets Mars and Jupiter After Christmas (post ~Dec 22-23)
   - Two Out of Three Satellites Are Starlink
   - How Far Can Your Eyes Actually See?
-  - NASA's Newest Telescope Just Opened Its Eyes (Roman first images)
 
 - Received (being built):
+  - NASA's Newest Telescope Just Opened Its Eyes (Roman Short, voiceover received Dec 7; target Dec 8 17:00 CT)
   - The Star of Bethlehem: What Astronomers Think It Really Was (long-form, voiceover received Dec 7)
   - The Closest Black Hole to Earth Just Changed
   - NASA Is Sending a Drone to Titan
