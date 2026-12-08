@@ -63,6 +63,10 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
   - Pauses between lines (breaths, transitions) are at most ~0.3 s (Matthew, Dec 4, 2026): run `python studio/audio/max_pause.py in.wav out.wav map.json` on the cleaned voice, then retime words with `studio/audio/retime.py`.
   - Keep his ad-libs unless he says in a voice note not to.
   - When he repeats a line, keep the best, most complete take and cut every other take.
+  - Mistakes and spoken notes (Matthew, Dec 8, 2026, ESPECIALLY for long-form): before building, listen through the whole transcript for every place he restarts.
+    - If he starts a sentence, gets cut off or stumbles, and then says it again, REMOVE the first (broken) take completely and keep only the clean repeat. This includes half-sentences, false starts and stutters ("it's it's it's").
+    - "Claude, scratch that last part" (or similar notes to Claude) means: cut the note itself AND the part right before it that he's scratching, back to the start of that sentence/take.
+    - Never leave a doubled line, a cut-off word or one of his notes in the final audio. Re-transcribe the cleaned audio and check it against the script before building.
 
 **Review and delivery**
 - Cloud renders (.github/workflows/render.yml) can leave single-frame black tiles (often dim, in night scenes). Before sending any cloud-rendered video, run `python3 studio/scan_glitches.py video.mp4` on the whole file. Replace each flagged frame with the average of its two neighbouring cloud frames. Never swap in locally rendered frames: local and cloud renders differ slightly, so a swapped frame shows as a one-frame flicker in night skies. Scan again until only natural torch/lamp flicker is left. Send Matthew the whole fixed video, not just clips.
