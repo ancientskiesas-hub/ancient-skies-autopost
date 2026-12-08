@@ -281,7 +281,7 @@ export function galaxyGlow(R = 46) {
 }
 
 // Environment for metals: black space, a hot sun, a faint blue-grey sky dome and a couple of soft fill cards.
-export function spaceEnv(sunDir = new THREE.Vector3(-1, -0.5, 0.6), { fill = 0 } = {}) {
+export function spaceEnv(sunDir = new THREE.Vector3(-1, -0.5, 0.6), { fill = 0, renderer = null } = {}) {
   const s = new THREE.Scene(); s.background = new THREE.Color(0x040508);
   const sun = new THREE.Mesh(new THREE.SphereGeometry(6, 32, 16), new THREE.MeshBasicMaterial({ color: new THREE.Color(30, 27, 22) }));
   sun.position.copy(sunDir.clone().normalize().multiplyScalar(80)); s.add(sun);
@@ -297,7 +297,7 @@ export function spaceEnv(sunDir = new THREE.Vector3(-1, -0.5, 0.6), { fill = 0 }
     for (let i = 0; i < 7; i++) { const a = -0.9 + i * 0.3; card(new THREE.Vector3(Math.cos(a) * 70, 10 + i * 6, Math.sin(a) * 70), 34, 60, new THREE.Color(1.0 * fill, 0.92 * fill, 0.8 * fill)); }
     card(new THREE.Vector3(30, 70, 0), 80, 40, new THREE.Color(0.7 * fill, 0.75 * fill, 0.85 * fill));
   }
-  const pm = new THREE.PMREMGenerator(E.renderer);
+  const pm = new THREE.PMREMGenerator(renderer || E.renderer);
   const env = pm.fromScene(s, 0.02).texture; pm.dispose();
   return env;
 }
