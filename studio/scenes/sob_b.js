@@ -467,11 +467,11 @@ export async function partShots(caps) {
     const g = await glb('assets/sob_b_camels.glb'); const grp = new THREE.Group(); grp.add(g); L.scene.add(grp);
     const legs = []; g.traverse((o) => { if (/leg\d/.test(o.name) && !o.isMesh) legs.push(o); if (/leg\d/.test(o.name) && o.isMesh && !o.parent.name.includes('leg')) legs.push(o); if (o.isMesh) { o.castShadow = true; } });
     const uniq = [...new Set(legs)];
-    const bodies = {}; g.children.forEach((o) => { const m = /camel(\d)/.exec(o.name); if (m) (bodies[m[1]] ||= []).push(o); });
+    const bodies = {}; g.children.forEach((o) => { const m = /camel(\d)_body/.exec(o.name); if (m) (bodies[m[1]] ||= []).push(o); });
     return { grp, g, legs: uniq, bodies, update(lt) {
       for (const o of uniq) { const m = /camel(\d)_leg(\d)/.exec(o.name); if (!m) continue; const ci = +m[1], li = +m[2]; const ph = lt * speed * 2.2 + ci * 1.3 + (li === 0 || li === 3 ? 0 : Math.PI) + (li >= 2 ? 0.5 : 0); o.rotation.z = Math.sin(ph) * 0.32; }
       for (const ci in bodies) { const x = x0 + lt * speed; } // bodies move with grp
-      const x = x0 + lt * speed; grp.position.set(x, L.hf(x + 7, z) - 0.05, z);
+      const x = x0 + lt * speed; grp.position.set(x, L.hf(x + 7, z) + (L.camelLift || 0) - 0.05, z);
       for (const ci in bodies) for (const o of bodies[ci]) { o.position.y = Math.abs(Math.sin(lt * speed * 2.2 + +ci * 1.3)) * 0.06; }
     } };
   }
@@ -481,7 +481,7 @@ export async function partShots(caps) {
     const ridge = (x, z) => base(x, z) + 7.5 * Math.exp(-Math.pow((z - zR) / 10, 2)) * (1 + 0.08 * Math.sin(x * 0.11));
     L.hf = ridge; { const g = new THREE.PlaneGeometry(400, 80, 200, 60); g.rotateX(-Math.PI / 2); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i) + zR; p.setZ(i, z); p.setY(i, ridge(x, z) + 0.02); } g.computeVertexNormals();
       const dm = new THREE.MeshStandardMaterial({ color: 0x3e3022, roughness: 1 }); detail(dm, R_STONE(0.5, 0.2, 0.5)); const dune = new THREE.Mesh(g, dm); dune.receiveShadow = true; L.scene.add(dune); }
-    const C = await caravan(L, { x0: -26, z: zR, speed: 0.95 }); L.hf = base;
+    const C = await caravan(L, { x0: -26, z: zR, speed: 0.95 }); L.hf = base; L.camelLift = 0;
     const dJ = altAz(21, -8), dS = altAz(20.1, -7.6); const PJ = planetSpr('J', 1.4), PS = planetSpr('S', 1.4); PJ.position.copy(dJ).multiplyScalar(SR); PS.position.copy(dS).multiplyScalar(SR); L.skyG.add(PJ, PS);
     C.g.traverse((o) => { if (o.isMesh) { o.material = o.material.clone(); o.material.color.multiplyScalar(0.25); o.material.roughness = 1; } });
     return { scene: L.scene, camera: c, bloom: [0.7, 0.5, 0.5], exposure: 1.2,
