@@ -83,10 +83,11 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Never invent or AI-generate an image and present it as real.
 
 ## Schedule rules
-- Everything posts Monday–Friday, between 11 AM and 6 PM CT.
-- Shorts: 1–2 per day (default slots 12:00 and 17:00 CT). Evergreen Shorts go into future days.
-- Big hard-hitting news is the exception: post it the same day, at the next open slot once approved.
-- Long-form: at most one per day, preferably every other day so they're spaced out (default 15:00 CT).
+Matthew, Dec 7, 2026:
+- Everything posts Monday–Saturday, between 12 PM and 6 PM CT.
+- Maximum 2 uploads per day in total (Shorts and long-form combined), and the two are spaced well apart (default slots 12:00 and 17:00 CT).
+- Evergreen videos can be spread out into future days; big hard-hitting news goes the same day at the next open slot once approved.
+- Long-form: at most one per day, preferably every other day so they're spaced out; it takes one of the day's two slots.
 - Check queue/approved/ for what's already booked before picking a time.
 
 ## meta.json
