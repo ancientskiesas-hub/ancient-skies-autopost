@@ -138,11 +138,11 @@ Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
 - Long-form, waiting for voiceover:
   - The Space Station's Final Chapter
   - Roman: The Telescope That Will Map a Billion Galaxies
-- Shorts, waiting for voiceover:
+- Shorts, waiting for voiceover: none
 
 - Received (being built):
   - Dec 7 Shorts (voiceovers received Dec 7, videos sent for approval): Orion Nebula (Thu 12/10 17:00), Starlink (Fri 12/11 12:00), Space Station solar wing (Sat 12/12 12:00), How Far Can Your Eyes See (Sat 12/12 17:00), Moon Meets Mars and Jupiter (Tue 12/22 17:00)
-  - NASA's Newest Telescope Just Opened Its Eyes (Roman Short, voiceover received Dec 7; target Dec 8 17:00 CT)
+  - NASA's Newest Telescope Just Opened Its Eyes (Roman Short; approved and queued for Dec 8 17:00 CT)
   - The Star of Bethlehem: What Astronomers Think It Really Was (long-form, voiceover received Dec 7)
   - The Closest Black Hole to Earth Just Changed
   - NASA Is Sending a Drone to Titan
