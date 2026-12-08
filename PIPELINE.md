@@ -57,6 +57,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 **Audio**
 - Ancient Skies music bed under every voiceover (studio/audio/add_music.py), faded out around real sound clips.
 - Use sound effects where they fit, from his Matty Sound Effects pack in `studio/sfx/`. `studio/sfx/index.json` lists every file plus suggested uses (caption pop-up whoosh, correct ding, incorrect, Fahh meme, cinematic hit, suspense, glitch and so on). Keep them subtle under the voice and don't overuse them.
+  - Swooshes (Matthew, Dec 7, 2026): a swoosh ONLY on scene changes. No swoosh on new on-screen text, captions, labels or the Follow card, and no other random effects. No excessive swooshes.
 - Voice cleanup: follow his spoken notes, never clip word endings.
   - Pauses between lines (breaths, transitions) are at most ~0.3 s (Matthew, Dec 4, 2026): run `python studio/audio/max_pause.py in.wav out.wav map.json` on the cleaned voice, then retime words with `studio/audio/retime.py`.
   - Keep his ad-libs unless he says in a voice note not to.
