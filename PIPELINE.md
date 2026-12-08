@@ -139,13 +139,9 @@ Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
   - The Space Station's Final Chapter
   - Roman: The Telescope That Will Map a Billion Galaxies
 - Shorts, waiting for voiceover:
-  - You Can See Stars Being Born Tonight (Orion Nebula; must post Dec 8)
-  - The Space Station Just Got Its Last New Solar Wing
-  - The Moon Meets Mars and Jupiter After Christmas (post ~Dec 22-23)
-  - Two Out of Three Satellites Are Starlink
-  - How Far Can Your Eyes Actually See?
 
 - Received (being built):
+  - Dec 7 Shorts (voiceovers received Dec 7, videos sent for approval): Orion Nebula (Thu 12/10 17:00), Starlink (Fri 12/11 12:00), Space Station solar wing (Sat 12/12 12:00), How Far Can Your Eyes See (Sat 12/12 17:00), Moon Meets Mars and Jupiter (Tue 12/22 17:00)
   - NASA's Newest Telescope Just Opened Its Eyes (Roman Short, voiceover received Dec 7; target Dec 8 17:00 CT)
   - The Star of Bethlehem: What Astronomers Think It Really Was (long-form, voiceover received Dec 7)
   - The Closest Black Hole to Earth Just Changed
