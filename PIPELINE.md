@@ -90,6 +90,7 @@ Matthew, Dec 7, 2026:
 - Evergreen videos can be spread out into future days; big hard-hitting news goes the same day at the next open slot once approved.
 - Long-form: at most one per day, preferably every other day so they're spaced out; it takes one of the day's two slots.
 - Check queue/approved/ for what's already booked before picking a time.
+- Planned long-form slots (Matthew, Dec 8, 2026; not queued yet): Wed 12/9 15:00 Roman (if built in time), Fri 12/11 15:00 The Star of Bethlehem, Mon 12/14 15:00 The Space Station's Final Chapter.
 
 ## meta.json
 ```json
