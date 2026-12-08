@@ -64,7 +64,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
   - When he repeats a line, keep the best, most complete take and cut every other take.
 
 **Review and delivery**
-- Cloud renders (.github/workflows/render.yml) can leave single-frame black tiles at the sides. Always run `python3 studio/repair_glitches.py in.mp4 out.mp4 0 0` on the joined video before sending it (it patches those frames from their neighbours).
+- Cloud renders (.github/workflows/render.yml) can leave single-frame black tiles (often dim, in night scenes). Before sending any cloud-rendered video: run `python3 studio/scan_glitches.py video.mp4` on the whole file, re-render every flagged frame locally with `render.py stills` and swap those frames in, then scan again until only natural torch/lamp flicker is left. Send Matthew the whole fixed video, not just clips.
 - Send stills before the full render, then the finished video for his approval. Nothing is queued without his OK.
 - Big files too large for chat: if his PC is connected, also deliver to Videos\Ancient Skies Renders, split into pieces under 400 MB plus a JOIN-FULL-VIDEO.bat.
 - Packaging with every video: YouTube title, long description (~500 characters) and hashtags, Facebook/Instagram Reels caption and hashtags (no TikTok). Long-form descriptions always include "My website: https://www.ancientskies.org/" and the Audible link https://amzn.to/4r41CtB with the current deal (3 months at $0.99/mo + $20 bonus, renews at $8.99/mo, ends Dec 28, 2026). Shorts never mention Audible.
