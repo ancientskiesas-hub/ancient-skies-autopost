@@ -148,6 +148,12 @@ Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
   - Roman: The Telescope That Will Map a Billion Galaxies (long-form; voiceover received, approved and queued for Wed Dec 9 15:00 CT)
 - Shorts, waiting for voiceover: none
 
+Scripts sent Dec 9, 2026 (all in the Dec 8 idea chat):
+- Shorts, waiting for voiceover:
+  - The Star in Project Hail Mary Is Real (post Dec 10–11, before/at the Dec 11 re-release)
+  - This Planet Is About to Vanish From Our View (TOI-1355 b)
+  - Andromeda Is Bigger in Your Sky Than the Moon
+
 - Received (being built):
   - Gaia Found a Real Planet With Two Suns (Short, queued Mon Dec 14, 12 PM CT)
   - Dec 7 Shorts (approved and queued with thumbnails): Orion Nebula (Thu 12/10 17:00), Starlink (Fri 12/11 12:00), Space Station solar wing (Sat 12/12 12:00), How Far Can Your Eyes See (Sat 12/12 17:00), Moon Meets Mars and Jupiter (Tue 12/22 17:00)
