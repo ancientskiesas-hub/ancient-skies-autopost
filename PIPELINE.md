@@ -96,7 +96,7 @@ Matthew, Dec 7, 2026:
 - Evergreen videos can be spread out into future days; big hard-hitting news goes the same day at the next open slot once approved.
 - Long-form: at most one per day, preferably every other day so they're spaced out; it takes one of the day's two slots.
 - Check queue/approved/ for what's already booked before picking a time.
-- Planned long-form slots (Matthew, Dec 8, 2026; not queued yet): Wed 12/9 15:00 Roman (if built in time), Fri 12/11 15:00 The Star of Bethlehem, Mon 12/14 15:00 The Space Station's Final Chapter.
+- Long-form slots (Matthew, Dec 8, 2026): Wed 12/9 15:00 Roman (queued), Fri 12/11 15:00 The Star of Bethlehem (queued), Mon 12/14 15:00 The Space Station's Final Chapter (waiting on voiceover).
 
 ## meta.json
 ```json
@@ -145,7 +145,7 @@ Scripts sent Dec 4, 2026 (all in the Dec 4 idea chat):
 Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
 - Long-form, waiting for voiceover:
   - The Space Station's Final Chapter
-  - Roman: The Telescope That Will Map a Billion Galaxies
+  - Roman: The Telescope That Will Map a Billion Galaxies (long-form; voiceover received, approved and queued for Wed Dec 9 15:00 CT)
 - Shorts, waiting for voiceover: none
 
 - Received (being built):
