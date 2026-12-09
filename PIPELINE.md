@@ -91,7 +91,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 
 ## Schedule rules
 Matthew, Dec 7, 2026:
-- Everything posts Monday–Saturday, between 12 PM and 6 PM CT.
+- Everything posts Monday–Saturday, between 12 PM and 6 PM CT (Saturdays confirmed again by Matthew, Dec 9, 2026). No Sunday posts.
 - Maximum 2 uploads per day in total (Shorts and long-form combined), and the two are spaced well apart (default slots 12:00 and 17:00 CT).
 - Evergreen videos can be spread out into future days; big hard-hitting news goes the same day at the next open slot once approved.
 - Long-form: at most one per day, preferably every other day so they're spaced out; it takes one of the day's two slots.
