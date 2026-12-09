@@ -58,6 +58,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Ancient Skies music bed under every voiceover (studio/audio/add_music.py), faded out around real sound clips.
 - Use sound effects where they fit, from his Matty Sound Effects pack in `studio/sfx/`. `studio/sfx/index.json` lists every file plus suggested uses (caption pop-up whoosh, correct ding, incorrect, Fahh meme, cinematic hit, suspense, glitch and so on). Keep them subtle under the voice and don't overuse them.
   - Swoosh sound effect (Matthew, Dec 7, 2026, final): ONLY when a boxed title/label pops up (the hook title box at the start and the boxed info labels like "The original wings · launched from 2000"). No swoosh on scene changes, big headline text, captions, small pointer labels or the Follow card, and no other random sound effects.
+  - Vine boom (Matthew, Dec 9, 2026): `studio/sfx/single/Vine boom.wav` (from his screen recording) is the meme hit he asks for after a savage joke/punchline; use it only where he asks.
   - Sound files (Matthew, Dec 8, 2026): always use his whoosh `studio/sfx/single/Whoosh (Matthew).wav` for every swoosh (not the old caption pop-up whoosh), and play his `studio/sfx/single/Mouse click.wav` at the very start (0.0 s) of every video.
 - Voice cleanup: follow his spoken notes, never clip word endings.
   - Pauses between lines (breaths, transitions) are at most ~0.3 s (Matthew, Dec 4, 2026): run `python studio/audio/max_pause.py in.wav out.wav map.json` on the cleaned voice, then retime words with `studio/audio/retime.py`.
@@ -149,12 +150,10 @@ Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
 - Shorts, waiting for voiceover: none
 
 Scripts sent Dec 9, 2026 (all in the Dec 8 idea chat):
-- Shorts, waiting for voiceover:
-  - The Star in Project Hail Mary Is Real (post Dec 10–11, before/at the Dec 11 re-release)
-  - This Planet Is About to Vanish From Our View (TOI-1355 b)
-  - Andromeda Is Bigger in Your Sky Than the Moon
+- Shorts, waiting for voiceover: none (all three received Dec 9)
 
 - Received (being built):
+  - Dec 9 Shorts (voiceovers received Dec 9, building): The Star in Project Hail Mary Is Real · This Planet Is About to Vanish (TOI-1355 b, vine boom after his dad joke) · Andromeda Is Bigger in Your Sky Than the Moon
   - Gaia Found a Real Planet With Two Suns (Short, queued Mon Dec 14, 12 PM CT)
   - Dec 7 Shorts (approved and queued with thumbnails): Orion Nebula (Thu 12/10 17:00), Starlink (Fri 12/11 12:00), Space Station solar wing (Sat 12/12 12:00), How Far Can Your Eyes See (Sat 12/12 17:00), Moon Meets Mars and Jupiter (Tue 12/22 17:00)
   - NASA's Newest Telescope Just Opened Its Eyes (Roman Short; approved and queued for Dec 8 17:00 CT)

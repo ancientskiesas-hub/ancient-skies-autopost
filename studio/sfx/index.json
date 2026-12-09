@@ -5,7 +5,8 @@
   "Incorrect.mp3": "studio/sfx/single/Incorrect.mp3",
   "Whoosh (caption pop-up).mp3": "studio/sfx/single/Whoosh (caption pop-up).mp3",
   "Whoosh (Matthew).wav": "studio/sfx/single/Whoosh (Matthew).wav",
-  "Mouse click.wav": "studio/sfx/single/Mouse click.wav"
+  "Mouse click.wav": "studio/sfx/single/Mouse click.wav",
+  "Vine boom.wav": "studio/sfx/single/Vine boom.wav"
  },
  "techkeyfi": {
   "01 - Whoosh.wav": "studio/sfx/techkeyfi/01 - Whoosh.wav",
@@ -57,6 +58,7 @@
   "numbers / data on screen": "techkeyfi/22 - Display Digits.wav",
   "glitch / signal": "techkeyfi/24 - Glitch.wav",
   "follow card click": "techkeyfi/03 - Click.wav",
-  "confetti": "techkeyfi/23 - Party Horn.wav"
+  "confetti": "techkeyfi/23 - Party Horn.wav",
+  "savage joke / punchline": "single/Vine boom.wav"
  }
 }
