@@ -64,12 +64,12 @@ export async function config(caps) {
 
   // ===== HOOK
   const tPic = T('nasa just showed'), t10b = T('ten billion pixels'), tScreen = T("there isn't a screen"), tCame = T('it came from'), tStrange = T("here's the strange part"), tSpy = T('spy satellite project');
-  add(0, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.gc, ctx, ease(lt / dur), { fx: 1500, fy: 760, z0: 1.0, z1: 1.35 }); shade(ctx, 560, 980, 0.55);
+  add(0, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.gc, ctx, ease(lt / dur), { fx: 1500, fy: 760, z0: 1.0, z1: 1.35 });
     big(ctx, '10 BILLION PIXELS', t, t10b - 0.1); tag(ctx, 'no screen on Earth can show it all at full resolution', W / 2, 915, ramp(t, tScreen, tScreen + 0.3), { size: 30 }); credit(ctx, RC); } }));
   add(tCame - 0.1, async () => { const o = await romanShot();
     return { scene: o.scene, camera: o.c, bloom: [0.45, 0.45, 0.86], exposure: 0.95, update(lt, dur) { orbitCam(o.c, { a0: 1.05, a1: 1.5, d0: 30, d1: 24, y0: 6, y1: 4.5, ly: 5.5 }, ease(lt / dur)); },
       overlay(ctx, lt, dur, t) { tag(ctx, 'Nancy Grace Roman Space Telescope', W / 2, 120, ramp(t, tCame + 0.6, tCame + 0.9), { size: 38, sub: 'NASA · launched Aug 30, 2026' }); credit(ctx, ILL); } }; });
-  add(tStrange - 0.1, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { const im = IM.clean || IM.launch; photo(im, ctx, ease(lt / dur), { z0: 1.0, z1: 1.12 }); shade(ctx, 560, 980, 0.6);
+  add(tStrange - 0.1, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { const im = IM.clean || IM.launch; photo(im, ctx, ease(lt / dur), { z0: 1.0, z1: 1.12 });
     big(ctx, 'STARTED AS A SPY SATELLITE PROJECT', t, tSpy - 0.3, { size: 84 }); credit(ctx, IM.clean ? 'Real photo · Roman at Kennedy, June 2026 · Image: NASA/Sydney Rohde' : 'Real photo · Image: NASA/Joel Kowsky'); } }));
   // teasers
   const tMap = T('roman is about to map'), tEin = T('a trick einstein'), tDrift = T('just drifting'), tJob = T('and its biggest job'), tPush = T('pushing our universe apart'), tHints = T('hints that it might be changing');
@@ -138,7 +138,7 @@ export async function config(caps) {
       overlay(ctx, lt, dur, t) { const items = [[tPhd, '1949 · PhD in astronomy, University of Chicago'], [tWoman - 0.3, 'Unlikely to get a permanent job there, because she was a woman'], [t1959, '1959 · joins a brand-new agency: NASA'], [tChief, "NASA's first Chief of Astronomy"]];
         items.forEach(([tt, s], i) => tag(ctx, s, W / 2, 260 + i * 140, ramp(t, tt, tt + 0.3), { size: 36, border: i === 1 ? 'rgba(255,120,100,0.8)' : undefined })); credit(ctx, ILL); } }; });
   add(tPart - 0.1, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { if (IM.hubble) photo(IM.hubble, ctx, ease(lt / dur), { z0: 1.0, z1: 1.12 }); else { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); }
-    shade(ctx, 560, 980, 0.55); big(ctx, '"MOTHER OF HUBBLE"', t, tMother - 0.2, { size: 100 });
+    big(ctx, '"MOTHER OF HUBBLE"', t, tMother - 0.2, { size: 100 });
     tag(ctx, 'She pushed for a big telescope in space for years', W / 2, 110, ramp(t, tPart + 1.0, tPart + 1.3), { size: 32 }); tag(ctx, 'Nancy Grace Roman · 1925–2018', W / 2, 950, ramp(t, tPassed, tPassed + 0.3), { size: 30 });
     credit(ctx, IM.hubble ? 'Real photo · Nancy Grace Roman at Goddard, 2017 · Image: NASA/GSFC/Bill Hrybyk' : ILL); } }));
 
@@ -177,14 +177,14 @@ export async function config(caps) {
   const tSee = T('so, what did it actually see'), tBigOne = T("let's start with the big one"), t28 = T('stitched together 28'), t300 = T('300 million stars'), tSgr = T('sagittarius a star'), tFav = T('my favorite'),
     tCarina = T('the carina nebula'), t25 = T('two and a half million'), tFarther = T('way farther out'), tFornax = T('fornax a'), tScars = T('basically the scars'), tDeeper = T('then it went deeper'), tAbell = T('abell 3128'),
     tSecond = T('a second cluster'), tOrionShot = T('a shot of the orion'), tDisks = T('those disks are where'), tLMC = T('large magellanic cloud'), t4600 = T('4,600'), tWeird = T('the weirdest image');
-  add(tSee - 0.1, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.all, ctx, ease(lt / dur), { z0: 1.05, z1: 1.15 }); shade(ctx, 560, 980, 0.5); big(ctx, 'WHAT DID IT SEE?', t, tSee + 0.2, { size: 110, color: '#fff' }); credit(ctx, RC); } }));
+  add(tSee - 0.1, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.all, ctx, ease(lt / dur), { z0: 1.05, z1: 1.15 }); big(ctx, 'WHAT DID IT SEE?', t, tSee + 0.2, { size: 110, color: '#fff' }); credit(ctx, RC); } }));
   add(tBigOne - 0.1, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.gc, ctx, ease(lt / dur), { fx: 1300, fy: 700, z0: 1.0, z1: 1.5 });
-    tag(ctx, 'The center of our Milky Way', W / 2, 110, ramp(t, tBigOne + 0.6, tBigOne + 0.9), { size: 40, sub: 'Roman · 28 shots stitched together' }); shade(ctx, 560, 980, 0.55);
+    tag(ctx, 'The center of our Milky Way', W / 2, 110, ramp(t, tBigOne + 0.6, tBigOne + 0.9), { size: 40, sub: 'Roman · 28 shots stitched together' });
     big(ctx, '~10 BILLION PIXELS', t, t28 + 1.2, { until: t300 - 0.2 }); big(ctx, '~300 MILLION STARS', t, t300 - 0.1); credit(ctx, RC); } }));
   add(tSgr - 0.3, async () => { const o = await bhShot(); return { scene: o.scene, camera: o.c, bloom: [0.7, 0.55, 0.78], update(lt, dur) { const k = ease(lt / dur); o.c.position.set(0, 0, 0); o.c.lookAt(0, lerp(0.02, 0, k), -1); o.S.uni.sc.value = lerp(0.006, 0.012, k); o.S.uni.t.value = lt; },
     overlay(ctx, lt, dur, t) { tag(ctx, 'Sagittarius A*', W / 2, 110, ramp(t, tSgr, tSgr + 0.3), { size: 42, sub: 'the black hole at the center of our galaxy' }); big(ctx, '~4 MILLION SUNS', t, tSgr + 2.4, { size: 110 }); credit(ctx, ILL); } }; });
   add(tCarina - 0.2, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.carina, ctx, ease(lt / dur), { fx: 1200, fy: 650, z0: 1.0, z1: 1.3 });
-    tag(ctx, 'The Carina Nebula', W / 2, 110, ramp(t, tCarina, tCarina + 0.3), { size: 42, sub: 'a cloud where giant stars are born' }); shade(ctx, 560, 980, 0.55); big(ctx, '~2.5 MILLION STARS', t, t25 - 0.1); tag(ctx, '1.3 billion pixels', W / 2, 930, ramp(t, t25 + 1.2, t25 + 1.5), { size: 30 }); credit(ctx, RC); } }));
+    tag(ctx, 'The Carina Nebula', W / 2, 110, ramp(t, tCarina, tCarina + 0.3), { size: 42, sub: 'a cloud where giant stars are born' }); big(ctx, '~2.5 MILLION STARS', t, t25 - 0.1); tag(ctx, '1.3 billion pixels', W / 2, 930, ramp(t, t25 + 1.2, t25 + 1.5), { size: 30 }); credit(ctx, RC); } }));
   add(tFarther - 0.1, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.fornax, ctx, ease(lt / dur), { fx: 1400, fy: 700, z0: 1.0, z1: 1.3 });
     tag(ctx, 'Fornax A & NGC 1317', W / 2, 110, ramp(t, tFornax, tFornax + 0.3), { size: 42, sub: '~65 million light-years away' }); tag(ctx, 'faint streams & shells = scars of swallowed galaxies', W / 2, 950, ramp(t, tScars - 0.8, tScars - 0.5), { size: 30 }); credit(ctx, RC); } }));
   add(tDeeper - 0.1, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.abell, ctx, ease(lt / dur), { fx: 1300, fy: 700, z0: 1.0, z1: 1.35 });
@@ -240,7 +240,7 @@ export async function config(caps) {
         for (let i = 0; i <= 200 * k; i++) { const u = i / 200; const x = lerp(-8, 8, u); const d = Math.abs(x) + 0.3; const dp = Math.abs(x + 1.8) + 0.15; const amp = Math.min(1 + 2.2 / d + (dp < 0.6 ? 1.2 * (0.6 - dp) / 0.6 : 0), 4.2); const px = lerp(x0, x1, u), py = y0 - (amp - 1) / 3.2 * hh; i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); } ctx.stroke(); ctx.restore();
         tag(ctx, 'a planet adds its own little blip', W / 2, 110, ramp(t, tBlip, tBlip + 0.3), { size: 40 }); tag(ctx, 'but these alignments are rare', W / 2, 560, ramp(t, tRare, tRare + 0.3), { size: 34 }); credit(ctx, 'Illustration · simplified'); } }; });
   add(tBulge - 1.2, async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.gc, ctx, ease(lt / dur), { fx: 900, fy: 600, z0: 1.2, z1: 1.6 });
-    tag(ctx, 'The galactic bulge · the most crowded part of the sky', W / 2, 110, ramp(t, tBulge, tBulge + 0.3), { size: 38 }); shade(ctx, 560, 980, 0.55);
+    tag(ctx, 'The galactic bulge · the most crowded part of the sky', W / 2, 110, ramp(t, tBulge, tBulge + 0.3), { size: 38 });
     big(ctx, 'EVERY STAR, EVERY ~12 MINUTES', t, t12 - 0.6, { size: 84, until: t200 - 0.2 }); big(ctx, '~200 → 1,000+ PLANETS', t, t200 - 0.1, { size: 100 }); tag(ctx, 'found this way so far → expected from Roman', W / 2, 930, ramp(t, tThousandP, tThousandP + 0.3), { size: 30 }); credit(ctx, RC); } }));
 
   // ===== ROGUE PLANETS
@@ -264,7 +264,7 @@ export async function config(caps) {
     const sn = glowSprite(1, 'rgba(255,255,255,1)', 'rgba(170,200,255,0.6)'); sn.position.set(9, 3, 4); scene.add(sn);
     return { scene, camera: c, bloom: [0.9, 0.55, 0.55], update(lt, dur, t) { c.position.set(0, 18, 60 - lt * 0.6); c.lookAt(0, 0, 0); gal.rotation.z = lt * 0.01; const f = ramp(t, tIa - 0.2, tIa + 0.3); sn.scale.setScalar(0.2 + 7 * f * (1 - 0.35 * ramp(t, tIa + 1, tIa + 6))); },
       overlay(ctx, lt, dur, t) {
-    tag(ctx, '1998 · Type Ia supernovae: exploding stars used to measure distance', W / 2, 110, ramp(t, tIa - 0.4, tIa - 0.1), { size: 34 }); shade(ctx, 560, 980, 0.55);
+    tag(ctx, '1998 · Type Ia supernovae: exploding stars used to measure distance', W / 2, 110, ramp(t, tIa - 0.4, tIa - 0.1), { size: 34 });
     big(ctx, "IT'S SPEEDING UP", t, tSpeed - 0.2, { size: 120, until: tNobel - 0.2 }); big(ctx, 'NOBEL PRIZE · 2011', t, tNobel, { size: 100 }); credit(ctx, 'Illustration · a supernova in a distant galaxy'); } }; });
   add(tDark - 0.3, async () => { const scene = new THREE.Scene(); const c = cam(40); scene.add(await E.starfield(3000, 0.35));
     return { scene, camera: c, bloom: [0.6, 0.5, 0.7], update(lt) { c.position.set(0, 0, 0); c.lookAt(Math.sin(lt * 0.01), 0, -1); },
