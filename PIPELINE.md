@@ -149,7 +149,7 @@ Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
 - Shorts, waiting for voiceover: none
 
 - Received (being built):
-  - Gaia Found a Real Planet With Two Suns (Short, sent for approval Dec 9)
+  - Gaia Found a Real Planet With Two Suns (Short, queued Mon Dec 14, 12 PM CT)
   - Dec 7 Shorts (approved and queued with thumbnails): Orion Nebula (Thu 12/10 17:00), Starlink (Fri 12/11 12:00), Space Station solar wing (Sat 12/12 12:00), How Far Can Your Eyes See (Sat 12/12 17:00), Moon Meets Mars and Jupiter (Tue 12/22 17:00)
   - NASA's Newest Telescope Just Opened Its Eyes (Roman Short; approved and queued for Dec 8 17:00 CT)
   - The Star of Bethlehem: What Astronomers Think It Really Was (long-form, queued for Fri Dec 11, 3 PM CT)
