@@ -164,7 +164,7 @@ Scripts sent Dec 9, 2026 (Dec 9 idea chat):
 - Note (Dec 9): Matthew wants a savage/edgy-but-not-cancelable joke in the hook on a script or two per batch where it fits naturally; never forced.
 
 - Received (being built):
-  - Dec 9 Shorts (voiceovers received Dec 9, building): The Star in Project Hail Mary Is Real · This Planet Is About to Vanish (TOI-1355 b, vine boom after his dad joke) · Andromeda Is Bigger in Your Sky Than the Moon
+  - Dec 9 Shorts: The Star From Project Hail Mary Is Real (queued Fri 12/11 17:00, 3-post exception) · Andromeda Is Bigger Than the Full Moon (queued Thu 12/17 12:00, spaced from How Far Can Your Eyes See) · This Planet Is About to Vanish (vine boom fixed; thumbnail received, waiting for his OK on the fixed cut)
   - Gaia Found a Real Planet With Two Suns (Short, queued Mon Dec 14, 12 PM CT)
   - Dec 7 Shorts (approved and queued with thumbnails): Orion Nebula (Thu 12/10 17:00), Starlink (Fri 12/11 12:00), Space Station solar wing (Sat 12/12 12:00), How Far Can Your Eyes See (Sat 12/12 17:00), Moon Meets Mars and Jupiter (Tue 12/22 17:00)
   - NASA's Newest Telescope Just Opened Its Eyes (Roman Short; approved and queued for Dec 8 17:00 CT)
