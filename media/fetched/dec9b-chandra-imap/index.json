@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://chandra.cfa.harvard.edu/photo/2023/ngc2264/ngc2264_lg.jpg",
+    "file": "ngc2264_lg.jpg",
+    "bytes": 5073471
+  },
+  {
+    "url": "https://chandra.cfa.harvard.edu/photo/2023/ngc2264/ngc2264_xray.jpg",
+    "file": "ngc2264_xray.jpg",
+    "bytes": 61941
+  },
+  {
+    "url": "https://chandra.cfa.harvard.edu/photo/2023/ngc2264/ngc2264_blinking.mp4",
+    "file": "ngc2264_blinking.mp4",
+    "bytes": 5886362
+  },
+  {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/imap/IMAP_FilamentConstant_4K_YouTube.mp4",
+    "file": "IMAP_FilamentConstant_4K_YouTube.mp4",
+    "bytes": 57230839
+  },
+  {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/imap/IMAP_Ribbon_Still.jpg",
+    "file": "IMAP_Ribbon_Still.jpg",
+    "bytes": 648540
+  }
+]
