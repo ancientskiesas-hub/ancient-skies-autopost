@@ -97,6 +97,7 @@ Matthew, Dec 7, 2026:
 - Evergreen videos can be spread out into future days; big hard-hitting news goes the same day at the next open slot once approved.
 - Long-form: at most one per day, preferably every other day so they're spaced out; it takes one of the day's two slots.
 - Check queue/approved/ for what's already booked before picking a time.
+- One-off exception (Matthew, Dec 9, 2026): Fri Dec 11 may have 3 posts; The Star From Project Hail Mary Is Real goes out Fri Dec 11 at 17:00 CT (movie re-release day).
 - Long-form slots (Matthew, Dec 8, 2026): Wed 12/9 15:00 Roman (queued), Fri 12/11 15:00 The Star of Bethlehem (queued), Mon 12/14 15:00 The Space Station's Final Chapter (waiting on voiceover).
 
 ## meta.json
