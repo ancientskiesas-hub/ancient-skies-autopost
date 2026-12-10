@@ -150,7 +150,7 @@ Scripts sent Dec 4, 2026 (all in the Dec 4 idea chat):
 
 Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
 - Long-form, waiting for voiceover:
-  - The Space Station's Final Chapter
+  - The Space Station's Final Chapter (received; queued Mon Dec 14 15:00 CT as "NASA Is Going to Crash the Space Station")
   - Roman: The Telescope That Will Map a Billion Galaxies (long-form; voiceover received, approved and queued for Wed Dec 9 15:00 CT)
 - Shorts, waiting for voiceover: none
 
