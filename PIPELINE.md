@@ -153,6 +153,16 @@ Scripts sent Dec 7, 2026 (all in the Dec 7 idea chat):
 Scripts sent Dec 9, 2026 (all in the Dec 8 idea chat):
 - Shorts, waiting for voiceover: none (all three received Dec 9)
 
+Scripts sent Dec 9, 2026 (Dec 9 idea chat):
+- Shorts, waiting for voiceover:
+  - Webb May Have Found the First Moons Outside Our Solar System (NEWS; he wants it up Thu Dec 10)
+  - NASA Just Found a "Filament" at the Edge of Our Solar System (NEWS)
+  - There's a Real Christmas Tree in Space (evergreen, before Christmas)
+  - Mars Is Getting Brighter Every Single Night (evergreen)
+  - The Last Exploding Star You Could See With Your Own Eyes (evergreen)
+  - We're Building a House on the Moon (NEWS)
+- Note (Dec 9): Matthew wants a savage/edgy-but-not-cancelable joke in the hook on a script or two per batch where it fits naturally; never forced.
+
 - Received (being built):
   - Dec 9 Shorts (voiceovers received Dec 9, building): The Star in Project Hail Mary Is Real · This Planet Is About to Vanish (TOI-1355 b, vine boom after his dad joke) · Andromeda Is Bigger in Your Sky Than the Moon
   - Gaia Found a Real Planet With Two Suns (Short, queued Mon Dec 14, 12 PM CT)
