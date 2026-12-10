@@ -156,15 +156,10 @@ Scripts sent Dec 9, 2026 (all in the Dec 8 idea chat):
 - Shorts, waiting for voiceover: none (all three received Dec 9)
 
 Scripts sent Dec 9, 2026 (Dec 9 idea chat):
-- Shorts, waiting for voiceover:
-  - Webb May Have Found the First Moons Outside Our Solar System (NEWS; he wants it up Thu Dec 10)
-  - NASA Just Found a "Filament" at the Edge of Our Solar System (NEWS)
-  - There's a Real Christmas Tree in Space (evergreen, before Christmas)
-  - Mars Is Getting Brighter Every Single Night (evergreen)
-  - The Last Exploding Star You Could See With Your Own Eyes (evergreen)
-  - We're Building a House on the Moon (NEWS)
+- Shorts, waiting for voiceover: none (all six received Dec 9, recorded before the CTA lines were added; fine per Matthew)
 
 - Received (being built):
+  - Dec 9 batch 2 Shorts (voiceovers received Dec 9, building): Webb May Have Found the First Moons Outside Our Solar System (NEWS, he wants it Thu Dec 10) · NASA Just Found a Filament at the Edge of Our Solar System · There's a Real Christmas Tree in Space · Mars Is Getting Brighter Every Single Night · The Last Exploding Star You Could See With Your Own Eyes · We're Building a House on the Moon
   - Dec 9 Shorts: The Star From Project Hail Mary Is Real (queued Fri 12/11 17:00, 3-post exception) · Andromeda Is Bigger Than the Full Moon (queued Thu 12/17 12:00, spaced from How Far Can Your Eyes See) · This Planet Is About to Vanish (queued Tue 12/15 12:00)
   - Gaia Found a Real Planet With Two Suns (Short, queued Mon Dec 14, 12 PM CT)
   - Dec 7 Shorts (approved and queued with thumbnails): Orion Nebula (Thu 12/10 17:00), Starlink (Fri 12/11 12:00), Space Station solar wing (Sat 12/12 12:00), How Far Can Your Eyes See (Sat 12/12 17:00), Moon Meets Mars and Jupiter (Tue 12/22 17:00)
