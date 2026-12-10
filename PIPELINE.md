@@ -78,6 +78,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Send stills before the full render, then the finished video for his approval. Nothing is queued without his OK.
 - Big files too large for chat: if his PC is connected, also deliver to Videos\Ancient Skies Renders, split into pieces under 400 MB plus a JOIN-FULL-VIDEO.bat.
 - Packaging with every video: YouTube title, long description (~500 characters) and hashtags, Facebook/Instagram Reels caption and hashtags (no TikTok). Long-form descriptions always include "My website: https://www.ancientskies.org/" and the Audible link https://amzn.to/4r41CtB with the current deal (3 months at $0.99/mo + $20 bonus, renews at $8.99/mo, ends Dec 28, 2026). Shorts never mention Audible.
+- Long-form descriptions also always include chapter timestamps (Matthew, Dec 9, 2026). Put a "Chapters:" list right after the opening paragraph. It starts at 0:00, has at least 3 chapters each 10+ seconds long, and takes its times from the final caption timing. To change a video that is already on YouTube (description, chapters), push queue/updates/<name>.json with {"video_id", "description"}. The Update YouTube videos workflow applies it and logs the result in queue/updates/done/. {"video_id", "captions": true} saves YouTube's captions to queue/updates/captions/.
 - Thumbnails: batch of ChatGPT prompts after approval (see the loop above).
 - Never use his last name anywhere. Never mention Grand Theft Matty or Planet Multiverse.
 
