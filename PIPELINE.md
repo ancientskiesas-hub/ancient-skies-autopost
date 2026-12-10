@@ -28,6 +28,8 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Laid-back, curious tone, like talking with a friend; never know-it-all.
 - Advertiser-friendly and politically neutral. Avoid baby/pregnant/birth framing ("young star", not "baby star").
 - Every script comes with a plain read-aloud .txt (only the words he says).
+- Shorts ALWAYS end with a one-line call to action (Matthew, Dec 9, 2026). Make it specific to the video, not generic (e.g. "Follow, and I'll let you know the second we find out.").
+- Humor (Matthew, Dec 9, 2026): a savage, edgy but never cancelable joke in the hook works well on an educational channel. Use it on a script or two per batch only where it fits naturally; never force it.
 
 **Blender (required)**
 - Build every scene in the Blender workspace: models, materials, lighting and scene layout are made in Blender (`pip install bpy --break-system-packages`, then follow `studio/blender_assets.py`, which builds detailed props with real PBR materials and exports GLBs). NASA 3D models are loaded and lit there too.
@@ -161,7 +163,6 @@ Scripts sent Dec 9, 2026 (Dec 9 idea chat):
   - Mars Is Getting Brighter Every Single Night (evergreen)
   - The Last Exploding Star You Could See With Your Own Eyes (evergreen)
   - We're Building a House on the Moon (NEWS)
-- Note (Dec 9): Matthew wants a savage/edgy-but-not-cancelable joke in the hook on a script or two per batch where it fits naturally; never forced.
 
 - Received (being built):
   - Dec 9 Shorts: The Star From Project Hail Mary Is Real (queued Fri 12/11 17:00, 3-post exception) · Andromeda Is Bigger Than the Full Moon (queued Thu 12/17 12:00, spaced from How Far Can Your Eyes See) · This Planet Is About to Vanish (queued Tue 12/15 12:00)
