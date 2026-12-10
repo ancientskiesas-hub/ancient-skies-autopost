@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://cdn.esawebb.org/archives/images/large/weic2404a.jpg",
+    "file": "weic2404a.jpg",
+    "bytes": 224507
+  },
+  {
+    "url": "https://cdn.esawebb.org/archives/images/large/weic2333a.jpg",
+    "error": "404 Client Error: Not Found for url: https://cdn.esawebb.org/archives/images/large/weic2333a.jpg"
+  },
+  {
+    "url": "https://cdn.esawebb.org/archives/images/large/weic2227a.jpg",
+    "error": "404 Client Error: Not Found for url: https://cdn.esawebb.org/archives/images/large/weic2227a.jpg"
+  },
+  {
+    "url": "https://cdn.esahubble.org/archives/images/large/heic0601a.jpg",
+    "file": "heic0601a.jpg",
+    "bytes": 44538600
+  },
+  {
+    "url": "https://cdn.esahubble.org/archives/images/large/heic1702a.jpg",
+    "file": "heic1702a.jpg",
+    "bytes": 916072
+  },
+  {
+    "url": "https://cdn.esawebb.org/archives/images/large/potm2312a.jpg",
+    "file": "potm2312a.jpg",
+    "bytes": 1339722
+  }
+]
