@@ -1,0 +1,40 @@
+# Edits videos already on YouTube (e.g. adds chapter timestamps to descriptions) and pulls their captions.
+# Push queue/updates/<name>.json; results land in queue/updates/done/ a minute later.
+name: Update YouTube videos
+
+on:
+  push:
+    branches: [main]
+    paths: ["queue/updates/*.json"]
+  workflow_dispatch:
+
+concurrency:
+  group: update-youtube
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python tools/yt_update.py
+      - name: Save results
+        run: |
+          git config user.name "ancient-skies-updater"
+          git config user.email "updater@users.noreply.github.com"
+          git add -A queue/updates
+          git diff --cached --quiet && exit 0
+          git commit -m "YouTube updates done"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
