@@ -101,6 +101,7 @@ Matthew, Dec 7, 2026:
 - Evergreen videos can be spread out into future days; big hard-hitting news goes the same day at the next open slot once approved.
 - Long-form: at most one per day, preferably every other day so they're spaced out; it takes one of the day's two slots.
 - Check queue/approved/ for what's already booked before picking a time.
+- One-off exception (Matthew, Dec 10, 2026): Thu Dec 10 has 3 posts (Webb moons at 15:30 CT).
 - One-off exception (Matthew, Dec 9, 2026): Fri Dec 11 may have 3 posts; The Star From Project Hail Mary Is Real goes out Fri Dec 11 at 17:00 CT (movie re-release day).
 - Long-form slots (Matthew, Dec 8, 2026): Wed 12/9 15:00 Roman (queued), Fri 12/11 15:00 The Star of Bethlehem (queued), Mon 12/14 15:00 The Space Station's Final Chapter (waiting on voiceover).
 
@@ -161,7 +162,7 @@ Scripts sent Dec 9, 2026 (Dec 9 idea chat):
 - Shorts, waiting for voiceover: none (all six received Dec 9, recorded before the CTA lines were added; fine per Matthew)
 
 - Received (being built):
-  - Dec 9 batch 2 Shorts (approved, thumbnails in): IMAP filament (Tue 12/15 17:00), Moon house (Wed 12/16 12:00), Mars brighter (Wed 12/16 17:00), Supernova 1987A (Thu 12/17 17:00), Christmas Tree Cluster (Mon 12/21 12:00) queued · Webb moons (NEWS) built + thumbnail ready, waiting on his Thu 12/10 slot choice
+  - Dec 9 batch 2 Shorts (approved, thumbnails in): IMAP filament (Tue 12/15 17:00), Moon house (Wed 12/16 12:00), Mars brighter (Wed 12/16 17:00), Supernova 1987A (Thu 12/17 17:00), Christmas Tree Cluster (Mon 12/21 12:00) queued · Webb moons (NEWS) queued Thu 12/10 15:30 CT as a one-off 3rd post that day (Matthew, Dec 10)
   - Dec 9 Shorts: The Star From Project Hail Mary Is Real (queued Fri 12/11 17:00, 3-post exception) · Andromeda Is Bigger Than the Full Moon (queued Thu 12/17 12:00, spaced from How Far Can Your Eyes See) · This Planet Is About to Vanish (queued Tue 12/15 12:00)
   - Gaia Found a Real Planet With Two Suns (Short, queued Mon Dec 14, 12 PM CT)
   - Dec 7 Shorts (approved and queued with thumbnails): Orion Nebula (Thu 12/10 17:00), Starlink (Fri 12/11 12:00), Space Station solar wing (Sat 12/12 12:00), How Far Can Your Eyes See (Sat 12/12 17:00), Moon Meets Mars and Jupiter (Tue 12/22 17:00)
