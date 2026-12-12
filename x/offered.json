@@ -38,5 +38,15 @@
     "slug": "2026-12-12-venus-day-longer-than-year",
     "offered_at": "2026-12-12T19:52:00Z",
     "status": "skipped"
+  },
+  {
+    "slug": "2026-12-12-otd-apollo17-map-fender",
+    "offered_at": "2026-12-12T20:37:00Z",
+    "status": "offered"
+  },
+  {
+    "slug": "2026-12-12-ganymede-aurora-ocean",
+    "offered_at": "2026-12-12T20:37:00Z",
+    "status": "offered"
   }
 ]
