@@ -56,5 +56,15 @@
     "offered_at": "2026-12-12T20:39:00Z",
     "status": "auto_approved",
     "auto_approved": "2026-12-12T21:37:55Z"
+  },
+  {
+    "slug": "2026-12-12-otd-uhuru-xray",
+    "offered_at": "2026-12-12T21:54:00Z",
+    "status": "offered"
+  },
+  {
+    "slug": "2026-12-12-otd-oscar1-ham-satellite",
+    "offered_at": "2026-12-12T21:54:00Z",
+    "status": "offered"
   }
 ]
