@@ -58,6 +58,40 @@ if not (os.environ.get("X_AUTH_TOKEN") and os.environ.get("X_CT0")):
     sys.exit("Missing X_AUTH_TOKEN / X_CT0 secrets.")
 
 
+def _patch_twikit_transaction():
+    """twikit 2.3.3 can't find X's ondemand.s file any more ("Couldn't get KEY_BYTE indices").
+    Use the newer two-step lookup from XClientTransaction (index -> hash), falling back to the old regex."""
+    import re
+    from twikit.x_client_transaction import transaction as tx
+    index_re = re.compile(r""",(\d+):["']ondemand\.s["']""")
+    old_re = re.compile(r"""['"]ondemand\.s['"]:\s*['"](\w*)['"]""")
+
+    async def get_indices(self, home_page_response, session, headers):
+        response = self.validate_response(home_page_response) or self.home_page_response
+        page = str(response)
+        filename = None
+        m = index_re.search(page)
+        if m:
+            h = re.search(r',{}:"([0-9a-f]+)"'.format(m.group(1)), page)
+            filename = h.group(1) if h else None
+        if not filename:
+            m = old_re.search(page)
+            filename = m.group(1) if m else None
+        indices = []
+        if filename:
+            url = f"https://abs.twimg.com/responsive-web/client-web/ondemand.s.{filename}a.js"
+            js = await session.request(method="GET", url=url, headers=headers)
+            indices = [int(i.group(2)) for i in tx.INDICES_REGEX.finditer(str(js.text))]
+        if not indices:
+            raise Exception("Couldn't get KEY_BYTE indices")
+        return indices[0], indices[1:]
+
+    tx.ClientTransaction.get_indices = get_indices
+
+
+_patch_twikit_transaction()
+
+
 async def main():
     client = Client("en-US")
     client.set_cookies({"auth_token": os.environ["X_AUTH_TOKEN"], "ct0": os.environ["X_CT0"]})
