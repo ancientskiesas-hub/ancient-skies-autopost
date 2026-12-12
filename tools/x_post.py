@@ -101,8 +101,13 @@ def _patch_twikit_tweet_parsing():
 
     def safe_tweet_from_data(client, data):
         try:
-            return orig(client, data)
-        except Exception as e:
+            t = orig(client, data)
+            if t is not None:
+                return t
+            e = ValueError("empty tweet result")
+        except Exception as err:
+            e = err
+        if True:
             r = data.get("result", data) if isinstance(data, dict) else {}
             r = r.get("tweet", r)
             tid = r.get("rest_id") or (r.get("legacy") or {}).get("id_str")
