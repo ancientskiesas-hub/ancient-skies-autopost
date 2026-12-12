@@ -24,7 +24,7 @@ from zoneinfo import ZoneInfo
 
 from twikit import Client
 
-MIN_GAP_MIN = int(os.environ.get("X_MIN_GAP_MIN", "30"))
+MIN_GAP_MIN = int(os.environ.get("X_MIN_GAP_MIN", "15"))
 DAILY_CAP = int(os.environ.get("X_DAILY_CAP", "12"))
 ROOT = pathlib.Path("x")
 STATE = ROOT / "state.json"

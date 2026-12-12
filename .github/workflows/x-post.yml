@@ -1,7 +1,7 @@
 name: Post Ancient Skies news to X
 
 # News posts only. Runs when a post is approved and every 15 minutes to catch
-# scheduled ones. tools/x_post.py posts at most one per run, 30+ min apart, 12/day max.
+# scheduled ones. tools/x_post.py posts at most one per run, 15+ min apart, 12/day max.
 on:
   push:
     branches: [main]
@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       min_gap:
-        description: "Minutes between posts for this run only (default 30)"
+        description: "Minutes between posts for this run only (default 15)"
         required: false
-        default: "30"
+        default: "15"
 
 concurrency:
   group: x-post
@@ -37,7 +37,7 @@ jobs:
         env:
           X_AUTH_TOKEN: ${{ secrets.X_AUTH_TOKEN }}
           X_CT0: ${{ secrets.X_CT0 }}
-          X_MIN_GAP_MIN: ${{ inputs.min_gap || '30' }}
+          X_MIN_GAP_MIN: ${{ inputs.min_gap || '15' }}
       - name: Save results
         if: always()
         run: |
