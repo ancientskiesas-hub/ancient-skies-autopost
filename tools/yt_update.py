@@ -4,10 +4,14 @@ Push queue/updates/<name>.json, one request per file:
   {"video_id": "abc123", "description": "full new description"}   -> replaces the YouTube description
   {"video_id": "abc123", "captions": true}                         -> saves YouTube's captions to
                                                                       queue/updates/captions/<video_id>.srt
+  {"replace_all": {"only_if_contains": "amzn.to/4r41CtB", "find_regex": "...", "replace": "...",
+                   "dry_run": true}}                                 -> find & replace across EVERY video on the
+                                                                      channel whose description contains the marker;
+                                                                      dry_run lists the before/after without changing anything
 Finished requests move to queue/updates/done/<name>.json with a "result" field.
 Uses the same YouTube connection as the upload queue (youtube.force-ssl scope).
 """
-import json, os, pathlib, sys
+import json, os, pathlib, re, sys
 import requests
 
 UP = pathlib.Path("queue/updates")
@@ -56,6 +60,40 @@ def get_captions(h, vid):
     return f"captions saved ({tracks[0]['snippet'].get('trackKind')}, {tracks[0]['snippet'].get('language')})"
 
 
+def all_videos(h):
+    r = requests.get(f"{API}/channels", params={"part": "contentDetails", "mine": "true"}, headers=h, timeout=30)
+    r.raise_for_status()
+    pl = r.json()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, tok = [], None
+    while True:
+        q = {"part": "contentDetails", "playlistId": pl, "maxResults": 50}
+        if tok: q["pageToken"] = tok
+        r = requests.get(f"{API}/playlistItems", params=q, headers=h, timeout=30); r.raise_for_status()
+        j = r.json(); ids += [i["contentDetails"]["videoId"] for i in j.get("items", [])]
+        tok = j.get("nextPageToken")
+        if not tok: break
+    vids = []
+    for i in range(0, len(ids), 50):
+        r = requests.get(f"{API}/videos", params={"part": "snippet", "id": ",".join(ids[i:i+50])}, headers=h, timeout=30); r.raise_for_status()
+        vids += r.json().get("items", [])
+    return vids
+
+
+def replace_all(h, spec):
+    marker, rx, rep, dry = spec.get("only_if_contains", ""), re.compile(spec["find_regex"], re.S), spec["replace"], spec.get("dry_run", True)
+    changes, out = [], []
+    for v in all_videos(h):
+        d = v["snippet"].get("description", "")
+        if marker and marker not in d: continue
+        nd = rx.sub(rep, d)
+        if nd == d: out.append({"video_id": v["id"], "title": v["snippet"]["title"], "result": "marker found but pattern did not match"}); continue
+        before = rx.search(d).group(0)
+        res = "would change (dry run)" if dry else set_description(h, v["id"], nd)
+        out.append({"video_id": v["id"], "title": v["snippet"]["title"], "before": before, "after": rx.sub(rep, before), "result": res})
+        changes.append(v["id"])
+    return out, f"{len(changes)} video(s) {'would change' if dry else 'processed'}; {len(out) - len(changes)} had the marker but no match"
+
+
 def main():
     reqs = sorted(p for p in UP.glob("*.json"))
     if not reqs:
@@ -64,6 +102,13 @@ def main():
     DONE.mkdir(parents=True, exist_ok=True)
     for p in reqs:
         spec = json.loads(p.read_text())
+        if spec.get("replace_all"):
+            try:
+                spec["videos"], spec["result"] = replace_all(h, spec["replace_all"])
+            except Exception as e:
+                spec["result"] = f"error: {e}"
+            print(p.name, "->", spec["result"])
+            (DONE / p.name).write_text(json.dumps(spec, indent=1, ensure_ascii=False)); p.unlink(); continue
         vid = spec["video_id"]
         res = []
         try:
