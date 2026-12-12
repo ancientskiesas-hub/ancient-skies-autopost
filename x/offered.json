@@ -27,11 +27,16 @@
   {
     "slug": "2026-12-12-hera-asteroids-aligned",
     "offered_at": "2026-12-12T19:03:27Z",
-    "status": "approved"
+    "status": "posted"
   },
   {
     "slug": "2026-12-12-bennu-triphosphate",
     "offered_at": "2026-12-12T19:03:27Z",
-    "status": "approved"
+    "status": "posted"
+  },
+  {
+    "slug": "2026-12-12-venus-day-longer-than-year",
+    "offered_at": "2026-12-12T19:58:00Z",
+    "status": "offered"
   }
 ]
