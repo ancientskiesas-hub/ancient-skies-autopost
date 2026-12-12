@@ -48,5 +48,10 @@
     "slug": "2026-12-12-ganymede-aurora-ocean",
     "offered_at": "2026-12-12T20:37:00Z",
     "status": "offered"
+  },
+  {
+    "slug": "2026-12-12-archive-apollo12-lightning",
+    "offered_at": "2026-12-12T20:58:00Z",
+    "status": "offered"
   }
 ]
