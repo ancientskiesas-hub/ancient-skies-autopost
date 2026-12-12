@@ -1,0 +1,43 @@
+name: Post Ancient Skies news to X
+
+# News posts only. Runs when a post is approved and every 15 minutes to catch
+# scheduled ones. tools/x_post.py posts at most one per run, 30+ min apart, 12/day max.
+on:
+  push:
+    branches: [main]
+    paths: ["x/approved/**/post.json"]
+  schedule:
+    - cron: "3,18,33,48 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: x-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install twikit
+      - name: Post the next due item
+        run: python tools/x_post.py
+        env:
+          X_AUTH_TOKEN: ${{ secrets.X_AUTH_TOKEN }}
+          X_CT0: ${{ secrets.X_CT0 }}
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "ancient-skies-x"
+          git config user.email "x@users.noreply.github.com"
+          git add -A x
+          git diff --cached --quiet && exit 0
+          git commit -m "X post update"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done

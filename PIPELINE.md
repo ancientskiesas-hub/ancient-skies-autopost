@@ -175,3 +175,13 @@ Scripts sent Dec 9, 2026 (Dec 9 idea chat):
   - The Heaviest Star Black Hole in Our Galaxy Was Asleep
   - The Best Meteor Shower of 2026 Comes From a Rock, Not a Comet
   - The Shortest Day of the Year Isn't the Coldest. Here's Why
+
+## X (Twitter) news posts — @AncientSkies X account (Matthew, Dec 12, 2026)
+- **News only**: no replies to other accounts, no auto-engagement. On slow news days, post fun space facts instead.
+- Route: unofficial `twikit` (X's website API, no paid key). Matthew chose this knowing X may lock/suspend accounts that use unofficial tools. Signs in with his browser cookies in the `X_AUTH_TOKEN` and `X_CT0` repo secrets (he adds those himself; never put them in a file).
+- Safety limits in `tools/x_post.py`: one post per run, 30+ min apart, max 12 a day. Don't raise them without asking him.
+- Queue: `x/approved/<YYYY-MM-DD>-<slug>/post.json` (+ `image.jpg`). Fields: `text` (no hashtags, no links), optional `image`, `image_alt`, `reply_text` (source link posted as a reply under our post), `post_at` (ISO UTC). `.github/workflows/x-post.yml` posts it and moves the folder to `x/posted/` with `posted.json`. Failures leave `error.txt` in the folder.
+- Images: only free-to-use space-agency images (NASA, ESA, ESA/Webb, ESA/Hubble, ESO, NOIRLab, JPL, JAXA) fetched with the media fetcher (requests/<id>.json). Credit them in the post text ("Image: NASA/JPL-Caltech"). Never news-site or agency-wire photos.
+- Facts: every news fact confirmed against at least two sources before it's offered. Neutral, non-political, no baby/birth framing.
+- Hourly run (scheduled task): offers 1–3 stories (or a fun fact on slow days) with their image; anything Matthew doesn't answer within about an hour is approved automatically.
+- If a post fails with an auth/login error, his cookies expired or X logged him out: ask him to copy fresh `auth_token` and `ct0` cookies into the secrets.

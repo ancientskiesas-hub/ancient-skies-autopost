@@ -1,0 +1,95 @@
+"""Post approved Ancient Skies news posts to X, using twikit (X's website API, no paid API key).
+
+Matthew chose this route knowing the risk: X can lock or suspend accounts that use
+unofficial tools. To keep that risk low, this script is deliberately slow:
+  - at most ONE post per run,
+  - at least MIN_GAP_MIN minutes between posts,
+  - at most DAILY_CAP posts per day (Central time),
+  - it signs in with the browser cookies in the X_AUTH_TOKEN / X_CT0 secrets
+    (no password stored, no repeated logins).
+
+Queue layout (news only, no replies to other accounts):
+  x/approved/<YYYY-MM-DD>-<slug>/post.json
+    {"text": "post text (no hashtags, no links)",
+     "image": "image.jpg",               # optional, in the same folder; free-to-use space-agency image
+     "image_alt": "alt text",            # optional
+     "reply_text": "Source: <link>",     # optional, posted as a reply under our own post
+     "post_at": "2026-12-12T18:00:00Z"}
+After posting, the folder moves to x/posted/ with posted.json (tweet id + time).
+"""
+import asyncio, datetime as dt, json, os, pathlib, shutil, sys
+from zoneinfo import ZoneInfo
+
+from twikit import Client
+
+MIN_GAP_MIN = int(os.environ.get("X_MIN_GAP_MIN", "30"))
+DAILY_CAP = int(os.environ.get("X_DAILY_CAP", "12"))
+ROOT = pathlib.Path("x")
+STATE = ROOT / "state.json"
+CT = ZoneInfo("America/Chicago")
+now = dt.datetime.now(dt.timezone.utc)
+
+
+def parse(ts):
+    return dt.datetime.fromisoformat(ts.replace("Z", "+00:00"))
+
+
+state = json.loads(STATE.read_text()) if STATE.exists() else {"posted": []}
+recent = [parse(t) for t in state["posted"]]
+today = now.astimezone(CT).date()
+if sum(1 for t in recent if t.astimezone(CT).date() == today) >= DAILY_CAP:
+    sys.exit(f"Daily cap of {DAILY_CAP} reached; waiting until tomorrow.")
+if recent and now - max(recent) < dt.timedelta(minutes=MIN_GAP_MIN):
+    sys.exit(f"Last post was under {MIN_GAP_MIN} min ago; waiting.")
+
+due = []
+for f in sorted((ROOT / "approved").glob("*/post.json")):
+    p = json.loads(f.read_text())
+    if parse(p.get("post_at", "1970-01-01T00:00:00Z")) <= now:
+        due.append((parse(p["post_at"]), f.parent, p))
+if not due:
+    sys.exit("Nothing due.")
+due.sort(key=lambda d: d[0])
+_, folder, post = due[0]
+
+if not (os.environ.get("X_AUTH_TOKEN") and os.environ.get("X_CT0")):
+    sys.exit("Missing X_AUTH_TOKEN / X_CT0 secrets.")
+
+
+async def main():
+    client = Client("en-US")
+    client.set_cookies({"auth_token": os.environ["X_AUTH_TOKEN"], "ct0": os.environ["X_CT0"]})
+    media = []
+    if post.get("image"):
+        mid = await client.upload_media(str(folder / post["image"]), wait_for_completion=True)
+        if post.get("image_alt"):
+            try:
+                await client.create_media_metadata(mid, alt_text=post["image_alt"][:1000])
+            except Exception as e:  # alt text is nice-to-have
+                print("alt text skipped:", e)
+        media = [mid]
+    tw = await client.create_tweet(text=post["text"], media_ids=media or None)
+    reply_id = None
+    if post.get("reply_text"):
+        await asyncio.sleep(20)
+        r = await client.create_tweet(text=post["reply_text"], reply_to=tw.id)
+        reply_id = r.id
+    return tw.id, reply_id
+
+
+try:
+    tid, rid = asyncio.run(main())
+except Exception as e:
+    (folder / "error.txt").write_text(f"{now.isoformat()} {type(e).__name__}: {e}\n")
+    print(f"FAILED {folder.name}: {type(e).__name__}: {e}")
+    sys.exit(1)
+
+(folder / "posted.json").write_text(json.dumps({"tweet_id": tid, "reply_id": rid, "posted_at": now.isoformat(),
+                                                 "url": f"https://x.com/i/status/{tid}"}, indent=1))
+(folder / "error.txt").unlink(missing_ok=True)
+dest = ROOT / "posted" / folder.name
+dest.parent.mkdir(parents=True, exist_ok=True)
+shutil.move(str(folder), dest)
+state["posted"] = [t.isoformat() for t in recent if now - t < dt.timedelta(days=2)] + [now.isoformat()]
+STATE.write_text(json.dumps(state, indent=1))
+print(f"Posted {folder.name}: https://x.com/i/status/{tid}")
