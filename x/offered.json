@@ -42,16 +42,19 @@
   {
     "slug": "2026-12-12-otd-apollo17-map-fender",
     "offered_at": "2026-12-12T20:37:00Z",
-    "status": "offered"
+    "status": "auto_approved",
+    "auto_approved": "2026-12-12T21:37:55Z"
   },
   {
     "slug": "2026-12-12-ganymede-aurora-ocean",
     "offered_at": "2026-12-12T20:37:00Z",
-    "status": "offered"
+    "status": "auto_approved",
+    "auto_approved": "2026-12-12T21:37:55Z"
   },
   {
     "slug": "2026-12-12-archive-apollo12-lightning",
     "offered_at": "2026-12-12T20:39:00Z",
-    "status": "offered"
+    "status": "auto_approved",
+    "auto_approved": "2026-12-12T21:37:55Z"
   }
 ]
