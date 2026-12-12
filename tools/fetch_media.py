@@ -10,7 +10,8 @@ import json, os, pathlib, re, sys, urllib.parse
 import requests
 
 ALLOWED = ("nasa.gov", "esa.int", "stsci.edu", "stsci-opo.org", "esawebb.org", "esahubble.org", "jpl.nasa.gov",
-           "caltech.edu", "chandra.cfa.harvard.edu", "chandra.harvard.edu", "noirlab.edu", "eso.org", "jaxa.jp", "ligo.org", "gwosc.org")
+           "caltech.edu", "chandra.cfa.harvard.edu", "chandra.harvard.edu", "noirlab.edu", "eso.org", "jaxa.jp", "ligo.org", "gwosc.org",
+           "solarsystemscope.com")  # CC BY 4.0 planet texture maps (credit: Solar System Scope)
 UA = {"User-Agent": "AncientSkiesMediaFetcher/1.0 (+https://www.ancientskies.org)"}
 MAX = 60 * 1024 * 1024
 
