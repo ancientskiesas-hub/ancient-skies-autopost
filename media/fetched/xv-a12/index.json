@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://images-assets.nasa.gov/video/KSC-1969-MH-NAS01-0001-Apollo_12_Pinpoint_for_Science-B_425/KSC-1969-MH-NAS01-0001-Apollo_12_Pinpoint_for_Science-B_425~small.mp4",
+    "error": "file over 60 MB"
+  },
+  {
+    "url": "https://images-assets.nasa.gov/video/KSC-1969-MH-NAS01-0001-Apollo_12_Pinpoint_for_Science-B_425/KSC-1969-MH-NAS01-0001-Apollo_12_Pinpoint_for_Science-B_425.vtt",
+    "file": "KSC-1969-MH-NAS01-0001-Apollo_12_Pinpoint_for_Science-B_425.vtt",
+    "bytes": 51
+  },
+  {
+    "url": "https://images-assets.nasa.gov/video/KSC-1969-MH-NAS01-0001-Apollo_12_Pinpoint_for_Science-B_425/metadata.json",
+    "file": "metadata.json",
+    "bytes": 7572
+  }
+]
