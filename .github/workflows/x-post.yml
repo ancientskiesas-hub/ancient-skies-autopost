@@ -21,6 +21,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   post:
@@ -47,3 +48,10 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "X post update"
           for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Wake again for the next approved post
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls x/approved/*/post.json >/dev/null 2>&1 || exit 0
+          gh workflow run x-post-timer.yml --repo "$GITHUB_REPOSITORY" --ref main

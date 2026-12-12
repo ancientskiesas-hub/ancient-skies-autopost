@@ -1,0 +1,54 @@
+name: X post timer
+
+# Wakes the X poster when the next approved post is due, so posts don't depend on
+# GitHub's cron (which can skip or lag for long stretches). Started by x-post.yml
+# whenever approved posts are still waiting. Only the newest timer is kept.
+# The poster's own limits (15+ min apart, 12/day) still apply.
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: x-post-timer
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: x
+      - name: Work out when the next post is due
+        id: next
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib, datetime as dt
+          P = lambda s: dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+          now = dt.datetime.now(dt.timezone.utc)
+          root = pathlib.Path("x")
+          times = [P(json.loads(f.read_text()).get("post_at", "1970-01-01T00:00:00Z"))
+                   for f in (root / "approved").glob("*/post.json")
+                   if not (f.parent / "error.txt").exists()]  # failed posts wait for a person
+          if not times:
+              print("wait=-1"); raise SystemExit
+          st = root / "state.json"
+          posted = [P(t) for t in json.loads(st.read_text())["posted"]] if st.exists() else []
+          nxt = max([min(times)] + [max(posted) + dt.timedelta(minutes=15, seconds=30)] * bool(posted))
+          wait = (nxt - now).total_seconds()
+          if wait <= 0:  # poster just ran and couldn't post something due: don't spin, retry later
+              wait = 15 * 60
+          print(f"wait={int(min(wait, 340 * 60)) + 20}")
+          PY
+      - name: Sleep until then
+        if: steps.next.outputs.wait != '-1'
+        run: echo "Sleeping ${{ steps.next.outputs.wait }} s"; sleep ${{ steps.next.outputs.wait }}
+      - name: Start the poster
+        if: steps.next.outputs.wait != '-1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run x-post.yml --repo "$GITHUB_REPOSITORY" --ref main
