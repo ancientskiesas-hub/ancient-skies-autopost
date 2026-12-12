@@ -9,6 +9,11 @@ on:
   schedule:
     - cron: "3,18,33,48 * * * *"
   workflow_dispatch:
+    inputs:
+      min_gap:
+        description: "Minutes between posts for this run only (default 30)"
+        required: false
+        default: "30"
 
 concurrency:
   group: x-post
@@ -32,6 +37,7 @@ jobs:
         env:
           X_AUTH_TOKEN: ${{ secrets.X_AUTH_TOKEN }}
           X_CT0: ${{ secrets.X_CT0 }}
+          X_MIN_GAP_MIN: ${{ inputs.min_gap || '30' }}
       - name: Save results
         if: always()
         run: |
