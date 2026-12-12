@@ -92,6 +92,31 @@ def _patch_twikit_transaction():
 _patch_twikit_transaction()
 
 
+def _patch_twikit_tweet_parsing():
+    """X's user objects no longer match twikit 2.3.3 (KeyError: 'urls'), so create_tweet posts the tweet
+    and then crashes reading the reply. Fall back to just the new tweet's id so we never post twice."""
+    import types
+    from twikit.client import client as cl
+    orig = cl.tweet_from_data
+
+    def safe_tweet_from_data(client, data):
+        try:
+            return orig(client, data)
+        except Exception as e:
+            r = data.get("result", data) if isinstance(data, dict) else {}
+            r = r.get("tweet", r)
+            tid = r.get("rest_id") or (r.get("legacy") or {}).get("id_str")
+            if not tid:
+                raise
+            print(f"tweet {tid} posted; twikit couldn't parse the response ({type(e).__name__}: {e})")
+            return types.SimpleNamespace(id=tid)
+
+    cl.tweet_from_data = safe_tweet_from_data
+
+
+_patch_twikit_tweet_parsing()
+
+
 async def main():
     client = Client("en-US")
     client.set_cookies({"auth_token": os.environ["X_AUTH_TOKEN"], "ct0": os.environ["X_CT0"]})
@@ -112,8 +137,11 @@ async def main():
     reply_id = None
     if post.get("reply_text"):
         await asyncio.sleep(20)
-        r = await client.create_tweet(text=post["reply_text"], reply_to=tw.id)
-        reply_id = r.id
+        try:  # the main post is already up: never let a failed source reply cause a re-post
+            r = await client.create_tweet(text=post["reply_text"], reply_to=tw.id)
+            reply_id = r.id
+        except Exception as e:
+            print(f"source reply failed: {type(e).__name__}: {e}")
     return tw.id, reply_id
 
 
