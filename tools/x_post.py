@@ -13,6 +13,8 @@ Queue layout (news only, no replies to other accounts):
     {"text": "post text (no hashtags, no links)",
      "image": "image.jpg",               # optional, in the same folder; free-to-use space-agency image
      "image_alt": "alt text",            # optional
+     "video": "clip.mp4",                # optional instead of image: short space-agency clip (MP4 H.264, <=2:20, <=50 MB)
+     "gif": "clip.gif",                  # optional instead of image: animated GIF (<=15 MB)
      "reply_text": "Source: <link>",     # optional, posted as a reply under our own post
      "post_at": "2026-12-12T18:00:00Z"}
 After posting, the folder moves to x/posted/ with posted.json (tweet id + time).
@@ -60,7 +62,11 @@ async def main():
     client = Client("en-US")
     client.set_cookies({"auth_token": os.environ["X_AUTH_TOKEN"], "ct0": os.environ["X_CT0"]})
     media = []
-    if post.get("image"):
+    if post.get("video") or post.get("gif"):
+        name, cat = (post["video"], "tweet_video") if post.get("video") else (post["gif"], "tweet_gif")
+        mid = await client.upload_media(str(folder / name), wait_for_completion=True, media_category=cat)
+        media = [mid]
+    elif post.get("image"):
         mid = await client.upload_media(str(folder / post["image"]), wait_for_completion=True)
         if post.get("image_alt"):
             try:
