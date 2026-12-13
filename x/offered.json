@@ -110,5 +110,10 @@
   "offered_at": "2026-12-13T21:58:06Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-13T22:56:32Z"
+ },
+ {
+  "slug": "2026-12-13-webb-storm58-exomoons",
+  "offered_at": "2026-12-13T23:04:49Z",
+  "status": "offered"
  }
 ]
