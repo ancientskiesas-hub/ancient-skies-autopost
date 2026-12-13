@@ -1,95 +1,96 @@
 [
-  {
-    "slug": "2026-12-12-roman-arrives-l2",
-    "offered_at": "2026-12-12T17:08:45Z",
-    "status": "posted"
-  },
-  {
-    "slug": "2026-12-12-geminids-peak",
-    "offered_at": "2026-12-12T17:08:45Z",
-    "status": "posted"
-  },
-  {
-    "slug": "2026-12-12-voyager1-data-again",
-    "offered_at": "2026-12-12T17:55:39Z",
-    "status": "posted"
-  },
-  {
-    "slug": "2026-12-12-perseverance-radio-odyssey",
-    "offered_at": "2026-12-12T17:55:39Z",
-    "status": "posted"
-  },
-  {
-    "slug": "2026-12-12-bepicolombo-separation",
-    "offered_at": "2026-12-12T17:55:39Z",
-    "status": "posted"
-  },
-  {
-    "slug": "2026-12-12-hera-asteroids-aligned",
-    "offered_at": "2026-12-12T19:03:27Z",
-    "status": "posted"
-  },
-  {
-    "slug": "2026-12-12-bennu-triphosphate",
-    "offered_at": "2026-12-12T19:03:27Z",
-    "status": "posted"
-  },
-  {
-    "slug": "2026-12-12-venus-day-longer-than-year",
-    "offered_at": "2026-12-12T19:52:00Z",
-    "status": "skipped"
-  },
-  {
-    "slug": "2026-12-12-otd-apollo17-map-fender",
-    "offered_at": "2026-12-12T20:37:00Z",
-    "status": "auto_approved",
-    "auto_approved": "2026-12-12T21:37:55Z"
-  },
-  {
-    "slug": "2026-12-12-ganymede-aurora-ocean",
-    "offered_at": "2026-12-12T20:37:00Z",
-    "status": "auto_approved",
-    "auto_approved": "2026-12-12T21:37:55Z"
-  },
-  {
-    "slug": "2026-12-12-archive-apollo12-lightning",
-    "offered_at": "2026-12-12T20:39:00Z",
-    "status": "auto_approved",
-    "auto_approved": "2026-12-12T21:37:55Z"
-  },
-  {
-    "slug": "2026-12-12-otd-uhuru-xray",
-    "offered_at": "2026-12-12T21:54:00Z",
-    "status": "approved",
-    "approved": "2026-12-12T22:04:11Z"
-  },
-  {
-    "slug": "2026-12-12-otd-oscar1-ham-satellite",
-    "offered_at": "2026-12-12T21:54:00Z",
-    "status": "approved",
-    "approved": "2026-12-12T22:04:11Z"
-  },
-  {
-    "slug": "2026-12-13-otd-betelgeuse-first-star-size",
-    "offered_at": "2026-12-13T15:00:12Z",
-    "status": "auto_approved",
-    "auto_approved": "2026-12-13T15:57:43Z"
-  },
-  {
-    "slug": "2026-12-13-otd-gordo-monkey-jupiter",
-    "offered_at": "2026-12-13T16:03:26Z",
-    "status": "auto_approved",
-    "auto_approved": "2026-12-13T16:56:51Z"
-  },
-  {
-    "slug": "2026-12-13-artemis-castor-kick-stage",
-    "offered_at": "2026-12-13T17:02:41Z",
-    "status": "auto_approved",
-    "auto_approved": "2026-12-13T18:00:02Z"
-  },
-  {
-    "slug": "2026-12-13-otd-relay1-japan-tv",
-    "offered_at": "2026-12-13T18:01:48Z",
-    "status": "offered"
-  }
+ {
+  "slug": "2026-12-12-roman-arrives-l2",
+  "offered_at": "2026-12-12T17:08:45Z",
+  "status": "posted"
+ },
+ {
+  "slug": "2026-12-12-geminids-peak",
+  "offered_at": "2026-12-12T17:08:45Z",
+  "status": "posted"
+ },
+ {
+  "slug": "2026-12-12-voyager1-data-again",
+  "offered_at": "2026-12-12T17:55:39Z",
+  "status": "posted"
+ },
+ {
+  "slug": "2026-12-12-perseverance-radio-odyssey",
+  "offered_at": "2026-12-12T17:55:39Z",
+  "status": "posted"
+ },
+ {
+  "slug": "2026-12-12-bepicolombo-separation",
+  "offered_at": "2026-12-12T17:55:39Z",
+  "status": "posted"
+ },
+ {
+  "slug": "2026-12-12-hera-asteroids-aligned",
+  "offered_at": "2026-12-12T19:03:27Z",
+  "status": "posted"
+ },
+ {
+  "slug": "2026-12-12-bennu-triphosphate",
+  "offered_at": "2026-12-12T19:03:27Z",
+  "status": "posted"
+ },
+ {
+  "slug": "2026-12-12-venus-day-longer-than-year",
+  "offered_at": "2026-12-12T19:52:00Z",
+  "status": "skipped"
+ },
+ {
+  "slug": "2026-12-12-otd-apollo17-map-fender",
+  "offered_at": "2026-12-12T20:37:00Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-12T21:37:55Z"
+ },
+ {
+  "slug": "2026-12-12-ganymede-aurora-ocean",
+  "offered_at": "2026-12-12T20:37:00Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-12T21:37:55Z"
+ },
+ {
+  "slug": "2026-12-12-archive-apollo12-lightning",
+  "offered_at": "2026-12-12T20:39:00Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-12T21:37:55Z"
+ },
+ {
+  "slug": "2026-12-12-otd-uhuru-xray",
+  "offered_at": "2026-12-12T21:54:00Z",
+  "status": "approved",
+  "approved": "2026-12-12T22:04:11Z"
+ },
+ {
+  "slug": "2026-12-12-otd-oscar1-ham-satellite",
+  "offered_at": "2026-12-12T21:54:00Z",
+  "status": "approved",
+  "approved": "2026-12-12T22:04:11Z"
+ },
+ {
+  "slug": "2026-12-13-otd-betelgeuse-first-star-size",
+  "offered_at": "2026-12-13T15:00:12Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-13T15:57:43Z"
+ },
+ {
+  "slug": "2026-12-13-otd-gordo-monkey-jupiter",
+  "offered_at": "2026-12-13T16:03:26Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-13T16:56:51Z"
+ },
+ {
+  "slug": "2026-12-13-artemis-castor-kick-stage",
+  "offered_at": "2026-12-13T17:02:41Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-13T18:00:02Z"
+ },
+ {
+  "slug": "2026-12-13-otd-relay1-japan-tv",
+  "offered_at": "2026-12-13T18:01:48Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-13T18:57:16Z"
+ }
 ]
