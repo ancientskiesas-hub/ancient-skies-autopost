@@ -68,5 +68,10 @@
     "offered_at": "2026-12-12T21:54:00Z",
     "status": "approved",
     "approved": "2026-12-12T22:04:11Z"
+  },
+  {
+    "slug": "2026-12-13-otd-betelgeuse-first-star-size",
+    "offered_at": "2026-12-13T15:00:12Z",
+    "status": "offered"
   }
 ]
