@@ -112,7 +112,8 @@ def _patch_twikit_tweet_parsing():
             r = r.get("tweet", r)
             tid = r.get("rest_id") or (r.get("legacy") or {}).get("id_str")
             if not tid:
-                raise
+                # X returned no tweet (often a silent media/spam rejection): report what came back instead of a bare raise
+                raise RuntimeError(f"X returned no tweet ({type(e).__name__}: {e}); response: {str(data)[:300]}")
             print(f"tweet {tid} posted; twikit couldn't parse the response ({type(e).__name__}: {e})")
             return types.SimpleNamespace(id=tid)
 
