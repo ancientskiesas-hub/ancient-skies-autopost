@@ -74,5 +74,10 @@
     "offered_at": "2026-12-13T15:00:12Z",
     "status": "auto_approved",
     "auto_approved": "2026-12-13T15:57:43Z"
+  },
+  {
+    "slug": "2026-12-13-otd-gordo-monkey-jupiter",
+    "offered_at": "2026-12-13T16:03:26Z",
+    "status": "offered"
   }
 ]
