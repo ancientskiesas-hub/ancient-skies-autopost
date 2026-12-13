@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://www.eso.org/public/archives/images/large/eso2003a.jpg",
+    "file": "eso2003a.jpg",
+    "bytes": 33916
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/PIA16680/PIA16680~orig.jpg",
+    "title": "Betelgeuse Enigmatic Environment",
+    "credit": "ESA/Herschel/PACS/L. Decin et al.",
+    "date": "2013-01-22",
+    "page": "https://images.nasa.gov/details/PIA16680",
+    "file": "PIA16680_orig.jpg",
+    "bytes": 40760
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/PIA21644/PIA21644~orig.jpg",
+    "title": "Jupiter Ring, With Orion",
+    "credit": "NASA/JPL-Caltech/SwRI",
+    "date": "2017-05-25",
+    "page": "https://images.nasa.gov/details/PIA21644",
+    "file": "PIA21644_orig.jpg",
+    "bytes": 51466
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/PIA05546/PIA05546~orig.jpg",
+    "title": "Stars in Orion as Seen from Mars",
+    "credit": "NASA/JPL/Cornell",
+    "date": "2004-03-11",
+    "page": "https://images.nasa.gov/details/PIA05546",
+    "file": "PIA05546_orig.jpg",
+    "bytes": 22378
+  }
+]
