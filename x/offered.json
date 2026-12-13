@@ -84,6 +84,7 @@
   {
     "slug": "2026-12-13-artemis-castor-kick-stage",
     "offered_at": "2026-12-13T17:02:41Z",
-    "status": "offered"
+    "status": "auto_approved",
+    "auto_approved": "2026-12-13T18:00:02Z"
   }
 ]
