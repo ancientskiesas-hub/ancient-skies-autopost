@@ -92,5 +92,10 @@
   "offered_at": "2026-12-13T18:01:48Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-13T18:57:16Z"
+ },
+ {
+  "slug": "2026-12-13-otd-change2-toutatis",
+  "offered_at": "2026-12-13T18:58:09Z",
+  "status": "offered"
  }
 ]
