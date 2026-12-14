@@ -187,6 +187,7 @@
  {
   "slug": "2026-12-14-otd-weston-meteorite-1807",
   "offered_at": "2026-12-14T21:52:52Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-14T22:50:10Z"
  }
 ]
