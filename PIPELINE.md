@@ -161,6 +161,19 @@ Scripts sent Dec 9, 2026 (all in the Dec 8 idea chat):
 Scripts sent Dec 9, 2026 (Dec 9 idea chat):
 - Shorts, waiting for voiceover: none (all six received Dec 9, recorded before the CTA lines were added; fine per Matthew)
 
+Scripts sent Dec 14, 2026 (Dec 11 idea chat, picked Mon Dec 14):
+- Shorts, waiting for voiceover:
+  - Two Shadows on Jupiter on Christmas Eve
+  - NASA's Spacecraft Just Looked Back at Earth (Europa Clipper)
+  - Your Telescope vs. Hubble: Saturn
+  - The Demon Star That Blinks (Algol)
+  - The Meteor Shower Nobody Watches (Ursids)
+- Long-form, picked, scripts being written (add to waiting list when sent):
+  - The Longest Night: Why Ancient People Feared the Winter Solstice (first; must post before Dec 21)
+  - Voyager: How Much Longer Can Humanity's Farthest Machine Survive?
+  - What NASA Is Really Building at the Moon's South Pole
+- Matthew (Dec 14) is debating scrapping the Dec 4 long-form backlog; keep reminding until he decides.
+
 - Received (being built):
   - Dec 9 batch 2 Shorts (approved, thumbnails in): IMAP filament (Tue 12/15 17:00), Moon house (Wed 12/16 12:00), Mars brighter (Wed 12/16 17:00), Supernova 1987A (Thu 12/17 17:00), Christmas Tree Cluster (Mon 12/21 12:00) queued · Webb moons (NEWS) queued Thu 12/10 15:30 CT as a one-off 3rd post that day (Matthew, Dec 10)
   - Dec 9 Shorts: The Star From Project Hail Mary Is Real (queued Fri 12/11 17:00, 3-post exception) · Andromeda Is Bigger Than the Full Moon (queued Thu 12/17 12:00, spaced from How Far Can Your Eyes See) · This Planet Is About to Vanish (queued Tue 12/15 12:00)
