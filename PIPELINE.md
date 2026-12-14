@@ -7,6 +7,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
    - Mon–Fri around noon CT: 5–10 Short ideas built on trends, holidays and big space news.
    - Mon + Fri: also 3–5 long-form ideas.
    - Each idea is tagged **NEWS – same day** or **EVERGREEN – schedule ahead**.
+   - **Never recycle a topic (Matthew, Dec 14, 2026).** Before suggesting anything, check every title in queue/posted/, queue/approved/, the "Pending voiceovers" list below and the scene/timing names in studio/timing/ and studio/scenes/, and drop any idea whose subject was already covered (e.g. Star of Bethlehem, Christmas Eve supermoon, Geminids, Roman first images are done). If an idea only partly overlaps, say so in the pitch.
 2. **Matthew picks** ideas in that chat.
 3. **Scripts**: written in his tone (laid-back, curious, never know-it-all).
    - Shorts use the short-form-script skill; long-form uses the ancient-skies-script skill.
@@ -174,6 +175,14 @@ Scripts sent Dec 14, 2026 (Dec 11 idea chat, picked Mon Dec 14):
   - What NASA Is Really Building at the Moon's South Pole
 - Tentative Short slots (confirm at queue time): Algol + Jupiter Fri 12/18, Saturn Sat 12/19, Ursids Mon 12/21 17:00, Europa Clipper Tue 12/22 12:00.
 - Matthew (Dec 14) is debating scrapping the Dec 4 long-form backlog; keep reminding until he decides.
+
+Scripts sent Dec 14, 2026 (Dec 14 idea chat):
+- Shorts, waiting for voiceover:
+  - We Just Searched 2 Trillion Stars for Aliens (MeerKAT SETI)
+  - China Just Grabbed a Piece of Earth's Quasi-Moon (Tianwen-2 / Kamo'oalewa)
+  - A Dying Star Just Threw a Storm as Big as Saturn's Orbit (Mira)
+  - Starship Is About to Fly Again (Flight 16, NET Dec 16; post before launch or rework into a result Short if it slips past posting)
+- Geminids "tonight" Short: on hold (overlaps the Dec 9 Geminids Short and today already has 2 posts); only if Matthew says go.
 
 - Received (being built):
   - Dec 9 batch 2 Shorts (approved, thumbnails in): IMAP filament (Tue 12/15 17:00), Moon house (Wed 12/16 12:00), Mars brighter (Wed 12/16 17:00), Supernova 1987A (Thu 12/17 17:00), Christmas Tree Cluster (Mon 12/21 12:00) queued · Webb moons (NEWS) queued Thu 12/10 15:30 CT as a one-off 3rd post that day (Matthew, Dec 10)
