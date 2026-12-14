@@ -170,5 +170,10 @@
   "offered_at": "2026-12-14T18:57:03Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-14T19:49:56Z"
+ },
+ {
+  "slug": "2026-12-14-otd-tycho-brahe-born",
+  "offered_at": "2026-12-14T19:54:15Z",
+  "status": "offered"
  }
 ]
