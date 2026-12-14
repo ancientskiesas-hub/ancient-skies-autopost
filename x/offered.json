@@ -189,5 +189,10 @@
   "offered_at": "2026-12-14T21:52:52Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-14T22:50:10Z"
+ },
+ {
+  "slug": "2026-12-14-deepcut-huygens-titan-bounce",
+  "offered_at": "2026-12-14T23:00:15Z",
+  "status": "offered"
  }
 ]
