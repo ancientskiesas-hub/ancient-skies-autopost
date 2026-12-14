@@ -134,5 +134,20 @@
   "offered_at": "2026-12-14T03:04:36Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-14T04:03:43Z"
+ },
+ {
+  "slug": "2026-12-14-chandra-bh-pair",
+  "offered_at": "2026-12-14T15:03:00Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-14-otd-mariner2-venus",
+  "offered_at": "2026-12-14T15:03:00Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-14-otd-change3-landing",
+  "offered_at": "2026-12-14T15:03:00Z",
+  "status": "offered"
  }
 ]
