@@ -168,10 +168,11 @@ Scripts sent Dec 14, 2026 (Dec 11 idea chat, picked Mon Dec 14):
   - Your Telescope vs. Hubble: Saturn
   - The Demon Star That Blinks (Algol)
   - The Meteor Shower Nobody Watches (Ursids)
-- Long-form, picked, scripts being written (add to waiting list when sent):
-  - The Longest Night: Why Ancient People Feared the Winter Solstice (first; must post before Dec 21)
+- Long-form, waiting for voiceover (scripts sent Dec 14 as docs + .txt):
+  - The Longest Night: Why Ancient People Feared the Winter Solstice (must post before Mon Dec 21; suggested Sat 12/19)
   - Voyager: How Much Longer Can Humanity's Farthest Machine Survive?
   - What NASA Is Really Building at the Moon's South Pole
+- Tentative Short slots (confirm at queue time): Algol + Jupiter Fri 12/18, Saturn Sat 12/19, Ursids Mon 12/21 17:00, Europa Clipper Tue 12/22 12:00.
 - Matthew (Dec 14) is debating scrapping the Dec 4 long-form backlog; keep reminding until he decides.
 
 - Received (being built):
