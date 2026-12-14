@@ -162,6 +162,12 @@
  {
   "slug": "2026-12-14-otd-apollo17-liftoff-camera",
   "offered_at": "2026-12-14T18:00:30Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-14T18:57:03Z"
+ },
+ {
+  "slug": "2026-12-14-deepcut-mariner4-pastel",
+  "offered_at": "2026-12-14T18:57:03Z",
   "status": "offered"
  }
 ]
