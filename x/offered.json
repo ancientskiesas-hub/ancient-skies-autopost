@@ -176,5 +176,10 @@
   "offered_at": "2026-12-14T19:54:15Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-14T20:50:51Z"
+ },
+ {
+  "slug": "2026-12-14-deepcut-galileo-probe-dry-spot",
+  "offered_at": "2026-12-14T20:57:16Z",
+  "status": "offered"
  }
 ]
