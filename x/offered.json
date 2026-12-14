@@ -116,5 +116,10 @@
   "offered_at": "2026-12-13T23:04:49Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-14T00:04:31Z"
+ },
+ {
+  "slug": "2026-12-13-otd-apollo17-tracys-rock",
+  "offered_at": "2026-12-14T00:59:17Z",
+  "status": "offered"
  }
 ]
