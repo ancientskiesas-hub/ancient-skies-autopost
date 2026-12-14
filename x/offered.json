@@ -122,5 +122,10 @@
   "offered_at": "2026-12-14T00:59:17Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-14T01:54:28Z"
+ },
+ {
+  "slug": "2026-12-13-deepcut-apollo16-moon-telescope",
+  "offered_at": "2026-12-14T01:56:21Z",
+  "status": "offered"
  }
 ]
