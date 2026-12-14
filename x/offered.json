@@ -156,6 +156,7 @@
  {
   "slug": "2026-12-14-otd-wise-launch",
   "offered_at": "2026-12-14T17:00:31Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-14T17:58:53Z"
  }
 ]
