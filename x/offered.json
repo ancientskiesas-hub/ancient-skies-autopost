@@ -214,5 +214,20 @@
   "status": "expired",
   "expired": "2026-12-15T02:59:00Z",
   "note": "daily cap (12/day Central) reached for Dec 14; on-this-day post would be stale on Dec 15"
+ },
+ {
+  "slug": "2026-12-15-otd-marius-andromeda",
+  "offered_at": "2026-12-15T15:00:15Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-15-otd-venera7-landing",
+  "offered_at": "2026-12-15T15:00:15Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-15-otd-vega1-launch",
+  "offered_at": "2026-12-15T15:00:15Z",
+  "status": "offered"
  }
 ]
