@@ -257,6 +257,7 @@
  {
   "slug": "2026-12-15-ballistic-mixing-monster-star",
   "offered_at": "2026-12-15T19:02:00Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-15T19:59:07Z"
  }
 ]
