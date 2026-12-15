@@ -1,5 +1,7 @@
 {
  "text": "SpaceX wants to catch both halves of Starship on Flight 16 🚀\n\nThe plan: fly the Super Heavy booster and the upper stage back to the launch tower at Starbase, Texas. Earliest try is Sunday, Dec. 20, in a 75-minute window from 3 pm CT, pending regulatory approval.",
  "reply_text": "Source: https://interestingengineering.com/space/spacex-targets-historic-double-rocket-catch",
- "post_at": "2026-12-15T18:39:03Z"
+ "post_at": "2026-12-15T18:52:24Z",
+ "retries": 1,
+ "last_error": "2026-12-15T18:42:24.204712+00:00 DuplicateTweet: Authorization: Status is a duplicate. (187)"
 }
