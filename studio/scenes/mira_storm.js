@@ -435,10 +435,11 @@ export async function config(caps) {
     return { scene: S.scene, camera: S.c, bloom: [0.85, 0.55, 0.45], exposure: 1.0,
       update(lt, dur, t) { const g = ease(ramp(t, tOwn - 0.2, tLike + 0.6)); const R = lerp(px2w(S.c, 120, d), Rmax, g);
         sun.scale.setScalar(R); rg.scale.setScalar(R * 1.002); const m = clamp((g - 0.15) / 0.5);
-        sun.visible = m < 0.99; rg.visible = m > 0.01;
+        sun.visible = m < 0.5; rg.visible = m >= 0.5; S._k = Math.max(0, 1 - Math.abs(m - 0.5) * 5); S._R = R;
         sun.traverse((o) => { if (o.material) { o.material.transparent = true; o.material.opacity = 1 - m; } }); rg.traverse((o) => { if (o.material) { o.material.transparent = true; o.material.opacity = m; } });
         sun.userData.uni.t.value = t; rg.userData.uni.t.value = t; earth.rotation.y = t * 0.3; pl.color.setRGB(1, lerp(0.95, 0.55, m), lerp(0.8, 0.35, m)); },
       overlay(ctx, lt, dur, t) {
+        if (S._k > 0.001) { const cp = project(center, S.c); const rr = 520; const gr = ctx.createRadialGradient(cp.x, cp.y, 0, cp.x, cp.y, rr); gr.addColorStop(0, `rgba(255,236,200,${0.95 * S._k})`); gr.addColorStop(0.45, `rgba(255,190,120,${0.6 * S._k})`); gr.addColorStop(1, 'rgba(255,150,80,0)'); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = gr; ctx.fillRect(cp.x - rr, cp.y - rr, rr * 2, rr * 2); ctx.restore(); }
         bigText(ctx, 'A FEW BILLION YEARS', W / 2, 330, { size: 104, color: GOLD, alpha: ramp(t, tBillion, tBillion + 0.2), pop: pop(t, tBillion), glow: GLOW });
         const ep = project(earth.position, S.c); tag(ctx, 'Earth', ep.x - 20, ep.y + 70, ramp(t, tFew, tFew + 0.3), { size: 28 });
         credit(ctx, 'Illustration');
