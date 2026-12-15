@@ -3,5 +3,7 @@
  "reply_text": "Source: https://www.nasa.gov/missions/gemini/dual-gemini-flights-achieved-crucial-spaceflight-milestones/",
  "image": "image.jpg",
  "image_alt": "Gemini 7 seen from Gemini 6A in orbit on Dec. 15, 1965: a white and black cone-shaped capsule with a gold-foil base, floating above the blue Earth and white clouds, with the curve of the horizon behind it.",
- "post_at": "2026-12-15T18:55:03Z"
+ "post_at": "2026-12-15T19:07:42Z",
+ "retries": 1,
+ "last_error": "2026-12-15T18:57:42.378532+00:00 CouldNotTweet: {'code': 226, 'extensions': {'code': 226, 'kind': 'Permissions', 'name': 'AuthorizationError', 'source': 'Client'}, 'kind': 'Permissions', 'locations': [{'column': 3, 'line': 18}], 'message': \"Authorization: This request looks like it might be automated. To protect our users from spam and other mali"
 }
