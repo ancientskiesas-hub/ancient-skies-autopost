@@ -259,5 +259,10 @@
   "offered_at": "2026-12-15T19:02:00Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-15T19:59:07Z"
+ },
+ {
+  "slug": "2026-12-15-deepcut-mercury-weird-terrain",
+  "offered_at": "2026-12-15T20:02:30Z",
+  "status": "offered"
  }
 ]
