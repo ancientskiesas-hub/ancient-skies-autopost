@@ -243,11 +243,15 @@
  {
   "slug": "2026-12-15-starship-flight16-double-catch",
   "offered_at": "2026-12-15T18:03:00Z",
-  "status": "offered"
+  "status": "approved",
+  "approved": "2026-12-15T18:39:03Z",
+  "note": "Matthew 👍 (both)"
  },
  {
   "slug": "2026-12-15-otd-gemini6a-rendezvous",
   "offered_at": "2026-12-15T18:03:00Z",
-  "status": "offered"
+  "status": "approved",
+  "approved": "2026-12-15T18:39:03Z",
+  "note": "Matthew 👍 (both)"
  }
 ]
