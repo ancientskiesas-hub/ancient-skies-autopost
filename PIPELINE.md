@@ -18,7 +18,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
    - Always add the Ancient Skies music bed under the cleaned voice: `python studio/audio/add_music.py voice.wav final_audio.wav` (add `--clips clips.json` so the music fades out around real NASA sound clips). Use `final_audio.wav` as the video's audio track.
    - Make the scene (studio/, three.js engine), send stills, render, and send the video for approval.
    - **Quality stop**: nothing goes in the queue until he says it's approved.
-6. **Thumbnails**: once a batch is approved, Claude sends all its ChatGPT thumbnail prompts in one message. Matthew makes them in ChatGPT and sends the images back; each becomes `thumbnail.jpg` in its video's folder.
+6. **Thumbnails** (Matthew, Dec 15, 2026: thumbnails are made in **Google Gemini** from now on, not ChatGPT): once a batch is approved, Claude sends all its Gemini thumbnail prompts in one message. Matthew makes them in Gemini and sends the images back; each becomes `thumbnail.jpg` in its video's folder.
 7. **Queue**: on approval, commit `queue/approved/<YYYY-MM-DD>-<slug>/` with `meta.json` (+ `video.mp4` for Shorts). For long-form, push the video as 95 MB pieces (`split -b 95M -d -a 2 video.mp4 parts/part`) on its own branch `media/<slug>`, a few pieces per push. Then set `parts_branch` and `sha256` in meta.json. The uploader rebuilds the video, checks it, and deletes the branch after posting. Claude sessions can't create GitHub Releases.
 8. **Post**: `.github/workflows/upload.yml` starts on every approval push, then waits for each video's `post_at` itself (`tools/upload_loop.py`), handing over to a fresh run before GitHub's 6-hour limit. A half-hourly schedule restarts it if the chain ever stops.
    - Posts at `post_at` to YouTube + Facebook + Instagram, records the IDs in `uploaded.json`, then moves the folder to `queue/posted/`.
@@ -81,7 +81,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Big files too large for chat: if his PC is connected, also deliver to Videos\Ancient Skies Renders, split into pieces under 400 MB plus a JOIN-FULL-VIDEO.bat.
 - Packaging with every video: YouTube title, long description (~500 characters) and hashtags, Facebook/Instagram Reels caption and hashtags (no TikTok). Long-form descriptions always include "My website: https://www.ancientskies.org/" and the Audible link https://amzn.to/4r41CtB with the current deal (3 months at $0.99/mo + $20 bonus, renews at $8.99/mo, ends Dec 28, 2026). Shorts never mention Audible.
 - Long-form descriptions also always include chapter timestamps (Matthew, Dec 9, 2026). Put a "Chapters:" list right after the opening paragraph. It starts at 0:00, has at least 3 chapters each 10+ seconds long, and takes its times from the final caption timing. To change a video that is already on YouTube (description, chapters), push queue/updates/<name>.json with {"video_id", "description"}. The Update YouTube videos workflow applies it and logs the result in queue/updates/done/. {"video_id", "captions": true} saves YouTube's captions to queue/updates/captions/. To change text across every video at once (e.g. a new Audible deal), push {"replace_all": {"only_if_contains": "amzn.to/4r41CtB", "find_regex": "<regex for the old deal text>", "replace": "<new text>", "dry_run": true}}: the dry run lists each before/after in queue/updates/done/; after Matthew approves, push it again with "dry_run": false.
-- Thumbnails: batch of ChatGPT prompts after approval (see the loop above).
+- Thumbnails: batch of Google Gemini prompts after approval (see the loop above). Gemini replaced ChatGPT for thumbnails on Dec 15, 2026.
 - Never use his last name anywhere. Never mention Grand Theft Matty or Planet Multiverse.
 
 ## Real images rule
@@ -103,6 +103,7 @@ Matthew, Dec 7, 2026:
 - Long-form: at most one per day, preferably every other day so they're spaced out; it takes one of the day's two slots.
 - Check queue/approved/ for what's already booked before picking a time.
 - One-off exception (Matthew, Dec 10, 2026): Thu Dec 10 has 3 posts (Webb moons at 15:30 CT).
+- One-off exception (Matthew, Dec 15, 2026): Tue Dec 15 has 3 posts; Starship Flight 16 goes out at 14:30 CT, the day before its NET Dec 16 launch.
 - One-off exception (Matthew, Dec 9, 2026): Fri Dec 11 may have 3 posts; The Star From Project Hail Mary Is Real goes out Fri Dec 11 at 17:00 CT (movie re-release day).
 - Long-form slots (Matthew, Dec 8, 2026): Wed 12/9 15:00 Roman (queued), Fri 12/11 15:00 The Star of Bethlehem (queued), Mon 12/14 15:00 The Space Station's Final Chapter (waiting on voiceover).
 
