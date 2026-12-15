@@ -3,5 +3,7 @@
  "gif": "clip.gif",
  "image_alt": "Animated sequence in black and white: the small round moonlet Dimorphos moves past the larger, lumpy asteroid Didymos and a dark oval shadow slides across Didymos's surface, against black space.",
  "reply_text": "Source: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
- "post_at": "2026-12-15T17:17:52Z"
+ "post_at": "2026-12-15T17:31:58Z",
+ "retries": 1,
+ "last_error": "2026-12-15T17:21:58.443431+00:00 RuntimeError: X returned no tweet (ValueError: empty tweet result); response: {}"
 }
