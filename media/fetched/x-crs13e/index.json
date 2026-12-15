@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://images-assets.nasa.gov/image/KSC-20171215-PH_KLS01_0104/KSC-20171215-PH_KLS01_0104~large.jpg",
+    "file": "KSC-20171215-PH_KLS01_0104_large.jpg",
+    "bytes": 63747
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/KSC-20171215-PH_KLS01_0093/KSC-20171215-PH_KLS01_0093~large.jpg",
+    "file": "KSC-20171215-PH_KLS01_0093_large.jpg",
+    "bytes": 63415
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/KSC-20171215-PH_KLS01_0091/KSC-20171215-PH_KLS01_0091~large.jpg",
+    "file": "KSC-20171215-PH_KLS01_0091_large.jpg",
+    "bytes": 52436
+  },
+  {
+    "url": "https://images-api.nasa.gov/search?nasa_id=KSC-20171215-PH_KLS01_0104",
+    "file": "search.json",
+    "bytes": 2058
+  }
+]
