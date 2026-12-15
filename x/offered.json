@@ -205,11 +205,14 @@
  {
   "slug": "2026-12-14-deepcut-charon-red-pole",
   "offered_at": "2026-12-15T02:00:26Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-15T02:59:00Z"
  },
  {
   "slug": "2026-12-14-otd-biosatellite1",
   "offered_at": "2026-12-15T02:00:26Z",
-  "status": "offered"
+  "status": "expired",
+  "expired": "2026-12-15T02:59:00Z",
+  "note": "daily cap (12/day Central) reached for Dec 14; on-this-day post would be stale on Dec 15"
  }
 ]
