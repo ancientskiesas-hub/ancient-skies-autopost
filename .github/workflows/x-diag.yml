@@ -1,0 +1,13 @@
+name: X diag
+on: workflow_dispatch
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install twikit
+      - run: python tools/x_diag.py
