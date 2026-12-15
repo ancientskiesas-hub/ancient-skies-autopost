@@ -275,6 +275,7 @@
  {
   "slug": "2026-12-15-esa-rome-crew-transport",
   "offered_at": "2026-12-15T21:59:53Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-15T22:53:03Z"
  }
 ]
