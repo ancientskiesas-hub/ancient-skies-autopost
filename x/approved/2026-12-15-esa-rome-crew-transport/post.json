@@ -1,7 +1,7 @@
 {
  "text": "Europe took a first step toward flying its own astronauts today. Meeting in Rome, ESA's member states shifted €260M: €100M to prepare a European crew transport system, €100M for robotic Moon missions (incl. a twin mission with Japan), €60M for Orion service modules. 🚀",
  "reply_text": "Source: https://www.esa.int/events/esa-intermediate-ministerial-meeting-2026",
- "post_at": "2026-12-15T23:16:01Z",
- "retries": 2,
- "last_error": "2026-12-15T23:06:01.678233+00:00 Exception: Couldn't get KEY_BYTE indices"
+ "post_at": "2026-12-15T23:27:34Z",
+ "retries": 3,
+ "last_error": "2026-12-15T23:17:34.732681+00:00 Exception: Couldn't get KEY_BYTE indices"
 }
