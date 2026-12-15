@@ -182,7 +182,7 @@ Scripts sent Dec 14, 2026 (Dec 14 idea chat):
 - Geminids "tonight" Short: on hold (overlaps the Dec 9 Geminids Short and today already has 2 posts); only if Matthew says go.
 
 - Received (being built):
-  - Dec 14 picks, voiceovers received Dec 15 (being built): SETI 2 trillion stars (seti_2_trillion) · Earth's quasi-moon (quasi_moon) · Mira storm (mira_storm) · Starship Flight 16 (starship_flight_16, should post before the launch, NET Wed 12/16)
+  - Dec 14 picks (voiceovers Dec 15, approved + Gemini thumbnails in): Starship Flight 16 queued Tue 12/15 14:30 CT (3-post exception) · SETI 2 trillion stars Wed 12/23 12:00 · Mira storm Wed 12/23 17:00 · Earth's quasi-moon Thu 12/24 12:00
   - Dec 9 batch 2 Shorts (approved, thumbnails in): IMAP filament (Tue 12/15 17:00), Moon house (Wed 12/16 12:00), Mars brighter (Wed 12/16 17:00), Supernova 1987A (Thu 12/17 17:00), Christmas Tree Cluster (Mon 12/21 12:00) queued · Webb moons (NEWS) queued Thu 12/10 15:30 CT as a one-off 3rd post that day (Matthew, Dec 10)
   - Dec 9 Shorts: The Star From Project Hail Mary Is Real (queued Fri 12/11 17:00, 3-post exception) · Andromeda Is Bigger Than the Full Moon (queued Thu 12/17 12:00, spaced from How Far Can Your Eyes See) · This Planet Is About to Vanish (queued Tue 12/15 12:00)
   - Gaia Found a Real Planet With Two Suns (Short, queued Mon Dec 14, 12 PM CT)
