@@ -154,13 +154,15 @@ async def main():
 try:
     tid, rid = asyncio.run(main())
 except Exception as e:
-    # X error 226 ("looks like it might be automated") is usually temporary: Matthew (Dec 14, 2026) wants it
-    # retried 10 min later instead of held. Up to 3 automatic retries, then it waits for a person (error.txt).
-    if "226" in str(e) and post.get("retries_226", 0) < 3:
-        post["retries_226"] = post.get("retries_226", 0) + 1
+    # Any posting error (Matthew, Dec 15, 2026; 226 since Dec 14): wait 10 min and try again instead of holding.
+    # Up to 3 automatic retries per post, then it waits for a person (error.txt).
+    tries = post.get("retries", post.get("retries_226", 0))
+    if tries < 3:
+        post["retries"] = tries + 1
+        post["last_error"] = f"{now.isoformat()} {type(e).__name__}: {str(e)[:300]}"
         post["post_at"] = (now + dt.timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:%SZ")
         (folder / "post.json").write_text(json.dumps(post, indent=1, ensure_ascii=False))
-        print(f"X error 226 on {folder.name}; retry {post['retries_226']}/3 at {post['post_at']}")
+        print(f"X error on {folder.name} ({type(e).__name__}: {str(e)[:200]}); retry {post['retries']}/3 at {post['post_at']}")
         sys.exit(0)
     (folder / "error.txt").write_text(f"{now.isoformat()} {type(e).__name__}: {e}\n")
     print(f"FAILED {folder.name}: {type(e).__name__}: {e}")

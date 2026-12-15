@@ -230,15 +230,14 @@
  {
   "slug": "2026-12-15-otd-vega1-launch",
   "offered_at": "2026-12-15T15:00:15Z",
-  "status": "held",
+  "status": "approved",
   "auto_approved": "2026-12-15T15:59:03Z",
-  "held": "2026-12-15T16:52:00Z",
-  "note": "X error 344 daily tweet limit at 16:47Z; error.txt left so poster stops. A later run may retry once after ~20:00Z (still Dec 15 locally) by deleting error.txt and setting post_at, unless Matthew says otherwise."
+  "note": "344 at 16:47Z; Matthew said retry after 10 min (any error, always)"
  },
  {
   "slug": "2026-12-15-hera-dimorphos-shadow",
   "offered_at": "2026-12-15T16:02:49Z",
-  "status": "offered",
-  "note": "Do not auto-approve while X 344 daily limit is active; approve after vega1 retry succeeds."
+  "status": "auto_approved",
+  "auto_approved": "2026-12-15T16:52:52Z"
  }
 ]
