@@ -218,16 +218,19 @@
  {
   "slug": "2026-12-15-otd-marius-andromeda",
   "offered_at": "2026-12-15T15:00:15Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-15T15:59:03Z"
  },
  {
   "slug": "2026-12-15-otd-venera7-landing",
   "offered_at": "2026-12-15T15:00:15Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-15T15:59:03Z"
  },
  {
   "slug": "2026-12-15-otd-vega1-launch",
   "offered_at": "2026-12-15T15:00:15Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-15T15:59:03Z"
  }
 ]
