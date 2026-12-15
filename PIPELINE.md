@@ -181,6 +181,16 @@ Scripts sent Dec 14, 2026 (Dec 14 idea chat):
 - Shorts, waiting for voiceover: none (all four received Dec 15, see Received)
 - Geminids "tonight" Short: on hold (overlaps the Dec 9 Geminids Short and today already has 2 posts); only if Matthew says go.
 
+Scripts sent Dec 15, 2026 (Dec 15 idea chat, picked Tue Dec 15):
+- Shorts, waiting for voiceover:
+  - There Might Be a Second Earth Hiding Past Neptune (Planet X2; NEWS, next open slot Fri 12/18 unless Matthew OKs another same-day exception)
+  - Why Hubble Can't See the Flag on the Moon (suggested Mon 12/28 12:00)
+  - Two Giant Black Holes, Only 570 Light-Years Apart (suggested Tue 12/29 12:00)
+  - There's a Reindeer in the Night Sky (suggested Fri 12/25 12:00; must post by Christmas)
+  - Earth Is Closest to the Sun in January (suggested Wed 12/30 12:00; perihelion Jan 2, 8:33 PM CT)
+  - The Galaxy That Quit Making Stars (slot open)
+- Dec 15: Matthew asked for every still-unrecorded script to be re-sent. The 6 long-form docs were exported to .txt and re-sent. The 5 Dec 14 Shorts were rewritten fresh and re-sent, because the Dec 14 chat's .txt files weren't reachable; record from the Dec 15 versions.
+
 - Received (being built):
   - Dec 14 picks (voiceovers Dec 15, approved + Gemini thumbnails in): Starship Flight 16 queued Tue 12/15 14:30 CT (3-post exception) · SETI 2 trillion stars Wed 12/23 12:00 · Mira storm Wed 12/23 17:00 · Earth's quasi-moon Thu 12/24 12:00
   - Dec 9 batch 2 Shorts (approved, thumbnails in): IMAP filament (Tue 12/15 17:00), Moon house (Wed 12/16 12:00), Mars brighter (Wed 12/16 17:00), Supernova 1987A (Thu 12/17 17:00), Christmas Tree Cluster (Mon 12/21 12:00) queued · Webb moons (NEWS) queued Thu 12/10 15:30 CT as a one-off 3rd post that day (Matthew, Dec 10)
