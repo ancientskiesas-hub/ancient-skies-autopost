@@ -195,5 +195,10 @@
   "offered_at": "2026-12-14T23:00:15Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-14T23:56:04Z"
+ },
+ {
+  "slug": "2026-12-14-eso-elt-dome-electric-turn",
+  "offered_at": "2026-12-15T00:00:16Z",
+  "status": "offered"
  }
 ]
