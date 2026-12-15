@@ -232,5 +232,10 @@
   "offered_at": "2026-12-15T15:00:15Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-15T15:59:03Z"
+ },
+ {
+  "slug": "2026-12-15-hera-dimorphos-shadow",
+  "offered_at": "2026-12-15T16:02:49Z",
+  "status": "offered"
  }
 ]
