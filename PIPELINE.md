@@ -7,7 +7,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
    - Mon–Fri around noon CT: 5–10 Short ideas built on trends, holidays and big space news.
    - Mon + Fri: also 3–5 long-form ideas.
    - Each idea is tagged **NEWS – same day** or **EVERGREEN – schedule ahead**.
-   - **Never recycle a topic (Matthew, Dec 14, 2026).** Before suggesting anything, check every title in queue/posted/, queue/approved/, the "Pending voiceovers" list below and the scene/timing names in studio/timing/ and studio/scenes/, and drop any idea whose subject was already covered (e.g. Star of Bethlehem, Christmas Eve supermoon, Geminids, Roman first images are done). If an idea only partly overlaps, say so in the pitch.
+   - **Never recycle a topic (Matthew, Dec 14, 2026).** Before suggesting anything, check every title in queue/posted/, queue/approved/, the "Pending voiceovers" list below and the scene/timing names in studio/timing/ and studio/scenes/, and drop any idea whose subject was already covered (e.g. Star of Bethlehem, Christmas Eve supermoon, Geminids, Roman first images are done). If an idea only partly overlaps, say so in the pitch. **The rule applies within each format only (Matthew, Dec 15, 2026):** no repeat Short of a Short topic, and no repeat long-form of a long-form topic. Turning a Short topic into a long-form (or a long-form topic into a Short) is fine; just note in the pitch which video it builds on.
 2. **Matthew picks** ideas in that chat.
 3. **Scripts**: written in his tone (laid-back, curious, never know-it-all).
    - Shorts use the short-form-script skill; long-form uses the ancient-skies-script skill.
