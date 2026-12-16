@@ -171,8 +171,8 @@ Scripts sent Dec 14, 2026 (Dec 11 idea chat, picked Mon Dec 14):
   - The Demon Star That Blinks (Algol)
   - The Meteor Shower Nobody Watches (Ursids)
 - Long-form, waiting for voiceover (scripts sent Dec 14 as docs + .txt):
-  - The Longest Night: Why Ancient People Feared the Winter Solstice (must post before Mon Dec 21; suggested Sat 12/19)
-  - Voyager: How Much Longer Can Humanity's Farthest Machine Survive?
+  - The Longest Night: received Dec 16 (see Received)
+  - Voyager: received Dec 16 (see Received)
   - What NASA Is Really Building at the Moon's South Pole
 - Tentative Short slots (confirm at queue time): Algol + Jupiter Fri 12/18, Saturn Sat 12/19, Ursids Mon 12/21 17:00, Europa Clipper Tue 12/22 12:00.
 - Matthew (Dec 14) is debating scrapping the Dec 4 long-form backlog; keep reminding until he decides.
@@ -183,8 +183,8 @@ Scripts sent Dec 14, 2026 (Dec 14 idea chat):
 
 Scripts sent Dec 15, 2026 (Dec 15 idea chat, picked Tue Dec 15):
 - Shorts, waiting for voiceover:
-  - There Might Be a Second Earth Hiding Past Neptune (Planet X2; NEWS, next open slot Fri 12/18 unless Matthew OKs another same-day exception)
-  - Why Hubble Can't See the Flag on the Moon (suggested Mon 12/28 12:00)
+  - Planet X2: received Dec 16 (see Received)
+  - Hubble flags: received Dec 16 (see Received)
   - Two Giant Black Holes, Only 570 Light-Years Apart (suggested Tue 12/29 12:00)
   - There's a Reindeer in the Night Sky (suggested Fri 12/25 12:00; must post by Christmas)
   - Earth Is Closest to the Sun in January (suggested Wed 12/30 12:00; perihelion Jan 2, 8:33 PM CT)
@@ -192,6 +192,7 @@ Scripts sent Dec 15, 2026 (Dec 15 idea chat, picked Tue Dec 15):
 - Dec 15: Matthew asked for every still-unrecorded script to be re-sent. The 6 long-form docs were exported to .txt and re-sent. The 5 Dec 14 Shorts were rewritten fresh and re-sent, because the Dec 14 chat's .txt files weren't reachable; record from the Dec 15 versions.
 
 - Received (being built):
+  - Dec 16 (00:17 CT): voiceovers for Planet X2 (Short), Why Hubble Can't See the Flag on the Moon (Short; Matthew skipped the outro CTA line on purpose and asked for a "Source: trust me bro" joke with the vine boom), The Longest Night (long-form, must post before Mon 12/21) and Voyager (long-form). Building now.
   - Dec 14 picks (voiceovers Dec 15, approved + Gemini thumbnails in): Starship Flight 16 queued Tue 12/15 14:30 CT (3-post exception) · SETI 2 trillion stars Wed 12/23 12:00 · Mira storm Wed 12/23 17:00 · Earth's quasi-moon Thu 12/24 12:00
   - Dec 9 batch 2 Shorts (approved, thumbnails in): IMAP filament (Tue 12/15 17:00), Moon house (Wed 12/16 12:00), Mars brighter (Wed 12/16 17:00), Supernova 1987A (Thu 12/17 17:00), Christmas Tree Cluster (Mon 12/21 12:00) queued · Webb moons (NEWS) queued Thu 12/10 15:30 CT as a one-off 3rd post that day (Matthew, Dec 10)
   - Dec 9 Shorts: The Star From Project Hail Mary Is Real (queued Fri 12/11 17:00, 3-post exception) · Andromeda Is Bigger Than the Full Moon (queued Thu 12/17 12:00, spaced from How Far Can Your Eyes See) · This Planet Is About to Vanish (queued Tue 12/15 12:00)
