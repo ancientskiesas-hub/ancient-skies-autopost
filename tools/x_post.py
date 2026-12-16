@@ -4,7 +4,8 @@ Matthew chose this route knowing the risk: X can lock or suspend accounts that u
 unofficial tools. To keep that risk low, this script is deliberately slow:
   - at most ONE post per run,
   - at least MIN_GAP_MIN minutes between posts,
-  - at most DAILY_CAP posts per day (Central time),
+  - no daily cap by default (Matthew, Dec 15, 2026: "you can go over 10 posts a day");
+    set X_DAILY_CAP to a number to bring one back,
   - it signs in with the browser cookies in the X_AUTH_TOKEN / X_CT0 secrets
     (no password stored, no repeated logins).
 
@@ -25,7 +26,7 @@ from zoneinfo import ZoneInfo
 from twikit import Client
 
 MIN_GAP_MIN = int(os.environ.get("X_MIN_GAP_MIN", "15"))
-DAILY_CAP = int(os.environ.get("X_DAILY_CAP", "12"))
+DAILY_CAP = int(os.environ.get("X_DAILY_CAP", "0"))  # 0 = no daily cap
 ROOT = pathlib.Path("x")
 STATE = ROOT / "state.json"
 CT = ZoneInfo("America/Chicago")
@@ -39,7 +40,7 @@ def parse(ts):
 state = json.loads(STATE.read_text()) if STATE.exists() else {"posted": []}
 recent = [parse(t) for t in state["posted"]]
 today = now.astimezone(CT).date()
-if sum(1 for t in recent if t.astimezone(CT).date() == today) >= DAILY_CAP:
+if DAILY_CAP and sum(1 for t in recent if t.astimezone(CT).date() == today) >= DAILY_CAP:
     sys.exit(f"Daily cap of {DAILY_CAP} reached; waiting until tomorrow.")
 if recent and now - max(recent) < dt.timedelta(minutes=MIN_GAP_MIN):
     sys.exit(f"Last post was under {MIN_GAP_MIN} min ago; waiting.")
