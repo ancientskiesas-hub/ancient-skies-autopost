@@ -10,6 +10,15 @@ from twikit import Client
 async def main():
     client = Client("en-US")
     client.set_cookies({"auth_token": os.environ["X_AUTH_TOKEN"], "ct0": os.environ["X_CT0"]})
+    import bs4
+    from twikit.x_client_transaction.utils import handle_x_migration
+    page = await handle_x_migration(client.http, {"User-Agent": client._user_agent, "Referer": "https://x.com"})
+    for f in page.select("svg[id^='loading-x-anim-']")[:1]:
+        print("frame", f.get("id"), "children:", [c.name for c in f.children])
+        kids = [c for c in f.children if isinstance(c, bs4.Tag)]
+        if kids:
+            print(" first child", kids[0].name, "-> children:", [(c.name, (c.get("d") or "")[:60]) for c in kids[0].children if isinstance(c, bs4.Tag)])
+    print("all anim ids:", [(t.name, t.get("id")) for t in page.select("[id^='loading-x-anim']")][:8])
     data, resp = await client.gql.user_by_screen_name("AncientSkiess")
     ct = client.client_transaction
     print("indices", ct.DEFAULT_ROW_INDEX, ct.DEFAULT_KEY_BYTES_INDICES)

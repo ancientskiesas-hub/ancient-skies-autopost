@@ -79,5 +79,14 @@ async def get_indices(self, home_page_response, session, headers):
     return indices[0], indices[1:]
 
 
+def get_frames(self, response=None):
+    """The new page also has <style id="loading-x-anim-css"> and <div id="loading-x-anim-svgs">,
+    which the old [id^='loading-x-anim'] selector picks up first. Only take the four SVG frames."""
+    response = self.validate_response(response) or self.home_page_response
+    frames = response.select("svg[id^='loading-x-anim-']")
+    return frames or response.select("[id^='loading-x-anim']")
+
+
 def apply():
     tx.ClientTransaction.get_indices = get_indices
+    tx.ClientTransaction.get_frames = get_frames
