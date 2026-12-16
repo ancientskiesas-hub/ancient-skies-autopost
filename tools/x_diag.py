@@ -28,5 +28,15 @@ for m in list(re.finditer(r"(?:function |[,;{ ]|var |let |const )" + re.escape(l
 def show(name, n=1800):
     for m in list(re.finditer(r"(?:function |[,;{ ]|var |let |const )" + re.escape(name) + r"(?:=|\()", mod))[:2]:
         print(f"DEF {name}:", mod[m.start(): m.start()+n]); print("-----")
-for nm in ("kh", "Oh", "Th", "Dh", "Eh", "wh", "Ch", "Sh"):
-    show(nm)
+chunk_rel = re.search(r"function \w+\(\)\{return \w+\?\?=\w+\(\(\)=>import\(`([^`]+)`\)\.then\(e=>e\.default\(\)\)", mod).group(1)
+curl = urljoin(src, chunk_rel)
+ch = c.get(curl).text
+print("CHUNK", curl, "len", len(ch))
+print("INDICES_REGEX hits:", [i.group(2) for i in tx.INDICES_REGEX.finditer(ch)][:12])
+for kw in ("verification", "loading-x-anim", "obfiowerehiring", "SHA-256", "digest", "1682924400", "16)", "fromCharCode"):
+    hits=[x.start() for x in re.finditer(re.escape(kw), ch)]
+    print(f"[{kw}] x{len(hits)}")
+    for p in hits[:2]:
+        print("   ", ch[max(0, p-400): p+400])
+print("HEAD:", ch[:3000])
+print("TAIL:", ch[-1500:])
