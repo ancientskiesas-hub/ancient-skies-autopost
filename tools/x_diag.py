@@ -25,8 +25,8 @@ for e in em:
 print("local name", local)
 for m in list(re.finditer(r"(?:function |[,;{ ]|var |let |const )" + re.escape(local) + r"(?:=|\()", mod))[:2]:
     print("DEF:", mod[m.start(): m.start()+2500])
-for kw in ("obfiowerehiring", "SHA-256", "twitter-site-verification", "loading-x-anim", "ondemand", "1682924400", ",16)"):
-    for p in [x.start() for x in re.finditer(re.escape(kw), mod)][:3]:
-        print(f"[{kw}]", mod[max(0, p-700): p+500])
-        print("-----")
-print("INDICES_REGEX hits in module:", [i.group(2) for i in tx.INDICES_REGEX.finditer(mod)][:10])
+def show(name, n=1800):
+    for m in list(re.finditer(r"(?:function |[,;{ ]|var |let |const )" + re.escape(name) + r"(?:=|\()", mod))[:2]:
+        print(f"DEF {name}:", mod[m.start(): m.start()+n]); print("-----")
+for nm in ("kh", "Oh", "Th", "Dh", "Eh", "wh", "Ch", "Sh"):
+    show(nm)
