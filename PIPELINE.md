@@ -189,6 +189,7 @@ Scripts sent Dec 15, 2026 (Dec 15 idea chat, picked Tue Dec 15):
   - There's a Reindeer in the Night Sky (suggested Fri 12/25 12:00; must post by Christmas)
   - Earth Is Closest to the Sun in January (suggested Wed 12/30 12:00; perihelion Jan 2, 8:33 PM CT)
   - The Galaxy That Quit Making Stars (slot open)
+- Dec 16: Matthew asked again for every voiceover still to record, ranked. All 9 waiting Shorts were rewritten fresh (the Dec 15 .txt files weren't reachable) and re-sent as numbered .txt files; record from the Dec 16 versions. The 4 waiting long-forms are in his Docs. Priority order sent: Ursids, Jupiter shadows, Reindeer, Moon's South Pole (long-form; its Audible deal ends Dec 28), Algol, Europa Clipper, Perihelion, Saturn vs Hubble, Black hole pair, Dead galaxy, then the Dec 4 long-form backlog.
 - Dec 15: Matthew asked for every still-unrecorded script to be re-sent. The 6 long-form docs were exported to .txt and re-sent. The 5 Dec 14 Shorts were rewritten fresh and re-sent, because the Dec 14 chat's .txt files weren't reachable; record from the Dec 15 versions.
 
 - Received (being built):
