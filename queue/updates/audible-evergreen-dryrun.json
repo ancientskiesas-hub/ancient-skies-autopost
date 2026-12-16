@@ -1,8 +1,0 @@
-{
- "replace_all": {
-  "only_if_contains": "amzn.to/4r41CtB",
-  "find_regex": "[^\\n]*[Aa]udible[^\\n]*https://amzn\\.to/4r41CtB[^\\n]*",
-  "replace": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
-  "dry_run": true
- }
-}

@@ -1,0 +1,168 @@
+{
+ "replace_all": {
+  "only_if_contains": "amzn.to/4r41CtB",
+  "find_regex": "[^\\n]*[Aa]udible[^\\n]*https://amzn\\.to/4r41CtB[^\\n]*",
+  "replace": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+  "dry_run": true
+ },
+ "videos": [
+  {
+   "video_id": "mteye9yChP4",
+   "title": "NASA Is Going to Crash the Space Station. Here's Why (and How)",
+   "before": "🎧 Try Audible: 3 months for $0.99/month + a $20 bonus credit (renews at $8.99/month, deal ends Dec 28, 2026): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "Nc0g4CgehXI",
+   "title": "🔴 Grand Tour LIVE: From Earth to 2,800 Light-Years Away 🚀 Space Lofi & Real Facts",
+   "before": "🎧 Try Audible: https://amzn.to/4r41CtB (current deal: 3 months of Audible Standard for $0.99/month plus a $20 Audible bonus. Auto-renews at $8.99/month, and the offer ends Dec 28, 2026.)",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "VKxfnPCjV1Y",
+   "title": "🔴 Grand Tour LIVE: From Earth to 2,800 Light-Years Away 🚀 Space Lofi & Real Facts",
+   "before": "🎧 Try Audible: https://amzn.to/4r41CtB (current deal: 3 months of Audible Standard for $0.99/month plus a $20 Audible bonus. Auto-renews at $8.99/month, and the offer ends Dec 28, 2026.)",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "XF-B87e0sxo",
+   "title": "🔴 Grand Tour LIVE: From Earth to 2,800 Light-Years Away 🚀 Space Lofi & Real Facts",
+   "before": "🎧 Try Audible: https://amzn.to/4r41CtB (current deal: 3 months of Audible Standard for $0.99/month plus a $20 Audible bonus. Auto-renews at $8.99/month, and the offer ends Dec 28, 2026.)",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "Se_t3FLa4Ww",
+   "title": "🔴 Grand Tour LIVE: From Earth to 2,800 Light-Years Away 🚀 Space Lofi & Real Facts",
+   "before": "🎧 Try Audible: https://amzn.to/4r41CtB (current deal: 3 months of Audible Standard for $0.99/month plus a $20 Audible bonus. Auto-renews at $8.99/month, and the offer ends Dec 28, 2026.)",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "s7UBdn7Qj_A",
+   "title": "The Star of Bethlehem: What Astronomers Think It Really Was",
+   "before": "🎧 Try Audible: 3 months for $0.99/month + a $20 bonus credit (renews at $8.99/month, deal ends Dec 28, 2026): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "7euAXDire28",
+   "title": "🔴 ISS Tracker LIVE: Work & Study With Earth Rolling By 🌍 Live NASA Cams + Lofi Beats",
+   "before": "🎧 Try Audible: 3 months for $0.99/month + a $20 bonus (ends Dec 28): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "CiQWRWzwHPg",
+   "title": "🔴 ISS Tracker LIVE: Watch Earth Spin Below You Until You Fall Asleep 🌍🌙 Live NASA Cams + Lofi",
+   "before": "🎧 Try Audible: 3 months for $0.99/month + a $20 bonus (ends Dec 28): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "dBSOJKyAc8U",
+   "title": "NASA's Roman Telescope Just Sent Its First Images (10 Billion Pixels)",
+   "before": "🎧 Try Audible: 3 months for $0.99/month + a $20 bonus credit (renews at $8.99/month, deal ends Dec 28, 2026): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "O_hwbR9RVaU",
+   "title": "🔴 LIVE: First Images From NASA's Roman Space Telescope 🔭 Watch Party | Hubble's Wide-Eyed Successor",
+   "before": "🎧 Try Audible: 3 months for $0.99/month + a $20 bonus (ends Dec 28): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "eUtYcIEJwsM",
+   "title": "🔴 Study in Orbit 🌍 Live ISS Views + Real-Time Tracker | Lofi Beats for Work & Focus",
+   "before": "🎧 Try Audible: 3 months for $0.99/month + a $20 bonus (ends Dec 28): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "6wfAqeYPrwA",
+   "title": "🔴 LIVE: Chill in Orbit With the ISS 🌙 Calm Lofi + Live Tracker",
+   "before": "🎧 Fall asleep to a good audiobook: get 3 months of Audible Standard for $0.99/month + a $20 Audible bonus (auto-renews at $8.99/month, offer ends Dec 28, 2026): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "TkYWSgf6WE4",
+   "title": "🔴 Live Views of Earth From the ISS 🌍 2 NASA Cameras + Live Tracker | Lofi to Sleep & Relax",
+   "before": "🎧 Fall asleep to a good audiobook: get 3 months of Audible Standard for $0.99/month + a $20 Audible bonus (auto-renews at $8.99/month, offer ends Dec 28, 2026): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "ghmk1yPu5TM",
+   "title": "🔴 Our Planet, Live 🌍 Chill Lofi + Real-Time Earth Events & Space Station Tracker",
+   "before": "🎧 Fall asleep to a good audiobook: get 3 months of Audible Standard for $0.99/month + a $20 Audible bonus (auto-renews at $8.99/month, offer ends Dec 28, 2026): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "KFKuZz7TC-8",
+   "title": "🔴 LIVE: Chill in Orbit With the ISS 🌙 Calm Lofi + Live Tracker",
+   "before": "🎧 Fall asleep to a good audiobook: get 3 months of Audible Standard for $0.99/month + a $20 Audible bonus (auto-renews at $8.99/month, offer ends Dec 28, 2026): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "9XRRpqydd10",
+   "title": "🔴 LIVE: Chill in Orbit With the ISS 🌙 Calm Lofi + Live Tracker",
+   "before": "🎧 Fall asleep to a good audiobook: get 3 months of Audible Standard for $0.99/month + a $20 Audible bonus (auto-renews at $8.99/month, offer ends Dec 28, 2026): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "1u0oSpZ8ZaU",
+   "title": "🔴 ISS Live Tracker + Lofi to Work & Study To 🌍 Earth From Space",
+   "before": "🎧 Try Audible: 3 months for $0.99/month plus a $20 Audible bonus (offer ends Dec 28, 2026; renews at $8.99/month): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "58Qyo0m_a6A",
+   "title": "The Real Sounds of Space, From Normal to Terrifying",
+   "before": "🎧 Try Audible: 3 months for $0.99/month plus a $20 Audible bonus (offer ends Dec 28, 2026; renews at $8.99/month): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "uugPso8HRQQ",
+   "title": "🔴 Live ISS Tracker & Earth View 🛰️ Calm Lofi to Fall Asleep To",
+   "before": "🎧 Try Audible: 3 months for $0.99/month plus a $20 Audible bonus (offer ends Dec 28, 2026; renews at $8.99/month): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "LnqdxAWUEkY",
+   "title": "🔴 Where Is the ISS Right Now? Live Earth View + Tracker + Lofi",
+   "before": "🎧 Try Audible: 3 months for $0.99/month plus a $20 Audible bonus (offer ends Dec 28, 2026; renews at $8.99/month): https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  },
+  {
+   "video_id": "WN55YuvbyXA",
+   "title": "Could We Survive in a Parallel Universe?",
+   "result": "marker found but pattern did not match"
+  },
+  {
+   "video_id": "aVYZoOhup-U",
+   "title": "24 Hours Without the Sun",
+   "result": "marker found but pattern did not match"
+  },
+  {
+   "video_id": "AFMXFCi7Yjk",
+   "title": "Neil deGrasse Tyson: Life Doesn't Need The Sun ",
+   "before": " Get a 30-Day Free Trial of Audible Premium: https://amzn.to/4r41CtB",
+   "after": "🎧 Love listening to space stories? Check out Audible and grab the current deal for new members: https://amzn.to/4r41CtB (affiliate link)",
+   "result": "would change (dry run)"
+  }
+ ],
+ "result": "21 video(s) would change; 2 had the marker but no match"
+}
