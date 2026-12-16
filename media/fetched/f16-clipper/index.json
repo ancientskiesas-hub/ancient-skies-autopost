@@ -1,0 +1,66 @@
+[
+  {
+    "url": "https://photojournal.jpl.nasa.gov/jpeg/PIA26821.jpg",
+    "file": "file.html",
+    "bytes": 300956
+  },
+  {
+    "url": "https://photojournal.jpl.nasa.gov/jpeg/PIA26822.jpg",
+    "file": "file.html",
+    "bytes": 300956
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/KSC-20240320-PH-ILW01_0001/KSC-20240320-PH-ILW01_0001~large.jpg",
+    "title": "NASA\u2019s Europa Clipper Solar Array Antenna Install",
+    "credit": "NASA/Isaac Watson",
+    "date": "2024-03-20",
+    "page": "https://images.nasa.gov/details/KSC-20240320-PH-ILW01_0001",
+    "file": "KSC-20240320-PH-ILW01_0001_large.jpg",
+    "bytes": 211050
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/PIA26067/PIA26067~large.jpg",
+    "title": "Europa Clipper Solar Arrays Stowed for Launch",
+    "credit": "NASA/Frank Michaux",
+    "date": "2024-08-27",
+    "page": "https://images.nasa.gov/details/PIA26067",
+    "file": "PIA26067_large.jpg",
+    "bytes": 456439
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/KSC-20240227-PH-LNL01_0002/KSC-20240227-PH-LNL01_0002~large.jpg",
+    "title": "NASA\u2019s Europa Clipper Solar Array Hoist at Kennedy Space Center",
+    "credit": "NASA/Leejay Lockhart",
+    "date": "2024-02-27",
+    "page": "https://images.nasa.gov/details/KSC-20240227-PH-LNL01_0002",
+    "file": "KSC-20240227-PH-LNL01_0002_large.jpg",
+    "bytes": 300922
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/KSC-20240227-PH-LNL01_0003/KSC-20240227-PH-LNL01_0003~large.jpg",
+    "title": "NASA\u2019s Europa Clipper Solar Array Hoist at Kennedy Space Center",
+    "credit": "NASA/Leejay Lockhart",
+    "date": "2024-02-27",
+    "page": "https://images.nasa.gov/details/KSC-20240227-PH-LNL01_0003",
+    "file": "KSC-20240227-PH-LNL01_0003_large.jpg",
+    "bytes": 297367
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/KSC-20240227-PH-LNL01_0005/KSC-20240227-PH-LNL01_0005~large.jpg",
+    "title": "NASA\u2019s Europa Clipper Solar Array Hoist at Kennedy Space Center",
+    "credit": "NASA/Leejay Lockhart",
+    "date": "2024-02-27",
+    "page": "https://images.nasa.gov/details/KSC-20240227-PH-LNL01_0005",
+    "file": "KSC-20240227-PH-LNL01_0005_large.jpg",
+    "bytes": 199762
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/KSC-20240227-PH-LNL01_0007/KSC-20240227-PH-LNL01_0007~large.jpg",
+    "title": "NASA\u2019s Europa Clipper Solar Array Hoist at Kennedy Space Center",
+    "credit": "NASA/Leejay Lockhart",
+    "date": "2024-02-27",
+    "page": "https://images.nasa.gov/details/KSC-20240227-PH-LNL01_0007",
+    "file": "KSC-20240227-PH-LNL01_0007_large.jpg",
+    "bytes": 276737
+  }
+]
