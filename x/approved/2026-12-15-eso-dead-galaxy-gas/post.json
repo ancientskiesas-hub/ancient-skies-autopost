@@ -3,5 +3,7 @@
  "video": "clip.mp4",
  "image_alt": "Zoom from a wide star field into a deep galaxy field, ending on a small reddish galaxy surrounded by a blue haze of gas.",
  "reply_text": "Source: https://www.eso.org/public/news/eso2615/",
- "post_at": "2026-12-16T02:57:00Z"
+ "post_at": "2026-12-16T03:08:09Z",
+ "retries": 1,
+ "last_error": "2026-12-16T02:58:09.155683+00:00 RuntimeError: X returned no tweet (ValueError: empty tweet result); response: {}"
 }
