@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://chandra.harvard.edu/photo/2026/doubleagn/doubleagn_4k.jpg",
+    "file": "doubleagn_4k.jpg",
+    "bytes": 2647
+  },
+  {
+    "url": "https://chandra.harvard.edu/photo/2026/doubleagn/doubleagn_xray.jpg",
+    "file": "doubleagn_xray.jpg",
+    "bytes": 34238
+  },
+  {
+    "url": "https://chandra.harvard.edu/photo/2026/doubleagn/doubleagn_xray_infrared_525.jpg",
+    "file": "doubleagn_xray_infrared_525.jpg",
+    "bytes": 47762
+  },
+  {
+    "url": "https://chandra.harvard.edu/photo/2026/doubleagn/doubleagn_lg.jpg",
+    "file": "doubleagn_lg.jpg",
+    "bytes": 7122382
+  }
+]
