@@ -281,6 +281,7 @@
  {
   "slug": "2026-12-15-otd-crs13-reused-booster",
   "offered_at": "2026-12-15T23:08:34Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-16T00:13:04Z"
  }
 ]
