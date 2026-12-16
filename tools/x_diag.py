@@ -14,7 +14,7 @@ exp_name = re.search(r"\b(\w+) as " + g + r"\b", imp.group(1)).group(1)
 src = base + "/" + imp.group(2).split("/")[-1]
 print("generator", g, "= export", exp_name, "from", src)
 mod = c.get(src).text
-print("module len", len(mod))
+print("module len", len(mod)); print("MODULE:", mod)
 em = re.search(r"export\{([^}]*)\}", mod[-20000:])
 local = re.search(r"\b(\w+) as " + exp_name + r"\b", em.group(1)).group(1) if em else exp_name
 print("local name", local)
