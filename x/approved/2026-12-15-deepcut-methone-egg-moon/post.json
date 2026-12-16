@@ -3,5 +3,7 @@
  "image": "image.jpg",
  "image_alt": "A smooth, pale gray, egg-shaped moon lit from the side against a black sky.",
  "reply_text": "Source: https://science.nasa.gov/image-article/apod-2012-november-6-methone-smooth-egg-moon-of-saturn/",
- "post_at": "2026-12-16T03:53:54Z"
+ "post_at": "2026-12-16T04:05:18Z",
+ "retries": 1,
+ "last_error": "2026-12-16T03:55:18.526087+00:00 RuntimeError: X returned no tweet (ValueError: empty tweet result); response: {}"
 }
