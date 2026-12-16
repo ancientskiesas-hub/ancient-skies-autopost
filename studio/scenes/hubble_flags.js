@@ -42,7 +42,7 @@ export async function config(caps) {
   const tBill = A('billions of'), tBut = A("but it can't"), tFlags = A('the flags that'), tEmb = A('embarrassing'), tEasy = A("you'd think"), tDoor = A("it's right next"), t240 = A('240000'),
     tHere = A('but here is'), tFar = A('seeing far'), tSmall = A('as seeing small'), tAt = A("at the moon's"), t90 = A('90 meters'), tField = A('roughly a football'), tBlur = A('and anything smaller'), tPix = A('a single pixel'),
     tFlag = A('an apollo flag'), tFeet = A('a few feet'), tLander = A('a whole lunar'), t4 = A('about 4 meters'), tToo = A('it is way'),
-    tHow = A('so how in the'), tSource = A('source'), tBro = A('just trust me'), tKid = A('no', 42), tCam = A('we sent a'), tLRO = A("nasa's"), t50 = A('low as 50'),
+    tHow = A('so how in the'), tSource = A('source'), tBro = A('just trust me'), tBroW = A('bro', 41), tKid = A('no', 42), tCam = A('we sent a'), tLRO = A("nasa's"), t50 = A('low as 50'),
     tPhoto = A("and it's photographed"), tLanders = A('the landers'), tFoot = A('footprint'), tCool = A('and you know'), t12 = A('at apollo 12'), tShadow = A('still casting'), tStand = A('still standing'),
     tOnly = A('the only one'), tA11 = A('isn\'t is apollo'), tBuzz = A('buzz aldrin'), tBlast = A('blast'), tKnock = A('knock it over');
   const tEnd = caps[caps.length - 1].t1 + 0.5;
@@ -158,14 +158,14 @@ export async function config(caps) {
   shots.push({ t0: tHow - 0.1, t1: tCam - 0.1, cut: true, build: async () => {
     const o = await hubbleOrbit({ moon: true }); const c = cam(36, 0.1, 5000); o.hst.lookAt(o.mo.position);
     return { scene: o.scene, camera: c, bloom: [0.45, 0.45, 0.85], exposure: 1.0,
-      update(lt, dur, t) { const punch = ease((t - tBro - 0.25) / 0.12) * (1 - ease((t - tKid) / 0.4)); const sh = punch * Math.sin(t * 90) * 0.5;
+      update(lt, dur, t) { const punch = ease((t - tBroW - 0.3) / 0.12) * (1 - ease((t - tKid) / 0.4)); const sh = punch * Math.sin(t * 90) * 0.5;
         const ax = o.mo.position.clone().normalize(); const right = V(0, 1, 0).cross(ax).normalize();
         c.position.copy(ax).multiplyScalar(lerp(-46, -30, punch)).addScaledVector(right, 6 + sh).add(V(0, -7 + sh, 0)); c.lookAt(o.mo.position.clone().multiplyScalar(0.14)); },
       overlay(ctx, lt, dur, t) {
         bigText(ctx, '?', W / 2, 640, { size: 260, color: '#fff', alpha: fadeIn(t, tHow) * (1 - ramp(t, tSource - 0.2, tSource)), pop: pop(t, tHow) });
         const ma = fadeIn(t, tSource, 0.15) * (1 - ramp(t, tKid - 0.1, tKid + 0.15));
         bigText(ctx, 'SOURCE:', W / 2, 520, { size: 130, color: '#fff', alpha: ma, pop: pop(t, tSource, 0.15) });
-        bigText(ctx, 'TRUST ME BRO', W / 2, 680, { size: 130, color: GOLD, alpha: fadeIn(t, tBro, 0.12) * (1 - ramp(t, tKid - 0.1, tKid + 0.15)), pop: pop(t, tBro + 0.25, 0.12), glow: 'rgba(255,200,80,0.5)' });
+        bigText(ctx, 'TRUST ME BRO', W / 2, 680, { size: 130, color: GOLD, alpha: fadeIn(t, tBro, 0.12) * (1 - ramp(t, tKid - 0.1, tKid + 0.15)), pop: pop(t, tBroW + 0.3, 0.12), glow: 'rgba(255,200,80,0.5)' });
         tag(ctx, '(just kidding)', W / 2, 600, fadeIn(t, tKid + 0.1), { size: 46, pop: pop(t, tKid + 0.1) });
         note(ctx, 'Illustration', 0.9);
       } };
@@ -247,6 +247,6 @@ export async function config(caps) {
   } });
   box(tKnock);
 
-  window.__sfx = sfx; window.__boom = +(tBro + 0.45).toFixed(2);
+  window.__sfx = sfx; window.__boom = +(tBroW + 0.3).toFixed(2);
   return { duration: tEnd, shots, captions: caps, hook: 'Hubble *can\'t* see the\nflags on the *Moon*', xfade: 0.3 };
 }
