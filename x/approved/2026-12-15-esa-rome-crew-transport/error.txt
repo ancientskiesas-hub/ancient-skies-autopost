@@ -1,0 +1,1 @@
+2026-12-16T00:07:55.748759+00:00 Exception: Couldn't get KEY_BYTE indices
