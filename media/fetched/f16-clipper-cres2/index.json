@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26822/PIA26822.jpg",
+    "file": "PIA26822.jpg",
+    "bytes": 13528
+  },
+  {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26822/PIA26822.tif",
+    "error": "404 Client Error: Not Found for url: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26822/PIA26822.tif"
+  },
+  {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26822/PIA26822.jpg?w=2000",
+    "file": "PIA26822.jpg",
+    "bytes": 15865
+  },
+  {
+    "url": "https://www.nasa.gov/wp-content/uploads/2026/12/e-pia26822-sru-16x9-1.jpg?w=1920",
+    "file": "e-pia26822-sru-16x9-1.jpg",
+    "bytes": 4723
+  },
+  {
+    "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+    "file": "file.html",
+    "bytes": 264661
+  }
+]
