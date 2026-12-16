@@ -16,6 +16,7 @@ function finder(caps) {
     for (let i = 0; i < ws.length; i++) { if (ws[i].t < after) continue; let ok = true; for (let j = 0; j < q.length; j++) if (!ws[i + j] || ws[i + j].w !== q[j]) { ok = false; break; } if (ok) return ws[i].t; }
     throw new Error('phrase not found: ' + phrase); };
 }
+async function space2() { const scene = new THREE.Scene(); scene.background = new THREE.Color(0); scene.add(await E.starfield(3000, 0.5)); return scene; }
 async function space(gain = 0.8) { const scene = new THREE.Scene(); const L = await lensSky(); L.uni.lens.value = 0; L.uni.gain.value = gain; scene.add(L.mesh); return scene; }
 
 export async function config(caps) {
@@ -181,7 +182,7 @@ export async function config(caps) {
   // teeth -> 9 months -> midwinter: calendar wheel
   add(a.teeth - 0.1, async () => { const S = await DW(); const c = cam(30, 0.3, 9000);
     return { scene: S.scene, camera: c, bloom: [0.7, 0.5, 0.7], exposure: 1.0,
-      update(lt, dur, t) { const k = ease(lt / dur); const p = S.pg[0].position; c.position.set(p.x + lerp(5, 3.5, k), p.y + 1.4, p.z + lerp(4, 3, k)); c.lookAt(p.x, p.y + 0.6, p.z); S.follow(c); S.flicker(t); },
+      update(lt, dur, t) { const k = ease(lt / dur); const p = S.pg[0].position; c.position.set(p.x + lerp(16, 12, k), p.y + 3.0, p.z + lerp(14, 10, k)); c.lookAt(p.x, p.y + 0.8, p.z); S.follow(c); S.flicker(t); },
       overlay(ctx, lt, dur, t) { const ca = fadeIn(t, a.count - 1.2); if (ca > 0.01) { const cx = W - 300, cy = 300, R = 190; card(ctx, cx - 240, cy - 240, 480, 480, ca); const M = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'];
           ctx.save(); ctx.globalAlpha = ca; ctx.font = '800 30px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; M.forEach((m, i) => { const an = -Math.PI / 2 + i / 12 * Math.PI * 2; ctx.fillStyle = i === 3 ? '#7CFF8A' : i === 11 || i === 0 ? GOLD : '#fff'; ctx.fillText(m, cx + Math.cos(an) * R, cy + Math.sin(an) * R); });
           const pr = ease((t - a.count) / 2.0); ctx.strokeStyle = GOLD; ctx.lineWidth = 10; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(cx, cy, R - 50, -Math.PI / 2 + 3 / 12 * Math.PI * 2, -Math.PI / 2 + (3 + 9 * pr) / 12 * Math.PI * 2); ctx.stroke(); ctx.restore();
@@ -192,11 +193,11 @@ export async function config(caps) {
       update(lt, dur, t) { const k = ease(lt / dur); const az = lerp(4.0, 4.6, k); c.position.set(Math.sin(az) * 45, 3.2, Math.cos(az) * 45); c.lookAt(0, 2, 0); S.follow(c); S.flicker(t); },
       overlay(ctx, lt, dur, t) { big(ctx, 'A MIDWINTER FEAST', t, a.feast + 0.1, { y: 180, size: 96, until: a.wild }); note(ctx, ILL); } }; }, true);
   // pigs from all over Britain: globe zoom with arrows
-  add(a.wild - 0.1, async () => { const scene = await space(0.6); const e = await E.earth({ radius: 10, hi: true }); e.userData.uni.sunDir.value.copy(V(0.4, 0.5, 0.8).normalize()); e.userData.uni.dayAmt.value = 1; scene.add(e);
+  add(a.wild - 0.1, async () => { const scene = await space2(); const e = await E.earth({ radius: 10, hi: true }); e.userData.sunFollow = true; e.userData.uni.dayAmt.value = 1; scene.add(e);
     e.rotation.y = 0; const c = cam(30, 0.1, 5000); const tgt = K.llv(54.5, -3, 10);
     const src = [[57.5, -4.5], [56.0, -3.2], [53.4, -2.2], [52.6, -1.2], [54.6, -3.5], [51.9, -3.5]].map(([la, lo]) => K.llv(la, lo, 10.02)), dst = K.llv(51.18, -1.83, 10.02);
     return { scene, camera: c, bloom: [0.4, 0.5, 0.85], exposure: 1.05,
-      update(lt, dur) { const k = ease(lt / 3); c.position.copy(tgt.clone().normalize().multiplyScalar(lerp(40, 17.5, k))); c.lookAt(tgt.clone().multiplyScalar(0.96)); },
+      update(lt, dur) { const k = ease(lt / 3); c.position.copy(tgt.clone().normalize().multiplyScalar(lerp(40, 17.5, k))); c.lookAt(tgt.clone().multiplyScalar(0.96)); { const f = c.position.clone().normalize(); const rt = V(0, 1, 0).cross(f).normalize(); e.userData.uni.sunDir.value.copy(f).addScaledVector(rt, 1.4).add(V(0, 0.5, 0)).normalize(); } },
       overlay(ctx, lt, dur, t) { const pd = project(dst, c); const pa = fadeIn(t, a.came - 0.2);
         src.forEach((s, i) => { const ps = project(s, c); const pr = ease((t - a.came - i * 0.25) / 1.2); E.line(ctx, ps, pd, { color: GOLD, width: 5, prog: pr, alpha: pa }); E.dot(ctx, ps, { r: 9, color: '#fff', alpha: pa }); });
         E.dot(ctx, pd, { r: 14, color: GOLD, alpha: fadeIn(t, a.wild + 0.5) }); tag(ctx, 'Stonehenge', pd.x + 130, pd.y + 20, fadeIn(t, a.wild + 0.5), { size: 30 });
@@ -212,10 +213,10 @@ export async function config(caps) {
       overlay(ctx, lt, dur, t) { tag(ctx, 'some maybe hundreds of miles · on foot', W / 2, 120, fadeIn(t, A('hundreds of miles') - 0.3), { size: 38 }); note(ctx, ILL); } }; }, true);
 
   // ===== MAESHOWE =====
-  add(a.notJust - 0.1, async () => { const scene = await space(0.6); const e = await E.earth({ radius: 10, hi: true }); e.userData.uni.sunDir.value.copy(V(0.4, 0.5, 0.8).normalize()); e.userData.uni.dayAmt.value = 1; scene.add(e);
+  add(a.notJust - 0.1, async () => { const scene = await space2(); const e = await E.earth({ radius: 10, hi: true }); e.userData.sunFollow = true; e.userData.uni.dayAmt.value = 1; scene.add(e);
     const c = cam(30, 0.1, 5000); const tgt = K.llv(59.0, -3.2, 10); const ng = K.llv(53.69, -6.48, 10.02), sh = K.llv(51.18, -1.83, 10.02), mh = K.llv(58.997, -3.188, 10.02);
     return { scene, camera: c, bloom: [0.4, 0.5, 0.85], exposure: 1.05,
-      update(lt, dur) { const k = ease(lt / dur); c.position.copy(K.llv(lerp(54, 58, k), lerp(-4, -3.2, k), 10).normalize().multiplyScalar(lerp(30, 17, k))); c.lookAt(K.llv(lerp(54, 58, k), lerp(-4, -3.2, k), 9.6)); },
+      update(lt, dur) { const k = ease(lt / dur); c.position.copy(K.llv(lerp(54, 58, k), lerp(-4, -3.2, k), 10).normalize().multiplyScalar(lerp(30, 17, k))); c.lookAt(K.llv(lerp(54, 58, k), lerp(-4, -3.2, k), 9.6)); { const f = c.position.clone().normalize(); const rt = V(0, 1, 0).cross(f).normalize(); e.userData.uni.sunDir.value.copy(f).addScaledVector(rt, 1.4).add(V(0, 0.5, 0)).normalize(); } },
       overlay(ctx, lt, dur, t) { [[ng, 'Newgrange'], [sh, 'Stonehenge'], [mh, 'Maeshowe, Orkney']].forEach(([p, s], i) => { const pp = project(p, c); E.dot(ctx, pp, { r: 11, color: i === 2 ? GOLD : '#fff', alpha: i === 2 ? fadeIn(t, a.north) : 1 }); tag(ctx, s, pp.x + 120, pp.y, i === 2 ? fadeIn(t, a.north) : 0.9, { size: 30, color: i === 2 ? GOLD : '#fff' }); }); } }; }, true);
   add(A("it's about five thousand") - 0.1, async () => { const S = await MH(); const c = cam(34, 0.5, 9000);
     return { scene: S.scene, camera: c, bloom: [0.6, 0.5, 0.75], exposure: 0.95,
@@ -269,11 +270,11 @@ export async function config(caps) {
         tag(ctx, '…the moment they knew it was coming back', W / 2, 120, fadeIn(t, A('it was the moment')), { size: 40, color: GOLD }); note(ctx, ILL); } }; }, true);
 
   // ===== AROUND THE WORLD (globe call-outs) =====
-  add(a.notBI - 0.1, async () => { const scene = await space(0.6); const e = await E.earth({ radius: 10, hi: true }); e.userData.uni.sunDir.value.copy(V(0.5, 0.4, 0.8).normalize()); e.userData.uni.dayAmt.value = 1; scene.add(e); const c = cam(30, 0.1, 5000);
+  add(a.notBI - 0.1, async () => { const scene = await space2(); const e = await E.earth({ radius: 10, hi: true }); e.userData.sunFollow = true; e.userData.uni.dayAmt.value = 1; scene.add(e); const c = cam(30, 0.1, 5000);
     const P = [[a.rome, 41.9, 12.5, 'Rome: Saturnalia', 'Dec 17–24 · feasts, gifts, parties'], [a.scand, 62, 15, 'Scandinavia: Yule', 'Yule logs burning up to 12 days'], [a.iran, 32, 53, 'Iran: Yalda Night', 'pomegranates, nuts, poetry by Hafez'], [a.china, 35, 105, 'China: Dongzhi', '"winter arrives" · family meals'], [a.inca, -13.5, -72, 'Inca: Inti Raymi', 'in June: the southern longest night']];
     const look = (t) => { let k = 0; P.forEach((p, i) => { if (t >= p[0] - 0.6) k = i; }); const p = P[k], q = P[Math.max(0, k - 1)]; const f = ease((t - p[0] + 0.6) / 1.2); return [lerp(q[1], p[1], f), lerp(q[2], p[2], f), k]; };
     return { scene, camera: c, bloom: [0.4, 0.5, 0.85], exposure: 1.05,
-      update(lt, dur, t) { const [la, lo] = look(Math.max(t, a.rome)); c.position.copy(K.llv(la, lo, 1).multiplyScalar(lerp(34, 26, ease((t - a.notBI) / 3)))); c.lookAt(K.llv(la, lo, 9)); },
+      update(lt, dur, t) { const [la, lo] = look(Math.max(t, a.rome)); c.position.copy(K.llv(la, lo, 1).multiplyScalar(lerp(34, 26, ease((t - a.notBI) / 3)))); c.lookAt(K.llv(la, lo, 9)); { const f = c.position.clone().normalize(); const rt = V(0, 1, 0).cross(f).normalize(); e.userData.uni.sunDir.value.copy(f).addScaledVector(rt, 1.4).add(V(0, 0.5, 0)).normalize(); } },
       overlay(ctx, lt, dur, t) { const [, , k] = look(Math.max(t, a.rome)); P.forEach((p, i) => { const pp = project(K.llv(p[1], p[2], 10.02), c); const al = fadeIn(t, p[0] - 0.2) * (i === k ? 1 : 0.35); if (al < 0.02) return; E.dot(ctx, pp, { r: i === k ? 13 : 8, color: GOLD, alpha: al }); if (i === k) tag(ctx, p[3], W / 2, 120, fadeIn(t, p[0] - 0.2), { size: 44, sub: p[4], pop: pop(t, p[0] - 0.2) }); });
         tag(ctx, 'the darkest night = one of the biggest celebrations', W / 2, 120, fadeIn(t, a.every), { size: 38, color: GOLD }); } }; }, true);
 

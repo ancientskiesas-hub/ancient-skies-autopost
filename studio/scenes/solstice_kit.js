@@ -128,19 +128,19 @@ export async function newgrangeIn() {
 }
 // ---------- Stonehenge at the winter-solstice sunset ----------
 export async function stonehengeSet({ elev = 1.5, az = 233 - 180, night = 0 } = {}) {
-  const L = await land({ elev, az, frost: 0.1, night });
+  const L = await land({ elev, az, frost: 0.02, night });
   const g = await glbIn('assets/stonehenge.glb'); g.position.set(0, L.hy(0, 0) - 0.2, 0); g.rotation.y = Math.PI; L.scene.add(g);
   return { ...L, g };
 }
 export async function maeshoweSet({ elev = 1.0, az = 40 } = {}) {
-  const L = await land({ elev, az, frost: 0.35, hor: [0.95, 0.5, 0.3] });
+  const L = await land({ elev, az, frost: 0.05, hor: [0.95, 0.5, 0.3] });
   const g = await glbIn('assets/maeshowe.glb'); g.position.set(0, L.hy(0, 0) - 0.4, 0); L.scene.add(g);
-  g.traverse((o) => { if (o.isMesh && /grass/.test(o.material.name)) o.material = grassMat({ frost: 0.35, base: 0x4c6630, dry: 0.6 }); });
+  g.traverse((o) => { if (o.isMesh && /grass/.test(o.material.name)) o.material = grassMat({ frost: 0.05, base: 0x4c6630, dry: 0.6 }); });
   return { ...L, g };
 }
 // Durrington Walls: timber circle + a crowd of pigs + fires at winter dusk
 export async function durrington({ pigs = 46 } = {}) {
-  const L = await land({ elev: 0.8, az: 50, frost: 0.2, night: 0.25 });
+  const L = await land({ elev: 0.8, az: 50, frost: 0.03, night: 0.25 });
   const tb = await glbIn('assets/timber.glb'); tb.position.set(0, L.hy(0, 0) - 0.3, 0); L.scene.add(tb);
   const src = await E.gltf('assets/pig.glb'); const r = E.rng(6); const pg = [];
   for (let i = 0; i < pigs; i++) { const p = src.clone(true); const a = r() * 6.28, d = 24 + r() * 22; const x = Math.cos(a) * d, z = Math.sin(a) * d; p.position.set(x, L.hy(x, z), z); p.rotation.y = r() * 6.28; p.scale.setScalar(0.9 + r() * 0.3); p.traverse((o) => { if (o.isMesh) { o.castShadow = true; } }); L.scene.add(p); pg.push(p); }
