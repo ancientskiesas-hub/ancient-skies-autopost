@@ -331,6 +331,7 @@
  {
   "slug": "2026-12-16-archive-ames-moon-life-lab",
   "offered_at": "2026-12-16T19:06:00Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-16T20:01:14Z"
  }
 ]
