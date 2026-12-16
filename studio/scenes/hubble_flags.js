@@ -31,7 +31,7 @@ function flagTex() {
   for (let i = 0; i < 13; i++) { x.fillStyle = i % 2 ? '#f4f1ea' : '#b22234'; x.fillRect(0, i * 600 / 13, 1140, 600 / 13 + 1); }
   x.fillStyle = '#3c3b6e'; x.fillRect(0, 0, 456, 600 * 7 / 13); x.fillStyle = '#f4f1ea';
   for (let r = 0; r < 9; r++) for (let k = 0; k < (r % 2 ? 5 : 6); k++) { const cx = 38 + k * 76 + (r % 2 ? 38 : 0), cy = 32 + r * 32; x.beginPath(); for (let p = 0; p < 10; p++) { const a = -Math.PI / 2 + p * Math.PI / 5, rr = p % 2 ? 5.5 : 13; x.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr); } x.fill(); }
-  FLAG = new THREE.CanvasTexture(c); FLAG.colorSpace = THREE.SRGBColorSpace; FLAG.anisotropy = 8; return FLAG;
+  FLAG = new THREE.CanvasTexture(c); FLAG.flipY = false; FLAG.colorSpace = THREE.SRGBColorSpace; FLAG.anisotropy = 8; return FLAG;
 }
 async function apolloFlag() { const g = await E.gltf('assets/apollo_flag.glb'); g.traverse((o) => { if (!o.isMesh) return; o.castShadow = o.receiveShadow = true;
   if (/cloth/.test(o.name) || /flag_cloth/.test(o.material.name)) { o.material = new THREE.MeshStandardMaterial({ map: flagTex(), roughness: 0.85, side: THREE.DoubleSide }); } });
