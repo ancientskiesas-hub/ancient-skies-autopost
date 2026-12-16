@@ -339,5 +339,10 @@
     "offered_at": "2026-12-16T20:55:05Z",
     "status": "auto_approved",
     "auto_approved": "2026-12-16T21:51:21Z"
+  },
+  {
+    "slug": "2026-12-16-otd-explorer16-micrometeoroids",
+    "offered_at": "2026-12-16T22:04:29Z",
+    "status": "offered"
   }
 ]
