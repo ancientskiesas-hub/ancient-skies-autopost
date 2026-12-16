@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.eso.org/public/news/eso2615/",
+    "file": "file.html",
+    "bytes": 88341
+  },
+  {
+    "url": "https://cdn.eso.org/images/large/eso2615a.jpg",
+    "file": "eso2615a.jpg",
+    "bytes": 707133
+  },
+  {
+    "url": "https://cdn.eso.org/images/large/eso2615b.jpg",
+    "file": "eso2615b.jpg",
+    "bytes": 123786
+  },
+  {
+    "url": "https://www.eso.org/public/videos/eso2615a/",
+    "file": "file.html",
+    "bytes": 83076
+  },
+  {
+    "url": "https://cdn.eso.org/videos/medium_podcast/eso2615a.mp4",
+    "file": "eso2615a.mp4",
+    "bytes": 18675523
+  },
+  {
+    "url": "https://cdn.eso.org/videos/medium_podcast/eso2615b.mp4",
+    "file": "eso2615b.mp4",
+    "bytes": 12543449
+  }
+]
