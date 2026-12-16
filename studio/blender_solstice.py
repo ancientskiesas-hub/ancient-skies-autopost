@@ -107,11 +107,11 @@ def ng_mound():
         if abs((a0 + (a1 - a0) * (i + 0.5) / segN) + math.pi / 2) < 0.045: continue      # doorway gap
         f += [(k, k + 3, k + 4, k + 1), (k + 1, k + 4, k + 5, k + 2)]
     B._add(quartz, v, f, False)
-    for i in range(900):                                                                  # granite cobbles set in the quartz
+    for i in range(2600):                                                                 # granite cobbles set in the quartz
         a = random.uniform(a0, a1)
         if abs(a + math.pi / 2) < 0.06: continue
         z = random.uniform(1.2, 4.4); r = R - 0.58
-        B.sphere(granite, (math.cos(a) * r, math.sin(a) * r, z), random.uniform(0.09, 0.2), 8, 5, scale=(1, 0.6, 0.8))
+        B.sphere(granite, (math.cos(a) * r, math.sin(a) * r, z), random.uniform(0.05, 0.12), 8, 5, scale=(1, 0.6, 0.8))
     # forecourt gravel strip
     B.box(gravel, (0, -R - 4, -0.38), (34, 9, 0.2))
     # entrance stone (kerbstone K1) lying across the entrance with triple spiral carving

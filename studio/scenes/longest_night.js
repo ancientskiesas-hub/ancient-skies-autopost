@@ -118,7 +118,7 @@ export async function config(caps) {
   // passage slopes uphill: side section diagram over the passage view
   add(a.most2 - 0.1, async () => { const S = await NGin(); const c = cam(55, 0.05, 200);
     return { scene: S.scene, camera: c, bloom: [0.4, 0.5, 0.9], exposure: 1.1,
-      update(lt, dur) { const k = ease(lt / dur); S.beam(0); S.torch.intensity = 14; S.torch.position.set(0, 2.2, lerp(2, 8, k) + 1); c.position.set(0.1, 1.7, lerp(1, 7, k)); c.lookAt(0, 2.4, 20); },
+      update(lt, dur) { const k = ease(lt / dur); S.beam(0); S.torch.intensity = 5; S.torch.position.set(0, 2.4, lerp(2, 8, k) + 2.5); c.position.set(0.1, 1.7, lerp(1, 7, k)); c.lookAt(0, 2.4, 20); },
       overlay(ctx, lt, dur, t) { const da = fadeIn(t, A('slopes uphill') - 0.3); if (da > 0.01) { const x0 = 520, x1 = 1400, y0 = 360, y1 = 250; card(ctx, x0 - 60, 120, x1 - x0 + 120, 330, da);
           ctx.save(); ctx.globalAlpha = da; ctx.strokeStyle = '#c9b89a'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke(); ctx.fillStyle = 'rgba(255,216,77,0.9)'; ctx.beginPath(); ctx.arc(x1 + 20, y1 - 30, 50, 0, 7); ctx.fill(); ctx.restore();
           tag(ctx, 'entrance', x0, y0 + 50, da, { size: 26, bg: null, border: null }); tag(ctx, 'chamber', x1, y1 + 60, da, { size: 26, bg: null, border: null }); tag(ctx, '~2 m higher', x1 - 200, 180, fadeIn(t, A('two meters higher') - 0.2), { size: 32, color: GOLD }); }
@@ -137,7 +137,7 @@ export async function config(caps) {
   // 1967: O'Kelly sees it
   add(a.part - 0.1, async () => { const S = await NGin(); const c = cam(50, 0.05, 200);
     return { scene: S.scene, camera: c, bloom: [0.9, 0.6, 0.55], exposure: 1.05,
-      update(lt, dur, t) { const k = ease(lt / dur); S.beam(fadeIn(t, A('watched the light') - 0.5, 2), 1); S.torch.intensity = 3; S.torch.position.set(1, 1.5, 22); c.position.set(lerp(2.2, 1.6, k), 3.0, lerp(23.5, 23, k)); c.lookAt(0, 2.4, 10); },
+      update(lt, dur, t) { const k = ease(lt / dur); S.beam(fadeIn(t, A('watched the light') - 0.5, 2), 1); S.torch.intensity = 3; S.torch.position.set(1, 2.5, 22); c.position.set(lerp(1.0, 0.6, k), 2.8, lerp(23.0, 22.4, k)); c.lookAt(0, 2.6, 12); },
       overlay(ctx, lt, dur, t) { big(ctx, '1967', t, a.part + 1.6, { y: 200, size: 120, until: a.okelly + 1.5 }); tag(ctx, 'archaeologist Michael O\'Kelly', W / 2, 150, fadeIn(t, a.okelly + 0.3) * (1 - ramp(t, A('first people') - 0.3, A('first people'))), { size: 38 });
         tag(ctx, 'Dec 21, 1967', W / 2, 260, fadeIn(t, A('december 21st', a.okelly) - 0.2) * (1 - ramp(t, A('first people') - 0.3, A('first people'))), { size: 44, color: GOLD });
         tag(ctx, 'first people in thousands of years to see it', W / 2, 150, fadeIn(t, A('first people') - 0.1) * (1 - ramp(t, a.y2025 - 0.5, a.y2025 - 0.2)), { size: 38 }); note(ctx, ILL); } }; }, true);
@@ -163,7 +163,7 @@ export async function config(caps) {
   // beam then vs now
   add(a.better - 0.1, async () => { const S = await NGin(); const c = cam(55, 0.05, 200);
     return { scene: S.scene, camera: c, bloom: [0.9, 0.6, 0.55], exposure: 1.1,
-      update(lt, dur, t) { const k = ease(lt / dur); const now = fadeIn(t, A('today it shows') - 0.3, 1.5); S.beam(1, lerp(1.0, 0.84, now)); c.position.set(1.5, 4, lerp(24, 22.5, k)); c.lookAt(0, 2.2, 14); },
+      update(lt, dur, t) { const k = ease(lt / dur); const now = fadeIn(t, A('today it shows') - 0.3, 1.5); S.beam(1, lerp(1.0, 0.84, now)); c.position.set(0.6, 2.7, lerp(23.4, 22.6, k)); c.lookAt(0, 2.4, 12); },
       overlay(ctx, lt, dur, t) { tag(ctx, '~3200 BC: right at sunrise', W / 2, 130, fadeIn(t, A('when newgrange was built')) * (1 - ramp(t, A('today it shows') - 0.3, A('today it shows'))), { size: 40 });
         tag(ctx, 'today: minutes later, shorter beam', W / 2, 130, fadeIn(t, A('today it shows')), { size: 40, color: GOLD }); tag(ctx, 'why? saved for the end', W / 2, 240, fadeIn(t, A('and you might be')), { size: 34 }); note(ctx, ILL); } }; }, true);
 
@@ -314,7 +314,7 @@ export async function config(caps) {
   // the sky is slowly moving: beam then vs now, tilt drifting
   add(a.rem - 0.1, async () => { const S = await NGin(); const c = cam(55, 0.05, 200);
     return { scene: S.scene, camera: c, bloom: [0.9, 0.6, 0.55], exposure: 1.1,
-      update(lt, dur, t) { const k = ease(lt / dur); S.beam(1, lerp(1.0, 0.84, ease((t - a.tiltShift) / 3))); c.position.set(1.2, 3.6, lerp(23.5, 22, k)); c.lookAt(0, 2.2, 12); },
+      update(lt, dur, t) { const k = ease(lt / dur); S.beam(1, lerp(1.0, 0.84, ease((t - a.tiltShift) / 3))); c.position.set(0.8, 2.8, lerp(23.4, 22.4, k)); c.lookAt(0, 2.4, 12); },
       overlay(ctx, lt, dur, t) { tag(ctx, 'Earth\'s tilt slowly shifts over thousands of years', W / 2, 120, fadeIn(t, a.tiltShift), { size: 36 }); tag(ctx, 'aimed at a sky that doesn\'t exist anymore', W / 2, 230, fadeIn(t, a.aimed), { size: 38, color: GOLD });
         tag(ctx, '…and it still almost works', W / 2, 330, fadeIn(t, A('it still almost')), { size: 36 }); note(ctx, ILL); } }; }, true);
   add(a.another - 0.1, async () => { const S = await NGdawn(); const c = cam(36, 0.5, 9000);

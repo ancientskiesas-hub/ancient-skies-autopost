@@ -108,6 +108,10 @@ export async function config(caps) {
     const lm = await model('assets/lm.glb', { size: 9.4, center: false, ground: true }); lm.position.set(0, M.hy(0, 0), 0); M.scene.add(lm);
     const fl = await apolloFlag(); fl.position.set(9, M.hy(9, 4), 4); fl.rotation.y = -0.4; M.scene.add(fl);
     M.sun.shadow.camera.left = M.sun.shadow.camera.bottom = -60; M.sun.shadow.camera.right = M.sun.shadow.camera.top = 60; M.sun.shadow.camera.updateProjectionMatrix();
+    { const gm = M.ground.material; gm.map = null; gm.bumpMap = null; gm.color.setRGB(0.55, 0.54, 0.52); gm.needsUpdate = true;
+      gm.onBeforeCompile = (sh) => { sh.vertexShader = 'varying vec3 vRp;\n' + sh.vertexShader.replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\n vRp = (modelMatrix*vec4(transformed,1.)).xyz;');
+        sh.fragmentShader = 'varying vec3 vRp;\nfloat rh(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }\nfloat rn(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f); return mix(mix(rh(i),rh(i+vec2(1,0)),f.x), mix(rh(i+vec2(0,1)),rh(i+vec2(1,1)),f.x), f.y); }\n' + sh.fragmentShader
+          .replace('#include <color_fragment>', '#include <color_fragment>\n { vec2 q = vRp.xz; diffuseColor.rgb *= 0.7 + 0.25*rn(q*0.01) + 0.15*rn(q*0.07) + 0.1*rn(q*0.5) + 0.06*rn(q*4.0); }'); }; }
     const c = cam(40, 0.5, 20000); const tmp = document.createElement('canvas'); const tc = tmp.getContext('2d');
     return { scene: M.scene, camera: c, bloom: [0.3, 0.4, 0.9], exposure: 1.0,
       update(lt, dur, t) { const z = lerp(60, 520, ease((t - tAt) / 2.6)); c.position.set(0, z, z * 0.08 + 2); c.lookAt(0, 0, 0); M.sun.castShadow = z < 110; },
