@@ -139,7 +139,7 @@ export async function config(caps) {
   add(a.part - 0.1, async () => { const S = await NGin(); const c = cam(50, 0.05, 200);
     return { scene: S.scene, camera: c, bloom: [0.9, 0.6, 0.55], exposure: 1.05,
       update(lt, dur, t) { const k = ease(lt / dur); S.beam(fadeIn(t, A('watched the light') - 0.5, 2), 1); S.torch.intensity = 3; S.torch.position.set(1, 2.5, 22); c.position.set(lerp(1.0, 0.6, k), 2.8, lerp(23.0, 22.4, k)); c.lookAt(0, 2.6, 12); },
-      overlay(ctx, lt, dur, t) { big(ctx, '1967', t, a.part + 1.6, { y: 200, size: 120, until: a.okelly + 1.5 }); tag(ctx, 'archaeologist Michael O\'Kelly', W / 2, 150, fadeIn(t, a.okelly + 0.3) * (1 - ramp(t, A('first people') - 0.3, A('first people'))), { size: 38 });
+      overlay(ctx, lt, dur, t) { big(ctx, '1967', t, a.part + 1.6, { y: 330, size: 120, until: a.okelly + 1.5 }); tag(ctx, 'archaeologist Michael O\'Kelly', W / 2, 150, fadeIn(t, a.okelly + 0.3) * (1 - ramp(t, A('first people') - 0.3, A('first people'))), { size: 38 });
         tag(ctx, 'Dec 21, 1967', W / 2, 260, fadeIn(t, A('december 21st', a.okelly) - 0.2) * (1 - ramp(t, A('first people') - 0.3, A('first people'))), { size: 44, color: GOLD });
         tag(ctx, 'first people in thousands of years to see it', W / 2, 150, fadeIn(t, A('first people') - 0.1) * (1 - ramp(t, a.y2025 - 0.5, a.y2025 - 0.2)), { size: 38 }); note(ctx, ILL); } }; }, true);
   // lottery: 16,000 applied, 38 won
@@ -178,7 +178,7 @@ export async function config(caps) {
     return { scene: S.scene, camera: c, bloom: [0.7, 0.5, 0.7], exposure: 1.0,
       update(lt, dur, t) { const k = ease(lt / dur); const az = lerp(2.2, 3.0, k); c.position.set(Math.sin(az) * lerp(90, 52, k), lerp(26, 6, k), Math.cos(az) * lerp(90, 52, k)); c.lookAt(0, 2.5, 0); S.follow(c); S.flicker(t); },
       overlay(ctx, lt, dur, t) { tag(ctx, 'Durrington Walls · ~2 miles from Stonehenge', W / 2, 120, fadeIn(t, a.twoMiles), { size: 40 }); tag(ctx, '~2500 BC', W / 2, 220, fadeIn(t, A('around 2,500 bc') - 0.1), { size: 38, color: GOLD });
-        big(ctx, '38,000+ bones', t, A('more than thirty-eight') - 0.2, { y: 200, size: 90, color: '#fff', until: A('about ninety percent') - 0.1 }); big(ctx, '~90% PIG', t, A('about ninety percent') - 0.1, { y: 200, size: 110, until: a.teeth }); note(ctx, ILL); } }; }, true);
+        big(ctx, '38,000+ bones', t, A('more than thirty-eight') - 0.2, { y: 340, size: 90, color: '#fff', until: A('about ninety percent') - 0.1 }); big(ctx, '~90% PIG', t, A('about ninety percent') - 0.1, { y: 340, size: 110, until: a.teeth }); note(ctx, ILL); } }; }, true);
   // teeth -> 9 months -> midwinter: calendar wheel
   add(a.teeth - 0.1, async () => { const S = await DW(); const c = cam(30, 0.3, 9000);
     return { scene: S.scene, camera: c, bloom: [0.7, 0.5, 0.7], exposure: 1.0,
