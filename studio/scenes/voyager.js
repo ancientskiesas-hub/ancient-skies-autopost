@@ -19,7 +19,7 @@ function finder(caps) {
     throw new Error('phrase not found: ' + phrase); };
 }
 async function signalBg(far = 'Voyager 1') { const scene = new THREE.Scene(); scene.background = new THREE.Color(0); scene.add(await E.starfield(4000, 0.5));
-  const sunDir = V(-0.3, 0.4, 1).normalize(); const e = await E.earth({ radius: 2.6, hi: true }); e.position.set(-19.4, 1.46, 0); e.userData.uni.sunDir.value.copy(sunDir); e.userData.uni.dayAmt.value = 1; e.rotation.y = 2.2; scene.add(e);
+  const sunDir = V(-0.3, 0.4, 1).normalize(); const e = new THREE.Mesh(new THREE.SphereGeometry(2.6, 96, 64), new THREE.MeshStandardMaterial({ map: await E.tex('tex/earth_day8k.jpg'), roughness: 0.75 })); e.add(E.atmosphere(2.6 * 1.03, 0x6fb0ff, 3.5, 0.6)); e.position.set(-19.4, 1.46, 0); e.rotation.y = 2.2; scene.add(e);
   const g = await E.gltf('assets/voyager_lf.glb'); g.scale.setScalar(0.5); g.rotation.set(-Math.PI / 2, 0, 0.6); g.position.set(19.4, 1.46, 0); scene.add(g);
   scene.environment = spaceEnv(sunDir, { fill: 0.4, renderer: E.renderer }); scene.environmentIntensity = 0.9; const L = new THREE.DirectionalLight(0xfff3e4, 2.6); L.position.copy(sunDir).multiplyScalar(60); scene.add(L); scene.add(new THREE.AmbientLight(0x202838, 0.4));
   const c = new THREE.PerspectiveCamera(40, W / H, 0.1, 10000); c.position.set(0, 0, 40); c.lookAt(0, 0, 0);
@@ -114,12 +114,12 @@ export async function config(caps) {
       bub(W / 2 - 600, 430, '📡 reply (day after)', fadeIn(t, a.ifIt + 0.5), '#3a3f55'); tag(ctx, 'not the first silence: 1981 · 2023', W / 2, 640, fadeIn(t, A("wasn't even the first") - 0.1), { size: 36 }); } }), true);
   vgShot(a.tells - 0.1, { path: orbitCam(12, 9, -1.0, -0.4, 1, 2), overlay: (ctx, lt, dur, t) => { tag(ctx, '~50 years running: things break', W / 2, 140, fadeIn(t, a.tells + 0.4), { size: 40 }); tag(ctx, 'the real question: can you keep fixing them?', W / 2, 250, fadeIn(t, A('the real question')), { size: 38, color: GOLD }); } });
   // ===== GRAND TOUR =====
-  add(a.how - 0.1, async () => { const scene = await stars(); const sun = E.sunSprite(4); scene.add(sun); const c = cam(40, 0.1, 5000);
-    const P = [[5.2, 0xd8b58c, 1.4, 'Jupiter', 2.2], [9.5, 0xe7d49a, 1.15, 'Saturn', 1.6], [19.2, 0x9fe6ff, 0.8, 'Uranus', 1.1], [30, 0x6f8cff, 0.78, 'Neptune', 0.7]];
+  add(a.how - 0.1, async () => { const scene = await stars(); const sun = E.sunSprite(2.2); scene.add(sun); const c = cam(40, 0.1, 5000);
+    const P = [[5.2, 0xd8b58c, 2.4, 'Jupiter', 2.2], [9.5, 0xe7d49a, 2.0, 'Saturn', 1.6], [19.2, 0x9fe6ff, 1.5, 'Uranus', 1.1], [30, 0x6f8cff, 1.45, 'Neptune', 0.7]];
     const TX = { Jupiter: await E.tex('tex/jupiter.jpg'), Saturn: await E.tex('tex/saturn.jpg') }; const pl = P.map(([r, col, s, n, ang]) => { const m = new THREE.Mesh(new THREE.SphereGeometry(s, 64, 40), new THREE.MeshStandardMaterial({ color: TX[n] ? 0xffffff : col, map: TX[n] || null, roughness: 0.8 })); scene.add(m); return { m, r, ang, n }; });
-    scene.add(new THREE.PointLight(0xffffff, 900, 0, 1.2)); scene.add(new THREE.AmbientLight(0x303040, 0.5));
-    return { scene, camera: c, bloom: [0.25, 0.4, 0.92], exposure: 1,
-      update(lt, dur, t) { const al = ease((t - a.started) / 4); pl.forEach((p, i) => { const ang = lerp(p.ang + i * 1.3, 0.35 + i * 0.08, al); p.m.position.set(Math.cos(ang) * p.r, 0, -Math.sin(ang) * p.r); }); c.position.set(6, 40, 34); c.lookAt(12, 0, -6); },
+    scene.add(new THREE.PointLight(0xfff4e0, 2.2, 0, 0)); scene.add(new THREE.AmbientLight(0x303040, 0.5));
+    return { scene, camera: c, bloom: [0.15, 0.3, 0.95], exposure: 1,
+      update(lt, dur, t) { const al = ease((t - a.started) / 4); pl.forEach((p, i) => { const ang = lerp(p.ang + i * 1.3, 0.35 + i * 0.08, al); p.m.position.set(Math.cos(ang) * p.r, 0, -Math.sin(ang) * p.r); }); c.position.set(8, 30, 30); c.lookAt(14, 0, -8); },
       overlay(ctx, lt, dur, t) { pl.forEach((p) => { const pp = project(p.m.position, c); tag(ctx, p.n, pp.x, pp.y + 44, 0.9, { size: 26, bg: null, border: null }); });
         tag(ctx, 'a lineup that happens ~once every 175 years', W / 2, 120, fadeIn(t, A('seventy-five years') - 0.6), { size: 38, color: GOLD });
         const sa = fadeIn(t, a.meant); if (sa > 0.01) { ctx.save(); ctx.globalAlpha = sa; ctx.strokeStyle = CYAN; ctx.lineWidth = 5; ctx.shadowColor = CYAN; ctx.shadowBlur = 14; ctx.setLineDash([16, 10]); ctx.beginPath(); const pts = [V(1, 0, 0), ...pl.map((p) => p.m.position)]; const pr = ease((t - a.meant) / 3) * (pts.length - 1);
@@ -144,7 +144,7 @@ export async function config(caps) {
   vgShot(A("voyager doesn't use") - 0.1, { setFn: DSdim, path: orbitCam(5, 3.8, -2.0, -1.5, 0.4, 0.2, V(-2.6, 0, 0.4)), overlay: (ctx, lt, dur, t) => {
     tag(ctx, 'no solar panels: out there the Sun is just a bright star', W / 2, 140, fadeIn(t, A("voyager doesn't use")), { size: 36 }); tag(ctx, 'plutonium heat → electricity (RTGs)', W / 2, 250, fadeIn(t, a.instead), { size: 38, color: GOLD });
     big(ctx, '470 W AT LAUNCH', t, A('four hundred and seventy') - 0.3, { y: 400, size: 84, until: a.fades }); } });
-  add(a.fades - 0.1, async () => ({ scene: await stars(), camera: cam(), bloom: [0.3, 0.4, 0.9], exposure: 1,
+  add(a.fades - 0.1, async () => ({ ...(await signalBg()), bloom: [0.3, 0.4, 0.9], exposure: 1,
     overlay(ctx, lt, dur, t) { const x0 = 360, x1 = W - 360, yb = 700, yt = 220; card(ctx, x0 - 80, yt - 110, x1 - x0 + 160, yb - yt + 200, 1); const pr = ease((t - a.four) / 4);
       ctx.save(); ctx.strokeStyle = GOLD; ctx.lineWidth = 7; ctx.beginPath(); for (let y = 1977; y <= 1977 + 49 * pr; y += 0.5) { const w = 470 - 4.1 * (y - 1977); const x = lerp(x0, x1, (y - 1977) / 50), yy = lerp(yb, yt, w / 480); y === 1977 ? ctx.moveTo(x, yy) : ctx.lineTo(x, yy); } ctx.stroke(); ctx.restore();
       tag(ctx, '1977', x0, yb + 50, 1, { size: 26, bg: null, border: null }); tag(ctx, '2026', x1, yb + 50, 1, { size: 26, bg: null, border: null }); tag(ctx, '~4 watts lost every year (both probes)', W / 2, 140, fadeIn(t, a.four), { size: 36, color: GOLD });
@@ -153,10 +153,10 @@ export async function config(caps) {
   vgShot(a.clever - 0.1, { path: orbitCam(7, 5, 1.6, 2.4, 1, 0.5), overlay: (ctx, lt, dur, t) => { big(ctx, '"THE BIG BANG"', t, A('the big bang') - 0.2, { y: 200, size: 100, until: A('it actually worked') + 3 }); tag(ctx, 'power-hungry parts off, lower-power ones on, all at once', W / 2, 320, fadeIn(t, A('they switched off') - 0.2), { size: 34 });
     tag(ctx, '+1 year for Voyager 2\'s instruments · next: Voyager 1', W / 2, 320, fadeIn(t, A('nasa says it gave') - 0.2), { size: 34, color: GOLD }); } });
   // ===== THE COMPUTER =====
-  add(a.compAgain - 0.1, async () => ({ scene: await stars(), camera: cam(), bloom: [0.3, 0.4, 0.9], exposure: 1,
+  add(a.compAgain - 0.1, async () => ({ ...(await signalBg()), bloom: [0.3, 0.4, 0.9], exposure: 1,
     overlay(ctx, lt, dur, t) { big(ctx, '~69 KB', t, A('sixty-nine kilobytes') - 0.3, { y: 300, size: 150 }); tag(ctx, 'total memory', W / 2, 420, fadeIn(t, A('sixty-nine kilobytes')), { size: 40 }); tag(ctx, 'one phone photo: way bigger', W / 2, 520, fadeIn(t, A('a single photo')), { size: 38, color: GOLD });
       const ga = fadeIn(t, a.late); if (ga > 0.01) { const r = E.rng(Math.floor(t * 10)); ctx.save(); ctx.globalAlpha = ga; ctx.fillStyle = 'rgba(0,0,0,0.0)'; ctx.font = '700 34px monospace'; for (let i = 0; i < 6; i++) { let s = ''; for (let j = 0; j < 40; j++) s += '01#%&?@*<>'[Math.floor(r() * 10)]; ctx.fillStyle = 'rgba(255,120,120,0.85)'; ctx.fillText(s, 180, 640 + i * 46); } ctx.restore(); tag(ctx, 'late 2023: gibberish', W / 2, 140, ga, { size: 40, color: '#ff9a8a' }); } } }), true);
-  add(a.sol - 0.1, async () => ({ scene: await stars(), camera: cam(), bloom: [0.3, 0.4, 0.9], exposure: 1,
+  add(a.sol - 0.1, async () => ({ ...(await signalBg()), bloom: [0.3, 0.4, 0.9], exposure: 1,
     overlay(ctx, lt, dur, t) { const cols = 16, rows = 6, s = 70, x0 = W / 2 - cols * s / 2, y0 = 260; const bad = new Set([37, 38, 39, 53, 54, 55]); const free = [5, 22, 71, 86, 90, 12]; const mv = ease((t - a.sol - 1.5) / 3);
       for (let i = 0; i < cols * rows; i++) { const x = x0 + (i % cols) * s, y = y0 + Math.floor(i / cols) * s; ctx.save(); ctx.fillStyle = bad.has(i) ? 'rgba(255,90,90,0.75)' : 'rgba(120,150,220,0.35)'; ctx.fillRect(x + 4, y + 4, s - 8, s - 8); ctx.restore(); }
       [...bad].forEach((b, k) => { const fx = x0 + (b % cols) * s, fy = y0 + Math.floor(b / cols) * s, tx = x0 + (free[k] % cols) * s, ty = y0 + Math.floor(free[k] / cols) * s; ctx.save(); ctx.fillStyle = GOLD; ctx.fillRect(lerp(fx, tx, mv) + 10, lerp(fy, ty, mv) + 10, s - 20, s - 20); ctx.restore(); });
@@ -165,8 +165,8 @@ export async function config(caps) {
   vgShot(a.radio - 0.1, { path: orbitCam(4, 3.2, 0.0, 0.4, 1.6, 1.2, V(0, 0.5, 0)), sig: 1, overlay: (ctx, lt, dur, t) => { big(ctx, '~22 WATTS', t, A('twenty-two watts') - 0.2, { y: 200, size: 110, until: a.dsn }); tag(ctx, 'about a refrigerator light bulb', W / 2, 330, fadeIn(t, A('a refrigerator') - 0.2), { size: 38 }); } });
   // DSN dish at night (Blender) + real photo
   add(a.dsn - 0.1, async () => { const L = await K.land({ elev: -8, az: 120, frost: 0.0, night: 0.92, stars: 1.0, hor: [0.6, 0.45, 0.4] }); const g = await E.gltf('assets/dsn70.glb'); g.position.set(0, L.hy(0, 0) - 0.5, 0); g.traverse((o) => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; } }); L.scene.add(g);
-    const fl = new THREE.SpotLight(0xdfe8ff, 2200, 300, 0.7, 0.6, 1.4); fl.position.set(60, 40, 80); fl.target.position.set(0, 30, 0); L.scene.add(fl, fl.target); const c = cam(36, 0.5, 9000);
-    return { scene: L.scene, camera: c, bloom: [0.5, 0.5, 0.8], exposure: 1.2, update(lt, dur) { const k = ease(lt / dur); const az = lerp(0.9, 0.4, k); c.position.set(Math.sin(az) * 160, 12, Math.cos(az) * 160); c.lookAt(0, 32, 0); L.follow(c); },
+    const fl = new THREE.SpotLight(0xdfe8ff, 260, 400, 0.6, 0.7, 1.2); fl.position.set(60, 40, 80); fl.target.position.set(0, 30, 0); L.scene.add(fl, fl.target); const c = cam(36, 0.5, 9000);
+    return { scene: L.scene, camera: c, bloom: [0.3, 0.45, 0.9], exposure: 1.0, update(lt, dur) { const k = ease(lt / dur); const az = lerp(3.6, 3.0, k); c.position.set(Math.sin(az) * 190, 10, Math.cos(az) * 190); c.lookAt(0, 30, 0); L.follow(c); },
       overlay(ctx, lt, dur, t) { tag(ctx, 'NASA Deep Space Network', W / 2, 120, fadeIn(t, a.dsn + 0.6), { size: 44, sub: 'California · Spain · Australia' }); tag(ctx, '~70 m (230 ft) dishes', W / 2, 250, fadeIn(t, A('seventy meters') - 0.3), { size: 38, color: GOLD }); note(ctx, 'Illustration'); } }; }, true);
   photo(A("they're listening") - 0.1, IM.dsn, { cr: 'Image: NASA/JPL-Caltech (PIA23795)', lab: 'a real 70 m DSN dish, from the inside', lt: A("they're listening") });
   // ===== HOW LONG =====
@@ -183,12 +183,12 @@ export async function config(caps) {
   // ===== THE GOLDEN RECORD =====
   const REC = memo(async () => { const scene = await stars(); const g = await E.gltf('assets/golden_record.glb'); scene.add(g); g.traverse((o) => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; if (/gold/.test(o.material.name)) { o.material.envMapIntensity = 1.8; o.material.roughness = 0.18; } } });
     // cover etchings (drawn)
-    const cv = document.createElement('canvas'); cv.width = cv.height = 1024; const x = cv.getContext('2d'); x.fillStyle = '#c9cbcf'; x.fillRect(0, 0, 1024, 1024); x.strokeStyle = 'rgba(40,40,45,0.8)'; x.lineWidth = 4;
+    const cv = document.createElement('canvas'); cv.width = cv.height = 1024; const x = cv.getContext('2d'); x.fillStyle = '#b8bbc0'; x.fillRect(0, 0, 1024, 1024); { const r = E.rng(3); for (let i = 0; i < 4000; i++) { x.fillStyle = `rgba(${150 + r() * 60},${150 + r() * 60},${155 + r() * 60},0.25)`; x.fillRect(r() * 1024, r() * 1024, 1 + r() * 3, 1 + r() * 3); } } x.strokeStyle = 'rgba(25,25,30,0.95)'; x.lineWidth = 7;
     x.beginPath(); x.arc(300, 300, 150, 0, 7); x.stroke(); x.beginPath(); x.arc(300, 300, 40, 0, 7); x.stroke(); x.beginPath(); x.moveTo(300, 120); x.lineTo(470, 300); x.stroke();
     for (let i = 0; i < 14; i++) { const an = i / 14 * 6.283; x.beginPath(); x.moveTo(300 + 760 * 0 + 512 - 300 + Math.cos(an) * 30, 700 + Math.sin(an) * 30); x.lineTo(512 + Math.cos(an) * (120 + (i % 3) * 60), 700 + Math.sin(an) * (120 + (i % 3) * 60)); x.stroke(); }
     x.beginPath(); x.arc(760, 300, 60, 0, 7); x.stroke(); x.beginPath(); x.arc(870, 300, 60, 0, 7); x.stroke(); x.beginPath(); x.arc(780, 860, 70, 0, 7); x.stroke(); x.beginPath(); x.arc(780, 860, 18, 0, 7); x.stroke();
     for (let i = 0; i < 6; i++) { x.fillStyle = 'rgba(40,40,45,0.8)'; x.fillRect(650 + i * 40, 520 + (i % 2) * 20, 28, 6); }
-    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; const cn = g.getObjectByName('cover'); cn.traverse((o) => { if (o.isMesh) { o.material = new THREE.MeshStandardMaterial({ map: tx, metalness: 0.85, roughness: 0.35, bumpMap: tx, bumpScale: 1.5 }); } });
+    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; const cn = g.getObjectByName('cover'); cn.traverse((o) => { if (o.isMesh) { const gp = o.geometry.attributes.position; const uv = new Float32Array(gp.count * 2); for (let i = 0; i < gp.count; i++) { uv[i * 2] = gp.getX(i) / 0.33 + 0.5; uv[i * 2 + 1] = gp.getZ(i) / 0.33 + 0.5; } o.geometry.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); o.material = new THREE.MeshStandardMaterial({ map: tx, metalness: 0.6, roughness: 0.45, bumpMap: tx, bumpScale: 1.5 }); } });
     const sunDir = V(0.6, 0.6, 0.5).normalize(); scene.environment = spaceEnv(sunDir, { fill: 0.5, renderer: E.renderer }); scene.environmentIntensity = 1.2; const L = new THREE.DirectionalLight(0xfff1de, 3.2); L.position.copy(sunDir).multiplyScalar(10); scene.add(L); scene.add(new THREE.AmbientLight(0x303040, 0.4));
     return { scene, g }; });
   const recShot = (t0, path, ov) => add(t0, async () => { const S = await REC(); const c = cam(32, 0.01, 1000); return { scene: S.scene, camera: c, bloom: [0.5, 0.5, 0.8], exposure: 1.05, update(lt, dur, t) { path(c, ease(lt / dur), t, S); }, overlay(ctx, lt, dur, t) { ov(ctx, t); note(ctx, 'Illustration · the Golden Record'); } }; }, true);
