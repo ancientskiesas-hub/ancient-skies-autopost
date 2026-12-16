@@ -75,10 +75,10 @@ export async function config(caps) {
   // ---------- A3. ...but not the flags on the Moon: Hubble pointed at the Moon ----------
   shots.push({ t0: tBut - 0.1, t1: tEasy - 0.1, cut: true, build: async () => {
     const o = await hubbleOrbit({ moon: true }); const c = cam(34, 0.1, 5000);
-    o.hst.lookAt(o.mo.position.clone().negate());
+    o.hst.lookAt(o.mo.position);
     return { scene: o.scene, camera: c, bloom: [0.45, 0.45, 0.85], exposure: 1.0,
       update(lt) { const k = ease(lt / 6); const ax = o.mo.position.clone().normalize(); const right = V(0, 1, 0).cross(ax).normalize();
-        c.position.copy(ax).multiplyScalar(lerp(-42, -34, k)).addScaledVector(right, lerp(9, 6, k)).add(V(0, lerp(-4, -2, k), 0)); c.lookAt(o.mo.position.clone().multiplyScalar(0.35)); },
+        c.position.copy(ax).multiplyScalar(lerp(-44, -36, k)).addScaledVector(right, lerp(7, 5, k)).add(V(0, lerp(-6, -4, k), 0)); c.lookAt(o.mo.position.clone().multiplyScalar(0.16)); },
       overlay(ctx, lt, dur, t) { const pm = project(o.mo.position, c); tag(ctx, 'the flags?', pm.x, pm.y + 160, fadeIn(t, tFlags + 0.3), { size: 44, color: GOLD, pop: pop(t, tFlags + 0.3), border: 'rgba(255,216,77,0.7)' });
         bigText(ctx, '✗', pm.x, pm.y, { size: 260, color: '#ff6b5a', alpha: fadeIn(t, tEmb - 0.3) * 0.95, pop: pop(t, tEmb - 0.3) }); note(ctx, 'Illustration · Moon not to scale', 0.9); } };
   } });
@@ -156,11 +156,11 @@ export async function config(caps) {
 
   // ---------- E. "Source? Just trust me bro." (joke beat, vine boom) ----------
   shots.push({ t0: tHow - 0.1, t1: tCam - 0.1, cut: true, build: async () => {
-    const o = await hubbleOrbit({ moon: true }); const c = cam(36, 0.1, 5000); o.hst.lookAt(o.mo.position.clone().negate());
+    const o = await hubbleOrbit({ moon: true }); const c = cam(36, 0.1, 5000); o.hst.lookAt(o.mo.position);
     return { scene: o.scene, camera: c, bloom: [0.45, 0.45, 0.85], exposure: 1.0,
       update(lt, dur, t) { const punch = ease((t - tBro - 0.25) / 0.12) * (1 - ease((t - tKid) / 0.4)); const sh = punch * Math.sin(t * 90) * 0.5;
         const ax = o.mo.position.clone().normalize(); const right = V(0, 1, 0).cross(ax).normalize();
-        c.position.copy(ax).multiplyScalar(lerp(-46, -30, punch)).addScaledVector(right, -10 + sh).add(V(0, -5 + sh, 0)); c.lookAt(o.mo.position.clone().multiplyScalar(0.3)); },
+        c.position.copy(ax).multiplyScalar(lerp(-46, -30, punch)).addScaledVector(right, 6 + sh).add(V(0, -7 + sh, 0)); c.lookAt(o.mo.position.clone().multiplyScalar(0.14)); },
       overlay(ctx, lt, dur, t) {
         bigText(ctx, '?', W / 2, 640, { size: 260, color: '#fff', alpha: fadeIn(t, tHow) * (1 - ramp(t, tSource - 0.2, tSource)), pop: pop(t, tHow) });
         const ma = fadeIn(t, tSource, 0.15) * (1 - ramp(t, tKid - 0.1, tKid + 0.15));
@@ -179,12 +179,20 @@ export async function config(caps) {
     scene.environment = spaceEnv(sunDir, { fill: 0.4, renderer: E.renderer }); scene.environmentIntensity = 1.0;
     const L = new THREE.DirectionalLight(0xfff3e4, 3.4); L.position.copy(sunDir).multiplyScalar(4000); scene.add(L); scene.add(new THREE.AmbientLight(0x202430, 0.25));
     const c = cam(36, 0.003, 8000);
-    lro.traverse((m) => { if (m.isMesh && /gold/.test(m.material.name)) m.material.envMapIntensity = 0.8; });
+    lro.traverse((m) => { if (!m.isMesh || !/gold|black/.test(m.material.name)) return; m.material.envMapIntensity = 1.1; m.material.roughness = 0.38;
+      m.material.onBeforeCompile = (sh) => { sh.vertexShader = 'varying vec3 vOP;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n vOP = position;');
+        sh.fragmentShader = 'varying vec3 vOP;\nfloat wh(vec3 p){ return fract(sin(dot(p, vec3(127.1,311.7,74.7)))*43758.5453); }\nfloat wn(vec3 p){ vec3 i=floor(p), f=fract(p); f=f*f*(3.-2.*f); return mix(mix(mix(wh(i),wh(i+vec3(1,0,0)),f.x), mix(wh(i+vec3(0,1,0)),wh(i+vec3(1,1,0)),f.x), f.y), mix(mix(wh(i+vec3(0,0,1)),wh(i+vec3(1,0,1)),f.x), mix(wh(i+vec3(0,1,1)),wh(i+vec3(1,1,1)),f.x), f.y), f.z); }\n' + sh.fragmentShader
+          .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+            { vec3 q = vOP * 6.0; float hh = abs(wn(q)-0.5)*0.9 + abs(wn(q*2.7+3.0)-0.5)*0.4 + wn(q*9.0)*0.1;
+              vec3 dpdx = dFdx(-vViewPosition), dpdy = dFdy(-vViewPosition); float hx = dFdx(hh), hy = dFdy(hh);
+              vec3 r1 = cross(dpdy, normal), r2 = cross(normal, dpdx); float det = dot(dpdx, r1); vec3 grad = sign(det) * (hx * r1 + hy * r2);
+              normal = normalize(abs(det) * normal - grad * 0.9); }`)
+          .replace('#include <color_fragment>', '#include <color_fragment>\n diffuseColor.rgb *= 0.85 + 0.3*wn(vOP*3.0);'); }; });
     return { scene, camera: c, bloom: [0.35, 0.45, 0.9], exposure: 0.9,
       update(lt, dur, t) { const alt = lerp(1737 + 100, 1737 + 50, ease((t - t50 + 0.6) / 1.5)); const a = 0.4 + lt * 0.0016;
         lg.position.set(Math.sin(a) * alt, 120, Math.cos(a) * alt); lg.lookAt(0, 0, 0); lro.rotation.set(0, 0, 0);
         const dir = lg.position.clone().normalize(); const fwd = V(Math.cos(a), 0, -Math.sin(a)); const right = fwd.clone().cross(dir).normalize();
-        c.position.copy(lg.position).addScaledVector(dir, 0.012).addScaledVector(fwd, -0.09).addScaledVector(right, 0.03); c.lookAt(lg.position.clone().addScaledVector(fwd, 0.25).addScaledVector(dir, -0.13)); },
+        c.position.copy(lg.position).addScaledVector(dir, 0.03).addScaledVector(fwd, -0.11).addScaledVector(right, 0.01); c.up.copy(dir); c.lookAt(lg.position.clone().addScaledVector(fwd, 0.06).addScaledVector(dir, -0.05)); },
       overlay(ctx, lt, dur, t) {
         tag(ctx, 'Lunar Reconnaissance Orbiter', W / 2, 430, fadeIn(t, tLRO), { size: 44, sub: 'NASA · orbiting the Moon since 2009', pop: pop(t, tLRO) });
         tag(ctx, 'as low as 50 km up', W / 2, 1120, fadeIn(t, t50), { size: 46, color: GOLD, pop: pop(t, t50) });
