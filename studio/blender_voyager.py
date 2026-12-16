@@ -1,5 +1,5 @@
 """Voyager long-form props (Dec 16, 2026).
-  voyager.glb : Voyager spacecraft — decagonal bus with MLI, 3.7 m high-gain antenna (white dish, sub-reflector on a
+  voyager_lf.glb : Voyager spacecraft — decagonal bus with MLI, 3.7 m high-gain antenna (white dish, sub-reflector on a
                 tripod), three finned RTGs on their boom, science boom with the scan platform (cameras + instruments),
                 the 13 m magnetometer boom, two 10 m plasma-wave whip antennas, the Golden Record on the bus side.
                 Dish faces +Z (Blender) = toward Earth; exported Y-up.
@@ -99,7 +99,7 @@ def voyager():
     objs = B.finish("vg_")
     root = bpy.data.objects.new("voyager", None); bpy.context.collection.objects.link(root)
     for o in objs: o.parent = root
-    export(f"{OUT}/voyager.glb")
+    export(f"{OUT}/voyager_lf.glb")
 
 
 def record():
