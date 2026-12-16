@@ -31,7 +31,10 @@ print("Account:", tiktok.user_info(tok).get("display_name"))
 ci = tiktok.creator_info(tok)
 print("Privacy options:", ci.get("privacy_level_options"), "| max video seconds:", ci.get("max_video_post_duration_sec"))
 
-if os.environ.get("MODE") == "private":
+if os.environ.get("MODE") == "public":
+    pid = tiktok.direct_post(video, tiktok.tiktok_caption(spec), privacy="PUBLIC_TO_EVERYONE")
+    print(f"✅ Posted publicly. publish_id {pid}")
+elif os.environ.get("MODE") == "private":
     pid = tiktok.direct_post(video, tiktok.tiktok_caption(spec), privacy="SELF_ONLY")
     print(f"✅ Posted privately (Only me). publish_id {pid}")
 else:

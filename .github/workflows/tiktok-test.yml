@@ -8,9 +8,9 @@ on:
         description: "Video folder, e.g. queue/posted/2026-12-15-starship-flight-16 (leave empty for the newest posted Short)"
         required: false
       mode:
-        description: "inbox = draft in the TikTok app; private = posts as Only me"
+        description: "inbox = draft in the TikTok app; private = posts as Only me; public = posts to everyone"
         type: choice
-        options: [inbox, private]
+        options: [inbox, private, public]
         default: inbox
 
 permissions:
