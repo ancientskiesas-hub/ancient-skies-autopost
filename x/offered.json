@@ -321,5 +321,10 @@
   "offered_at": "2026-12-16T16:54:33Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-16T17:51:27Z"
+ },
+ {
+  "slug": "2026-12-16-hubble-coalsack-freggs",
+  "offered_at": "2026-12-16T18:10:53Z",
+  "status": "offered"
  }
 ]
