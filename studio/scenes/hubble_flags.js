@@ -38,7 +38,8 @@ async function apolloFlag() { const g = await E.gltf('assets/apollo_flag.glb'); 
   return g; }   // Blender Z-up -> glTF Y-up: pole stands on +Y, cloth along +X
 
 export async function config(caps) {
-  const A = (p, after) => { const s = p.toLowerCase(); for (const c of caps) { if (c.t0 < (after ?? -1)) continue; const txt = c.words.map((w) => w.w.toLowerCase().replace(/[.,?!]/g, '')).join(' '); const i = txt.indexOf(s); if (i >= 0) return c.words[Math.min(txt.slice(0, i).split(' ').length - 1, c.words.length - 1)].t; } throw new Error('phrase not found: ' + p); };
+  const A = (() => { const ws = []; for (const c of caps) for (const w of c.words) ws.push({ w: w.w.toLowerCase().replace(/[’]/g, "'").replace(/[.,?!]/g, ''), t: w.t });
+    return (p, after = -1) => { const q = p.toLowerCase().replace(/[.,?!]/g, '').split(/\s+/); for (let i = 0; i < ws.length; i++) { if (ws[i].t < after) continue; let ok = true; for (let j = 0; j < q.length; j++) if (!ws[i + j] || ws[i + j].w !== q[j]) { ok = false; break; } if (ok) return ws[i].t; } throw new Error('phrase not found: ' + p); }; })();
   const tBill = A('billions of'), tBut = A("but it can't"), tFlags = A('the flags that'), tEmb = A('embarrassing'), tEasy = A("you'd think"), tDoor = A("it's right next"), t240 = A('240000'),
     tHere = A('but here is'), tFar = A('seeing far'), tSmall = A('as seeing small'), tAt = A("at the moon's"), t90 = A('90 meters'), tField = A('roughly a football'), tBlur = A('and anything smaller'), tPix = A('a single pixel'),
     tFlag = A('an apollo flag'), tFeet = A('a few feet'), tLander = A('a whole lunar'), t4 = A('about 4 meters'), tToo = A('it is way'),

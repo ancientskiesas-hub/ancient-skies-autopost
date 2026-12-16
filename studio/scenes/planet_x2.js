@@ -76,7 +76,8 @@ function planetDot(ctx, p, r, color, a = 1) { if (a <= 0.01) return; ctx.save();
 function counter(ctx, s, x, y, a, size = 96, color = GOLD) { bigText(ctx, s, x, y, { size, color, alpha: a, glow: 'rgba(255,200,80,0.45)' }); }
 
 export async function config(caps) {
-  const A = (p, after) => { const s = p.toLowerCase(); for (const c of caps) { if (c.t0 < (after ?? -1)) continue; const txt = c.words.map((w) => w.w.toLowerCase().replace(/[.,?!]/g, '')).join(' '); const i = txt.indexOf(s); if (i >= 0) return c.words[Math.min(txt.slice(0, i).split(' ').length - 1, c.words.length - 1)].t; } throw new Error('phrase not found: ' + p); };
+  const A = (() => { const ws = []; for (const c of caps) for (const w of c.words) ws.push({ w: w.w.toLowerCase().replace(/[’]/g, "'").replace(/[.,?!]/g, ''), t: w.t });
+    return (p, after = -1) => { const q = p.toLowerCase().replace(/[.,?!]/g, '').split(/\s+/); for (let i = 0; i < ws.length; i++) { if (ws[i].t < after) continue; let ok = true; for (let j = 0; j < q.length; j++) if (!ws[i + j] || ws[i + j].w !== q[j]) { ok = false; break; } if (ok) return ws[i].t; } throw new Error('phrase not found: ' + p); }; })();
   const tKnow = A('and i know'), tStudy = A('a study just'), tWorld = A('a world'), tMass = A('to 2 times'), tCirc = A('could be circling'), tNep = A('out past neptune'),
     tWhy = A("so why haven't"), tFar = A('be ridiculously'), t350 = A('something like 350'), t500 = A('to 500'), tTimes = A('times further'),
     tOut = A('and out there'), tDark = A("it'd be dark"), tFroz = A('frozen'), tFaint = A('faint'),
