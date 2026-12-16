@@ -36,7 +36,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Build every scene in the Blender workspace: models, materials, lighting and scene layout are made in Blender (`pip install bpy --break-system-packages`, then follow `studio/blender_assets.py`, which builds detailed props with real PBR materials and exports GLBs). NASA 3D models are loaded and lit there too.
 - Rendering:
   - Shorts: built in Blender, rendered with the browser renderer (studio/render.py), as Matthew chose on Nov 12, 2026.
-  - Long-form: rendered in Blender for the highest quality. If a full Blender render would take too long, ask him before using the browser renderer instead.
+  - Long-form: build the usual way (Blender-built models + the browser renderer via the cloud render workflow, like the Roman / Space Station / Longest Night long-forms). Matthew, Dec 16, 2026: "Whatever is usually done for long forms is okay", as long as they match the Shorts' video quality. No need to ask first.
 - Never fall back to a simpler 2D/flat or low-detail pipeline without asking him first.
 - Quality bar: every scene must look at least as good as the What If Shorts #14–#18 quality pass and "The Real Sounds of Space". Real example frames from "The Real Sounds of Space" are in `studio/reference/`: open them and compare your stills side by side before sending anything (lighting, detail, labels, caption size and position, logo placement). If a shot looks flat, plasticky, low-poly or empty, fix it before sending stills. Sending him weak stills is worse than taking longer.
 
