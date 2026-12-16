@@ -325,7 +325,8 @@
  {
   "slug": "2026-12-16-hubble-coalsack-freggs",
   "offered_at": "2026-12-16T18:10:53Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-16T19:06:00Z"
  },
  {
   "slug": "2026-12-16-archive-ames-moon-life-lab",
