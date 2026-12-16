@@ -1,0 +1,41 @@
+# Send one video to TikTok by hand: a draft in the app's inbox, or a private "Only me" post.
+name: TikTok test post
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Video folder, e.g. queue/posted/2026-12-15-starship-flight-16 (leave empty for the newest posted Short)"
+        required: false
+      mode:
+        description: "inbox = draft in the TikTok app; private = posts as Only me"
+        type: choice
+        options: [inbox, private]
+        default: inbox
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Post
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          FOLDER: ${{ inputs.folder }}
+          MODE: ${{ inputs.mode }}
+        run: python tools/tiktok_test.py

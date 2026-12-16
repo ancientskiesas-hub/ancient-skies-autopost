@@ -18,6 +18,7 @@ concurrency:
 permissions:
   contents: write
   actions: write   # lets a run start the next one when it nears its time limit
+  issues: write    # TikTok draft captions go on the "TikTok drafts" issue
 
 jobs:
   upload:
@@ -39,4 +40,10 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_MODE: ${{ vars.TIKTOK_MODE }}
+          TIKTOK_SHORTS: ${{ vars.TIKTOK_SHORTS }}
         run: python tools/upload_loop.py

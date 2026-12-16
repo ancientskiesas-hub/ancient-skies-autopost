@@ -21,6 +21,7 @@ YouTube timing (YT_MODE secret/variable):
               releases it on time and the whole queue shows in YouTube Studio.
 """
 import json, os, pathlib, shutil, subprocess, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from datetime import datetime, timezone
 
 import requests
@@ -246,9 +247,17 @@ def post_instagram(folder, spec):
         raise
 
 
-PLATFORMS = {"youtube": post_youtube, "facebook": post_facebook, "instagram": post_instagram}
+def post_tiktok(folder, spec):
+    import tiktok
+    return tiktok.post(folder, spec, video_path)
+
+
+PLATFORMS = {"youtube": post_youtube, "facebook": post_facebook, "instagram": post_instagram, "tiktok": post_tiktok}
 NEEDS = {"youtube": ["YT_REFRESH_TOKEN", "YT_CLIENT_ID", "YT_CLIENT_SECRET"],
-         "facebook": ["FB_PAGE_TOKEN", "FB_PAGE_ID"], "instagram": ["FB_PAGE_TOKEN", "IG_USER_ID"]}
+         "facebook": ["FB_PAGE_TOKEN", "FB_PAGE_ID"], "instagram": ["FB_PAGE_TOKEN", "IG_USER_ID"],
+         "tiktok": ["TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"]}
+# Shorts also go to TikTok once it's connected (repo variable TIKTOK_SHORTS=off turns this off).
+TIKTOK_AUTO = all(os.environ.get(k) for k in NEEDS["tiktok"]) and (os.environ.get("TIKTOK_SHORTS") or "on").strip() != "off"
 
 
 def git(*a):
@@ -278,7 +287,9 @@ def main():
         spec = json.loads((folder / "meta.json").read_text())
         done_f = folder / "uploaded.json"
         done = json.loads(done_f.read_text()) if done_f.exists() else {}
-        wanted = spec.get("platforms", ["youtube", "facebook", "instagram"] if spec.get("kind") == "short" else ["youtube"])
+        wanted = list(spec.get("platforms", ["youtube", "facebook", "instagram"] if spec.get("kind") == "short" else ["youtube"]))
+        if TIKTOK_AUTO and spec.get("kind") == "short" and "tiktok" not in wanted and not spec.get("no_tiktok"):
+            wanted.append("tiktok")
         for name in wanted:
             if name in done or name not in PLATFORMS:
                 continue
