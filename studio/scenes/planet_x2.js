@@ -233,7 +233,7 @@ export async function config(caps) {
       overlay(ctx, lt, dur, t) {
         const items = [[tDark, 'dark'], [tFroz, 'frozen'], [tFaint, 'incredibly faint']];
         items.forEach(([tt, s], i) => tag(ctx, s, W / 2, 430 + i * 120, fadeIn(t, tt), { size: 52, color: i === 2 ? GOLD : '#fff', pop: pop(t, tt) }));
-        const sp = P2(sun.position, c); if (sp.vis) tag(ctx, 'the Sun', sp.x, sp.y - 70, fadeIn(t, tOut + 0.6) * 0.9, { size: 28, bg: null, border: null });
+        const sp = P2(sun.position, c); if (sp.vis && sp.x > 80 && sp.x < W - 80 && sp.y > 80) tag(ctx, 'the Sun', sp.x, sp.y - 70, fadeIn(t, tOut + 0.6) * 0.9, { size: 28, bg: null, border: null });
         note(ctx, 'Illustration', 0.9);
       } };
   } });
