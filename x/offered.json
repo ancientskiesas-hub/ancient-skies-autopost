@@ -299,11 +299,15 @@
  {
   "slug": "2026-12-16-otd-pioneer6-launch",
   "offered_at": "2026-12-16T14:55:19Z",
-  "status": "offered"
+  "status": "approved",
+  "approved": "2026-12-16T14:59:01Z",
+  "note": "Matthew 👍 (both)"
  },
  {
   "slug": "2026-12-16-otd-voyager1-termination-shock",
   "offered_at": "2026-12-16T14:55:19Z",
-  "status": "offered"
+  "status": "approved",
+  "approved": "2026-12-16T14:59:01Z",
+  "note": "Matthew 👍 (both)"
  }
 ]
