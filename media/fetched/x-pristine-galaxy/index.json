@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://noirlab.edu/public/media/archives/images/large/noirlab2632a.jpg",
+    "file": "noirlab2632a.jpg",
+    "bytes": 5622515
+  },
+  {
+    "url": "https://noirlab.edu/public/news/noirlab2632/",
+    "file": "file.html",
+    "bytes": 89731
+  },
+  {
+    "url": "https://noirlab.edu/public/media/archives/videos/hd_and_apple/noirlab2632a.m4v",
+    "error": "403 Client Error: Forbidden for url: https://storage.noirlab.edu/media/archives/videos/hd_and_apple/noirlab2632a.m4v"
+  }
+]
