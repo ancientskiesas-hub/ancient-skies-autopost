@@ -375,5 +375,15 @@
   "offered_at": "2026-12-17T02:57:02Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-17T03:55:51Z"
+ },
+ {
+  "slug": "2026-12-17-terra-parting-shot",
+  "offered_at": "2026-12-17T15:05:19Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-17-chandra-winter-festival",
+  "offered_at": "2026-12-17T15:05:19Z",
+  "status": "offered"
  }
 ]
