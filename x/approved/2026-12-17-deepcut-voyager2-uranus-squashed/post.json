@@ -1,7 +1,9 @@
 {
-  "text": "Our only close look at Uranus may have caught it on a strange week.\n\nWhen Voyager 2 flew by in 1986, a surge of solar wind had squashed its magnetic bubble, making it look plasma-starved with fierce radiation belts. That's true only about 4% of the time 🪐\n\n📷 NASA/JPL-Caltech",
-  "image": "image.jpg",
-  "image_alt": "Two-panel NASA illustration of Uranus' magnetosphere: before Voyager 2 arrived, a big magnetic bubble with plasma and weak radiation belts; during the flyby, dense plasma from the Sun squeezes it into a small bubble with intense radiation belts and no plasma.",
-  "reply_text": "Source: https://www.jpl.nasa.gov/news/mining-old-data-from-nasas-voyager-2-solves-several-uranus-mysteries/",
-  "post_at": "2026-12-17T03:55:51Z"
+ "text": "Our only close look at Uranus may have caught it on a strange week.\n\nWhen Voyager 2 flew by in 1986, a surge of solar wind had squashed its magnetic bubble, making it look plasma-starved with fierce radiation belts. That's true only about 4% of the time 🪐\n\n📷 NASA/JPL-Caltech",
+ "image": "image.jpg",
+ "image_alt": "Two-panel NASA illustration of Uranus' magnetosphere: before Voyager 2 arrived, a big magnetic bubble with plasma and weak radiation belts; during the flyby, dense plasma from the Sun squeezes it into a small bubble with intense radiation belts and no plasma.",
+ "reply_text": "Source: https://www.jpl.nasa.gov/news/mining-old-data-from-nasas-voyager-2-solves-several-uranus-mysteries/",
+ "post_at": "2026-12-17T04:07:47Z",
+ "retries": 1,
+ "last_error": "2026-12-17T03:57:47.424936+00:00 CouldNotTweet: {'code': 344, 'extensions': {'code': 344, 'kind': 'Permissions', 'name': 'AuthorizationError', 'source': 'Client'}, 'kind': 'Permissions', 'locations': [{'column': 3, 'line': 18}], 'message': 'Authorization: You have reached your daily limit for sending Tweets and messages. Please try again later. ("
 }
