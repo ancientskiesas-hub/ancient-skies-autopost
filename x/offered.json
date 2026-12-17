@@ -423,5 +423,15 @@
   "offered_at": "2026-12-17T19:59:56Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-17T20:59:11Z"
+ },
+ {
+  "slug": "2026-12-17-osiris-apex-ocean-glint",
+  "offered_at": "2026-12-17T21:15:23Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-17-nicer-retired",
+  "offered_at": "2026-12-17T21:15:23Z",
+  "status": "offered"
  }
 ]
