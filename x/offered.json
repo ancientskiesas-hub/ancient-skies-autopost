@@ -357,5 +357,10 @@
   "offered_at": "2026-12-16T23:59:58Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-17T00:54:21Z"
+ },
+ {
+  "slug": "2026-12-17-deepcut-pathfinder-reboot-bug",
+  "offered_at": "2026-12-17T00:56:16Z",
+  "status": "offered"
  }
 ]
