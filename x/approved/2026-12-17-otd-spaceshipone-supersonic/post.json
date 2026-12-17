@@ -1,5 +1,7 @@
 {
  "text": "On this day in 2003, 100 years after the Wright brothers' first flight, SpaceShipOne made its first rocket-powered flight. Dropped from its carrier plane at 48,000 ft, it hit about Mach 1.2 in a 15-second burn, the first supersonic flight by a privately funded aircraft. 🚀",
  "reply_text": "Source: https://www.flightglobal.com/space/2003/12/spaceshipone-breaks-sound-barrier-and-a-leg/",
- "post_at": "2026-12-17T18:13:34Z"
+ "post_at": "2026-12-17T18:29:33Z",
+ "retries": 1,
+ "last_error": "2026-12-17T18:19:33.096349+00:00 CouldNotTweet: {'code': 226, 'extensions': {'code': 226, 'kind': 'Permissions', 'name': 'AuthorizationError', 'source': 'Client'}, 'kind': 'Permissions', 'locations': [{'column': 3, 'line': 18}], 'message': \"Authorization: This request looks like it might be automated. To protect our users from spam and other mali"
 }
