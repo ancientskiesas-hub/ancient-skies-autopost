@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://www.esa.int/ESA_Multimedia/Images/2025/10/Inauguration_of_ESA_s_fourth_deep_space_antenna",
+    "error": "404 Client Error: Not Found for url: https://www.esa.int/media/inauguration-of-esa-s-fourth-deep-space-antenna"
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/NHQ202209080027/NHQ202209080027~large.jpg",
+    "title": "JWST Stamp Issuance Ceremony",
+    "credit": "NASA/Aubrey Gemignani",
+    "date": "2022-09-08",
+    "page": "https://images.nasa.gov/details/NHQ202209080027",
+    "file": "NHQ202209080027_large.jpg",
+    "bytes": 257445
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/NHQ202209080019/NHQ202209080019~large.jpg",
+    "title": "JWST Stamp Issuance Ceremony",
+    "credit": "NASA/Aubrey Gemignani",
+    "date": "2022-09-08",
+    "page": "https://images.nasa.gov/details/NHQ202209080019",
+    "file": "NHQ202209080019_large.jpg",
+    "bytes": 214101
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/NHQ202209080018/NHQ202209080018~large.jpg",
+    "title": "JWST Stamp Issuance Ceremony",
+    "credit": "NASA/Aubrey Gemignani",
+    "date": "2022-09-08",
+    "page": "https://images.nasa.gov/details/NHQ202209080018",
+    "file": "NHQ202209080018_large.jpg",
+    "bytes": 191436
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/NHQ202209080029/NHQ202209080029~large.jpg",
+    "title": "JWST Stamp Issuance Ceremony",
+    "credit": "NASA/Aubrey Gemignani",
+    "date": "2022-09-08",
+    "page": "https://images.nasa.gov/details/NHQ202209080029",
+    "file": "NHQ202209080029_large.jpg",
+    "bytes": 282198
+  }
+]
