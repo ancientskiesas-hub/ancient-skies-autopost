@@ -373,6 +373,7 @@
  {
   "slug": "2026-12-17-deepcut-voyager2-uranus-squashed",
   "offered_at": "2026-12-17T02:57:02Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-17T03:55:51Z"
  }
 ]
