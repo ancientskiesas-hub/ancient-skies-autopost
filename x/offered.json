@@ -379,11 +379,13 @@
  {
   "slug": "2026-12-17-terra-parting-shot",
   "offered_at": "2026-12-17T15:05:19Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-17T16:10:11Z"
  },
  {
   "slug": "2026-12-17-chandra-winter-festival",
   "offered_at": "2026-12-17T15:05:19Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-17T16:10:11Z"
  }
 ]
