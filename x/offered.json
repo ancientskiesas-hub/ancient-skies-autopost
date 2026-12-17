@@ -399,5 +399,10 @@
   "offered_at": "2026-12-17T17:00:38Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-17T17:58:34Z"
+ },
+ {
+  "slug": "2026-12-17-esa-council-webb-2037-la-silla",
+  "offered_at": "2026-12-17T18:08:17Z",
+  "status": "offered"
  }
 ]
