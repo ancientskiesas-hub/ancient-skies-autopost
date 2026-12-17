@@ -3,5 +3,7 @@
  "image": "image.jpg",
  "image_alt": "Artist's illustration of UMP-DLA-1, a small bluish cloud of scattered stars, in front of the bright pink-white glare of a distant quasar.",
  "reply_text": "Source: https://noirlab.edu/public/news/noirlab2632/",
- "post_at": "2026-12-17T19:57:49Z"
+ "post_at": "2026-12-17T20:13:36Z",
+ "retries": 1,
+ "last_error": "2026-12-17T20:03:36.849184+00:00 RuntimeError: X returned no tweet (ValueError: empty tweet result); response: {}"
 }
