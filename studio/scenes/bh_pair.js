@@ -33,7 +33,7 @@ export function disk(r0, r1, { hue = [1.0, 0.62, 0.25], gain = 1.6 } = {}) {
         float k = smoothstep(0.0, 0.05, x) * (1.0 - smoothstep(0.55, 1.0, x));
         float sw = fbm(vec3(cos(ang - t*0.9/(0.3+x))*r*1.6, sin(ang - t*0.9/(0.3+x))*r*1.6, r*0.8));
         float bands = 0.55 + 0.45*sin(r*14.0 - ang*2.0 + sw*6.0);
-        float hot = pow(1.0 - x, 2.2);
+        float hot = pow(clamp(1.0 - x, 0.0, 1.0), 2.2);
         float dop = 0.65 + 0.55*sin(ang);
         vec3 c = mix(hue, vec3(1.0, 0.95, 0.85), hot) * (0.35 + hot*1.8) * (0.55 + 0.7*sw) * bands * dop;
         gl_FragColor = vec4(c*k*a*g, k*a); }`,
@@ -46,7 +46,7 @@ export function jet(len, r0, r1, color = new THREE.Color(0.55, 0.72, 1.0)) {
     uniforms: { c: { value: color }, t: { value: 0 }, k: { value: 1 } }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
     vertexShader: `varying float vY; varying vec3 vN; varying vec3 vV; void main(){ vY = position.y/${len.toFixed(2)}; vec4 mv = modelViewMatrix*vec4(position,1.); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
     fragmentShader: `uniform vec3 c; uniform float t, k; varying float vY; varying vec3 vN; varying vec3 vV;
-      void main(){ float f = pow(abs(dot(normalize(vN), normalize(vV))), 2.2); float along = pow(1.0-vY, 1.5) * smoothstep(0.0, 0.03, vY);
+      void main(){ float f = pow(clamp(abs(dot(normalize(vN), normalize(vV))), 0.0, 1.0), 2.2); float along = pow(clamp(1.0-vY, 0.0, 1.0), 1.5) * smoothstep(0.0, 0.03, vY);
         float knots = 0.7 + 0.3*sin(vY*70.0 - t*5.0); gl_FragColor = vec4(c*f*along*knots*k*1.8, 1.0); }`,
   });
   return new THREE.Mesh(geo, m);
@@ -57,7 +57,7 @@ function cocoon(R) {
     uniforms: { t: { value: 0 }, a: { value: 1 } }, transparent: true, depthWrite: false,
     vertexShader: `varying vec3 vP; varying vec3 vN; varying vec3 vV; void main(){ vP = position; vec4 mv = modelViewMatrix*vec4(position,1.); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
     fragmentShader: `uniform float t, a; varying vec3 vP; varying vec3 vN; varying vec3 vV; ${NOISE}
-      void main(){ float n = fbm(vP*2.2 + vec3(t*0.05, 0.0, t*0.03)); float rim = pow(1.0 - abs(dot(vN, vV)), 1.5);
+      void main(){ float n = fbm(vP*2.2 + vec3(t*0.05, 0.0, t*0.03)); float rim = pow(clamp(1.0 - abs(dot(vN, vV)), 0.0, 1.0), 1.5);
         vec3 c = mix(vec3(0.22,0.07,0.04), vec3(0.85,0.32,0.16), smoothstep(0.45, 0.8, n)) * (0.6 + rim*0.6);
         float al = clamp(0.15 + 0.75*smoothstep(0.35, 0.8, n), 0.0, 1.0) * (1.0 - rim*0.85) * a; gl_FragColor = vec4(c, al); }`,
   });
