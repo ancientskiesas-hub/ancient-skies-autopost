@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "file": "file.html",
+    "bytes": 338047
+  },
+  {
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+    "file": "file.html",
+    "bytes": 298295
+  },
+  {
+    "url": "https://chandra.cfa.harvard.edu/photo/2026/winter/winter_bullet.mp4",
+    "file": "winter_bullet.mp4",
+    "bytes": 60306935
+  },
+  {
+    "url": "https://chandra.cfa.harvard.edu/photo/2026/winter/winter_lg.jpg",
+    "file": "winter_lg.jpg",
+    "bytes": 3729431
+  },
+  {
+    "url": "https://chandra.cfa.harvard.edu/photo/2026/winter/winter_ngc2264_xray.jpg",
+    "file": "winter_ngc2264_xray.jpg",
+    "bytes": 173107
+  }
+]
