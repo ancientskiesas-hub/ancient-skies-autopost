@@ -1,5 +1,7 @@
 {
-  "text": "A white dwarf 353 light-years away is stealing gas from a companion only about 43 times the mass of Jupiter.\n\nHubble's ultraviolet view suggests that companion was a brown dwarf from the start, not a star worn down over time: the first strong case of a pair born this way 🌌",
-  "reply_text": "Source: https://www.nature.com/articles/s41550-026-03028-9",
-  "post_at": "2026-12-17T02:50:59Z"
+ "text": "A white dwarf 353 light-years away is stealing gas from a companion only about 43 times the mass of Jupiter.\n\nHubble's ultraviolet view suggests that companion was a brown dwarf from the start, not a star worn down over time: the first strong case of a pair born this way 🌌",
+ "reply_text": "Source: https://www.nature.com/articles/s41550-026-03028-9",
+ "post_at": "2026-12-17T03:02:38Z",
+ "retries": 1,
+ "last_error": "2026-12-17T02:52:38.867999+00:00 CouldNotTweet: {'code': 226, 'extensions': {'code': 226, 'kind': 'Permissions', 'name': 'AuthorizationError', 'source': 'Client'}, 'kind': 'Permissions', 'locations': [{'column': 3, 'line': 18}], 'message': \"Authorization: This request looks like it might be automated. To protect our users from spam and other mali"
 }
