@@ -3,5 +3,7 @@
  "image": "image.jpg",
  "image_alt": "Illustration of an Ariane 6 rocket with a cutaway fairing showing the gold-wrapped MetOp-SG B1 satellite inside.",
  "reply_text": "Source: https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1",
- "post_at": "2026-12-17T20:59:11Z"
+ "post_at": "2026-12-17T21:11:59Z",
+ "retries": 1,
+ "last_error": "2026-12-17T21:01:59.009966+00:00 CouldNotTweet: {'code': 226, 'extensions': {'code': 226, 'kind': 'Permissions', 'name': 'AuthorizationError', 'source': 'Client'}, 'kind': 'Permissions', 'locations': [{'column': 3, 'line': 18}], 'message': \"Authorization: This request looks like it might be automated. To protect our users from spam and other mali"
 }
