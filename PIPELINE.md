@@ -164,18 +164,13 @@ Scripts sent Dec 9, 2026 (Dec 9 idea chat):
 - Shorts, waiting for voiceover: none (all six received Dec 9, recorded before the CTA lines were added; fine per Matthew)
 
 Scripts sent Dec 14, 2026 (Dec 11 idea chat, picked Mon Dec 14):
-- Shorts, waiting for voiceover:
-  - Two Shadows on Jupiter on Christmas Eve
-  - NASA's Spacecraft Just Looked Back at Earth (Europa Clipper)
-  - Your Telescope vs. Hubble: Saturn
-  - The Demon Star That Blinks (Algol)
-  - The Meteor Shower Nobody Watches (Ursids)
+- Shorts, waiting for voiceover: none (all five received Dec 16, see Received)
 - Long-form, waiting for voiceover (scripts sent Dec 14 as docs + .txt):
   - The Longest Night: received Dec 16 (see Received)
   - Voyager: received Dec 16 (see Received)
   - What NASA Is Really Building at the Moon's South Pole
 - Tentative Short slots (confirm at queue time): Algol + Jupiter Fri 12/18, Saturn Sat 12/19, Ursids Mon 12/21 17:00, Europa Clipper Tue 12/22 12:00.
-- Matthew (Dec 14) is debating scrapping the Dec 4 long-form backlog; keep reminding until he decides.
+- Matthew (Dec 16) decided to KEEP the Dec 4 long-form backlog and record it; keep reminding.
 
 Scripts sent Dec 14, 2026 (Dec 14 idea chat):
 - Shorts, waiting for voiceover: none (all four received Dec 15, see Received)
@@ -185,14 +180,15 @@ Scripts sent Dec 15, 2026 (Dec 15 idea chat, picked Tue Dec 15):
 - Shorts, waiting for voiceover:
   - Planet X2: received Dec 16 (see Received)
   - Hubble flags: received Dec 16 (see Received)
-  - Two Giant Black Holes, Only 570 Light-Years Apart (suggested Tue 12/29 12:00)
-  - There's a Reindeer in the Night Sky (suggested Fri 12/25 12:00; must post by Christmas)
-  - Earth Is Closest to the Sun in January (suggested Wed 12/30 12:00; perihelion Jan 2, 8:33 PM CT)
-  - The Galaxy That Quit Making Stars (slot open)
+  - Two Giant Black Holes, Only 570 Light-Years Apart (suggested Tue 12/29 12:00) (received Dec 16)
+  - There's a Reindeer in the Night Sky (suggested Fri 12/25 12:00; must post by Christmas) (received Dec 16)
+  - Earth Is Closest to the Sun in January (suggested Wed 12/30 12:00; perihelion Jan 2, 8:33 PM CT) (received Dec 16)
+  - The Galaxy That Quit Making Stars (slot open) (received Dec 16)
 - Dec 16: Matthew asked again for every voiceover still to record, ranked. All 9 waiting Shorts were rewritten fresh (the Dec 15 .txt files weren't reachable) and re-sent as numbered .txt files; record from the Dec 16 versions. The 4 waiting long-forms are in his Docs. Priority order sent: Ursids, Jupiter shadows, Reindeer, Moon's South Pole (long-form; its Audible deal ends Dec 28), Algol, Europa Clipper, Perihelion, Saturn vs Hubble, Black hole pair, Dead galaxy, then the Dec 4 long-form backlog.
 - Dec 15: Matthew asked for every still-unrecorded script to be re-sent. The 6 long-form docs were exported to .txt and re-sent. The 5 Dec 14 Shorts were rewritten fresh and re-sent, because the Dec 14 chat's .txt files weren't reachable; record from the Dec 15 versions.
 
 - Received (being built):
+  - Dec 16: voiceovers for all 9 waiting Shorts came in (Ursids, Jupiter shadows, Reindeer, Algol, Europa Clipper, Perihelion, Saturn vs Hubble, Black hole pair, Dead galaxy). All 9 built and SENT FOR APPROVAL Dec 16 night (not queued). Scenes: studio/scenes/{ursids,jupiter_shadows,reindeer,algol,europa_clipper,perihelion,saturn_hubble,bh_pair,dead_galaxy}.js. Proposed slots (Shorts Mon–Fri): Ursids Mon 12/21 17:00 · Jupiter shadows Tue 12/22 12:00 · Reindeer Fri 12/25 12:00 · Europa Clipper Mon 12/28 12:00 · Saturn vs Hubble Mon 12/28 17:00 · Black hole pair Tue 12/29 12:00 · Dead galaxy Tue 12/29 17:00 · Perihelion Wed 12/30 12:00 · Algol Thu 12/31 12:00. Keep Fri 12/25 17:00 for Planet Parade. Unclear voice notes were cut (Algol after "had a guess"; Dead galaxy just before the outro).
   - Dec 16 (00:17 CT): voiceovers for Planet X2 (Short), Why Hubble Can't See the Flag on the Moon (Short; Matthew skipped the outro CTA line on purpose and asked for a "Source: trust me bro" joke with the vine boom), The Longest Night (long-form, must post before Mon 12/21) and Voyager (long-form). Building now.
   - Dec 16: all four APPROVED by Matthew. Voyager queued Thu 12/24 15:00 CT (parts on media/voyager). Longest Night queued Sat 12/19 15:00 CT (Matthew OK'd Saturday). Planet X2 queued Fri 12/18 12:00 CT, Hubble flags Fri 12/18 17:00 CT. All with Gemini thumbnails.
   - Dec 14 picks (voiceovers Dec 15, approved + Gemini thumbnails in): Starship Flight 16 queued Tue 12/15 14:30 CT (3-post exception) · SETI 2 trillion stars Wed 12/23 12:00 · Mira storm Wed 12/23 17:00 · Earth's quasi-moon Thu 12/24 12:00
@@ -209,6 +205,18 @@ Scripts sent Dec 15, 2026 (Dec 15 idea chat, picked Tue Dec 15):
   - The Heaviest Star Black Hole in Our Galaxy Was Asleep
   - The Best Meteor Shower of 2026 Comes From a Rock, Not a Comet
   - The Shortest Day of the Year Isn't the Coldest. Here's Why
+
+Scripts sent Dec 16, 2026 (Dec 16 idea chat):
+- Shorts, waiting for voiceover:
+  - NASA Just Made a Star Disappear (Roman coronagraph)
+  - Even Hubble Can't See Through This Cloud (Northern Coalsack frEGGs)
+  - Life on Another Planet Could Be a False Alarm (TRAPPIST-1)
+  - The Planet Parade After Christmas (must post by Fri 12/25 or Sat 12/26)
+  - Starship Just Moved to Florida
+  - Does It Lightning on Venus?
+  - Atomic Clocks Could Hear Black Holes Collide
+  - 2026 in Space in 50 Seconds (post Dec 30/31)
+- Dec 16: the 9 older waiting Short scripts were rewritten and re-sent as .txt (earlier .txt files unreachable); Matthew recorded from the Dec 16 versions.
 
 ## X (Twitter) news posts — @AncientSkies X account (Matthew, Dec 12, 2026)
 - **News only**: no replies to other accounts, no auto-engagement. Real news always comes first.
