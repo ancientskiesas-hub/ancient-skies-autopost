@@ -355,6 +355,7 @@
  {
   "slug": "2026-12-17-deepcut-venera14-lens-cap",
   "offered_at": "2026-12-16T23:59:58Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-17T00:54:21Z"
  }
 ]
