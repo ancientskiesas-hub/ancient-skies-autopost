@@ -2,5 +2,6 @@
   "text": "In 1997, days after landing, NASA's Mars Pathfinder started rebooting itself on Mars 🔁\n\nThe cause: a low-priority weather task was blocking a high-priority one, a classic bug called priority inversion.\n\nJPL recreated it on a test copy on Earth, then beamed up a fix.\n\n📷 NASA/JPL",
   "image": "image.jpg",
   "image_alt": "Color mosaic from Mars Pathfinder showing the folded Sojourner rover on the lander's petal, deflated airbags, and a rocky Martian plain with two hills on the horizon.",
-  "reply_text": "Source: https://www.cs.unc.edu/~anderson/teach/comp790/papers/mars_pathfinder_long_version.html"
+  "reply_text": "Source: https://www.cs.unc.edu/~anderson/teach/comp790/papers/mars_pathfinder_long_version.html",
+  "post_at": "2026-12-17T01:51:57Z"
 }
