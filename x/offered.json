@@ -477,5 +477,10 @@
   "offered_at": "2026-12-18T15:00:00Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-18T15:55:40Z"
+ },
+ {
+  "slug": "2026-12-18-desi1917-iron-poor-star",
+  "offered_at": "2026-12-18T16:27:00Z",
+  "status": "offered"
  }
 ]

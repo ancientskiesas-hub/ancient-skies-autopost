@@ -1,0 +1,19 @@
+{
+ "text": "This star may be more than 13 billion years old. DESI 1917 has less than a millionth of the Sun's iron, yet surprisingly high strontium and barium, a mix never seen before. It may still carry fingerprints of the universe's first stars. 🌟\n\n🎥 ESO/N. Risinger/DSS1/DESI",
+ "video": "clip.mp4",
+ "image_alt": "Zoom from the Milky Way down into a field of faint stars and galaxies, ending on a small circled star: DESI 1917.",
+ "reply_text": "Source: https://www.eso.org/public/news/eso2616/",
+ "card_image": "card_frame.jpg",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "An ancient star with almost no iron breaks the chemistry rulebook",
+  "highlight": [
+   "no iron"
+  ],
+  "slides": [
+   "DESI 1917 was found by the DESI survey, then studied with ESO's Very Large Telescope and the Gran Telescopio Canarias.\n\nIt has less than one-millionth of the Sun's iron, one of the most iron-poor stars ever seen. Its chemistry suggests it may be over 13 billion years old.",
+   "Yet it holds surprisingly high amounts of strontium and barium, a combination never seen before.\n\nSupernova models for stars this iron-poor can't explain it. The team suggests unusual nuclear reactions in the first star it came from, or material from a companion star."
+  ],
+  "question": "If you could ask a 13-billion-year-old star one question, what would it be?"
+ }
+}
