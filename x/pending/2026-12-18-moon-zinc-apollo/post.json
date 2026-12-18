@@ -1,0 +1,18 @@
+{
+ "text": "Moon rocks carry heavier zinc than Earth rocks. A new study of 30 Apollo samples suggests that zinc wasn't mainly stripped away by the giant impact that formed the Moon, but lost later as its magma ocean cooled and released gas. 🌕\n\n📷 NASA/JSC",
+ "image": "image.jpg",
+ "image_alt": "A grey, rough Apollo 17 Moon rock (sample 72255) on a lab stand, with an identification counter above it.",
+ "reply_text": "Source: https://www.llnl.gov/article/55396/let-zinc-how-moon-may-have-lost-its-light-elements-without-giant-impact",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Apollo Moon rocks hint the Moon lost its zinc after it formed",
+  "highlight": [
+   "zinc"
+  ],
+  "slides": [
+   "Scientists at Lawrence Livermore National Laboratory measured zinc isotopes in 30 rocks brought back by the Apollo missions.\n\nThe heaviest zinc showed up in rocks with the most KREEP, the last leftovers of the Moon's ancient magma ocean.",
+   "That points to zinc escaping as the magma ocean cooled and gave off gas, not mainly during the giant impact.\n\nIt also suggests Earth and the Moon are more alike than once thought. Samples from unexplored parts of the Moon could test the idea."
+  ],
+  "question": "If you could hold one Moon rock, which Apollo mission would you pick it from?"
+ }
+}

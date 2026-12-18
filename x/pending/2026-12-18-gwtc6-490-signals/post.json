@@ -1,0 +1,16 @@
+{
+ "text": "Gravitational-wave detectors have now caught 490 signals since 2015. A new LIGO-Virgo-KAGRA catalog adds 100 black hole mergers, including the second-loudest signal ever recorded and up to 8 that left black holes of about 100 Suns or more. 🌌",
+ "reply_text": "Source: https://www.caltech.edu/about/news/ligo-virgo-and-kagra-detect-nearly-500-gravitational-wave-signals",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "490 cosmic collisions and counting: the gravitational-wave catalog just grew",
+  "highlight": [
+   "490"
+  ],
+  "slides": [
+   "The new catalog, GWTC-6.0, adds 100 signals from the last stretch of the fourth observing run, which ran from May 2023 to November 2025.\n\nThat brings the total since the first detection in 2015 to 490.",
+   "One event, GW250207, came from two black holes of about 35 and 30 Suns. It is the second-loudest signal ever recorded.\n\nThe detectors return in 2027 for a six-month run called IR1."
+  ],
+  "question": "If you could hear gravitational waves, what do you think they would sound like?"
+ }
+}
