@@ -221,7 +221,7 @@ def fb_card(img, post, out):
     c = post.get("card") or {}
     cv = backdrop(img, W, H).convert("RGBA")
     if img:
-        ph = fit_photo(img, 760, 740)
+        ph = fit_photo(img, 880, 780)
         px = W - 72 - ph.width
         paste_panel(cv, ph, (px, (H - ph.height) // 2))
         textw = px - 72 - 64
