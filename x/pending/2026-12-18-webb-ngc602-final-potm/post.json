@@ -1,0 +1,18 @@
+{
+ "text": "Webb's last Picture of the Month of 2026: star cluster NGC 602 in the Small Magellanic Cloud, about 200,000 light-years away. Its MIRI camera sees through the dust to young stars still buried in gas. ✨\n📷 ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota",
+ "image": "image.jpg",
+ "image_alt": "Webb mid-infrared view of NGC 602: a glowing red cavity dotted with stars, ringed by wispy blue and teal dust ridges.",
+ "reply_text": "Source: https://esawebb.org/images/potm2612a/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Webb's last Picture of the Month for 2026 reveals stars hidden in dust",
+  "highlight": [
+   "hidden"
+  ],
+  "slides": [
+   "NGC 602 sits near the outskirts of the Small Magellanic Cloud, a small galaxy that orbits the Milky Way about 200,000 light-years away. This view comes from MIRI, Webb's mid-infrared camera, which can see through the dust.",
+   "Astronomers have found hundreds of young stellar objects in NGC 602. Earlier Webb images of this same cluster turned up the first young brown dwarf candidates ever found outside the Milky Way."
+  ],
+  "question": "What's the first thing you notice in this picture?"
+ }
+}

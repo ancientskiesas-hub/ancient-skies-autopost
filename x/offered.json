@@ -507,5 +507,15 @@
   "offered_at": "2026-12-18T19:02:00Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-18T20:02:48Z"
+ },
+ {
+  "slug": "2026-12-18-webb-ngc602-final-potm",
+  "offered_at": "2026-12-18T20:15:48Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-18-grb-lens-pair",
+  "offered_at": "2026-12-18T20:15:48Z",
+  "status": "offered"
  }
 ]

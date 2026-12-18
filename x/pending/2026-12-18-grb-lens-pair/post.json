@@ -1,0 +1,18 @@
+{
+ "text": "Two gamma-ray bursts caught by NASA's Fermi a month apart came from almost the same spot in the sky and flickered almost identically. A citizen scientist thinks it may be one star's blast seen twice, its light bent by a galaxy. Still being checked. 🔭\n📷 NASA/Fermi/Swift",
+ "image": "image.jpg",
+ "image_alt": "Chart titled 'Candidate GRB Lens Pair, 29 days apart': light curves of GRB 251115A (Fermi, blue) and GRB 251214B (Swift, orange) overlaid, with nearly matching peaks.",
+ "reply_text": "Source: https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "One exploding star seen twice? Two cosmic blasts look like twins",
+  "highlight": [
+   "twins"
+  ],
+  "slides": [
+   "NASA's Fermi caught gamma-ray burst GRB 251115A on November 15, 2025, and GRB 251214B on December 14, 2025. The two came from nearly the same place in the sky and had nearly the same pattern of brightness changes.",
+   "Citizen scientist Cameron Buccellato, who found the pair with help from AI, suggests a galaxy's gravity split one burst's light into two images arriving about 29 days apart. It isn't confirmed yet. If it holds up, it would be the first clear case of a lensed gamma-ray burst."
+  ],
+  "question": "Would you use AI to help hunt for discoveries like this?"
+ }
+}
