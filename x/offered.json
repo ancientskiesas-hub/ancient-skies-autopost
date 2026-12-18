@@ -481,7 +481,8 @@
  {
   "slug": "2026-12-18-desi1917-iron-poor-star",
   "offered_at": "2026-12-18T16:15:30Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-18T17:15:00Z"
  },
  {
   "slug": "2026-12-18-gwtc6-490-signals",
