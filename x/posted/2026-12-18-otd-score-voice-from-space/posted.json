@@ -5,5 +5,8 @@
  "url": "https://x.com/i/status/2133999599031611768",
  "meta_tries": 1,
  "facebook": "583836328142960_122218286732779894",
- "instagram": "17999258916025069"
+ "instagram": "17999258916025069",
+ "meta_replace": [
+  "facebook"
+ ]
 }
