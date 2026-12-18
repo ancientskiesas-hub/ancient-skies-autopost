@@ -1,0 +1,16 @@
+{
+ "text": "SpaceX has rolled Booster 24, the first Starship booster built for a Florida launch, onto Pad 39A at Kennedy. That's the same pad that launched Apollo 4's Saturn V in 1967. Next up: its first fueling test on the Florida pad. 🚀",
+ "reply_text": "Source: https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+ "card": {
+  "tag": "LAUNCH",
+  "headline": "The first Florida Starship booster is standing on Pad 39A",
+  "highlight": [
+   "Pad 39A"
+  ],
+  "slides": [
+   "Booster 24 rolled from SpaceX's Gigabay to Launch Complex 39A at NASA's Kennedy Space Center. It's the first Starship booster to reach a launch pad outside Texas.\n\nNext comes a propellant-loading test of the new pad.",
+   "After that, the booster gets its Raptor engines and returns for a static fire.\n\nPad 39A first launched a Saturn V on the uncrewed Apollo 4 mission in 1967."
+  ],
+  "question": "Would you travel to Florida to watch Starship launch in person?"
+ }
+}

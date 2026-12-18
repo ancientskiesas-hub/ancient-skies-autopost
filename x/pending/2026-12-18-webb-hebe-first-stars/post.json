@@ -1,0 +1,18 @@
+{
+ "text": "Webb may have caught some of the universe's very first stars. Hebe, a galaxy seen 440 million years after the big bang, shines with hydrogen and helium but no heavier elements, and its stars may average over 100 times the Sun's mass. ✨\n\n📷 NASA, ESA, CSA, STScI",
+ "image": "image.jpg",
+ "image_alt": "Webb deep-field image packed with tiny colorful galaxies on black; an inset at upper right zooms in on a small blue smudge labeled Hebe, near an orange dot labeled GN-z11.",
+ "reply_text": "Source: https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Webb may have found some of the very first stars ever born",
+  "highlight": [
+   "very first stars"
+  ],
+  "slides": [
+   "Hebe is a small galaxy seen just 440 million years after the big bang, sitting near the famous galaxy GN-z11.\n\nIts light shows hydrogen and helium, but no heavier elements at all.",
+   "That fits Population III stars: the universe's first generation, made before any metals existed.\n\nThe team says two of Hebe's star clusters are at least half Population III stars, and the stars may average over 100 times the Sun's mass."
+  ],
+  "question": "If you could see one moment of cosmic history up close, which would you pick?"
+ }
+}
