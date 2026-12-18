@@ -469,11 +469,13 @@
  {
   "slug": "2026-12-18-webb-hebe-first-stars",
   "offered_at": "2026-12-18T15:00:00Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-18T15:55:40Z"
  },
  {
   "slug": "2026-12-18-starship-booster24-pad39a",
   "offered_at": "2026-12-18T15:00:00Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-18T15:55:40Z"
  }
 ]
