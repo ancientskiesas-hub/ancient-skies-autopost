@@ -531,5 +531,10 @@
   "offered_at": "2026-12-18T22:57:30Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-18T23:51:07Z"
+ },
+ {
+  "slug": "2026-12-18-deepcut-venus-maxwell-montes",
+  "offered_at": "2026-12-18T23:59:13Z",
+  "status": "offered"
  }
 ]

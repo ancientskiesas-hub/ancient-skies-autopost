@@ -1,0 +1,16 @@
+{
+ "text": "Almost every named feature on Venus honors a woman or a goddess. The one named for a man is its highest mountain: Maxwell Montes, almost 11 km high, after James Clerk Maxwell. His work predicted radio waves, and radar is how we mapped Venus through its clouds.\n📷 NASA/JPL",
+ "image": "image.jpg",
+ "image_alt": "Magellan radar image of Maxwell Montes on Venus: a bright, deeply ridged highland with a dark round crater, Cleopatra, near its eastern side. Black vertical stripes are gaps in the radar data.",
+ "reply_text": "Source: https://science.nasa.gov/photojournal/venus-maxwell-montes-and-cleopatra-crater/",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "Venus has just one feature named after a man",
+  "highlight": ["one feature"],
+  "slides": [
+   "Venus's craters, mountains, valleys and plains are named for real women and goddesses from myths around the world. The exception is Maxwell Montes, the planet's highest mountain, rising almost 11 km above the average surface.",
+   "It honors physicist James Clerk Maxwell, whose work predicted radio waves. Fitting, since radar is the only way to see Venus's surface through its thick clouds.\n\nThe dark circle in this Magellan radar image is Cleopatra, an impact crater about 100 km wide sitting on the mountain's slopes."
+  ],
+  "question": "If you could name a mountain on Venus, who would you name it after?"
+ }
+}
