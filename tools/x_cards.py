@@ -1,7 +1,7 @@
 """Ancient Skies branded cards for the news posts (Matthew, Dec 18, 2026).
 
 Facebook gets one 16:9 card; Instagram gets a 4-slide 1080x1350 carousel. Both are built
-from the post's space-agency image, which is always shown whole (blur-fill, never cropped).
+from the post's space-agency image, which is always shown whole: the photo panel takes the picture's own shape, no bars.
 
 Optional "card" block in post.json (the hourly run writes it):
   "card": {
@@ -70,6 +70,18 @@ def contain_blurfill(img, w, h):
     fg = img.resize((round(img.width * s), round(img.height * s)), Image.LANCZOS)
     bg.paste(fg, ((w - fg.width) // 2, (h - fg.height) // 2))
     return bg
+
+
+def fit_photo(img, maxw, maxh, max_aspect=2.4):
+    """Whole photo scaled to fit inside maxw x maxh; the panel takes the photo's own shape,
+    so wide or tall pictures get no black/blurred bars (Matthew, Dec 18, 2026). Only extreme
+    panoramas (wider than max_aspect) are trimmed a little at the sides."""
+    if img.width / img.height > max_aspect:
+        nw = round(img.height * max_aspect)
+        x = (img.width - nw) // 2
+        img = img.crop((x, 0, x + nw, img.height))
+    s = min(maxw / img.width, maxh / img.height)
+    return img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
 
 
 def backdrop(img, w, h):
@@ -209,8 +221,10 @@ def fb_card(img, post, out):
     c = post.get("card") or {}
     cv = backdrop(img, W, H).convert("RGBA")
     if img:
-        paste_panel(cv, contain_blurfill(img, 700, 740), (840, 80))
-        textw = 700
+        ph = fit_photo(img, 760, 740)
+        px = W - 72 - ph.width
+        paste_panel(cv, ph, (px, (H - ph.height) // 2))
+        textw = px - 72 - 64
     else:
         textw = 1400
     d = ImageDraw.Draw(cv)
@@ -243,8 +257,9 @@ def ig_hook(img, post, total):
     c = post.get("card") or {}
     y = 160
     if img:
-        paste_panel(cv, contain_blurfill(img, 952, 700), (64, y))
-        y += 700 + 44
+        ph = fit_photo(img, 952, 700)
+        paste_panel(cv, ph, ((1080 - ph.width) // 2, y))
+        y += ph.height + 44
     else:
         y += 200
     y += pill(cv, 64, y, (c.get("tag") or "SPACE NEWS").upper(), 24) + 28
@@ -268,7 +283,8 @@ def ig_text(img, post, page, total, label, text):
         d.text((64, y + i * 66), ln, font=f, fill=WHITE)
     top = y + len(lines) * 66 + 50
     if img and 1240 - top >= 300:   # the photo again underneath, so the slide doesn't feel empty
-        paste_panel(cv, contain_blurfill(img, 952, min(560, 1240 - top)), (64, round(top)))
+        ph = fit_photo(img, 952, min(560, 1240 - top))
+        paste_panel(cv, ph, ((1080 - ph.width) // 2, round(top)))
     if page < total - 1:
         d.text((1016, 1300), "Swipe  →", font=semi(28), fill=SOFT, anchor="rs")
     return cv
