@@ -523,6 +523,12 @@
  {
   "slug": "2026-12-18-otd-soyuz13-skylab4",
   "offered_at": "2026-12-18T22:03:46Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-18T22:57:30Z"
+ },
+ {
+  "slug": "2026-12-18-otd-epimetheus-janus-swap",
+  "offered_at": "2026-12-18T22:57:30Z",
   "status": "offered"
  }
 ]

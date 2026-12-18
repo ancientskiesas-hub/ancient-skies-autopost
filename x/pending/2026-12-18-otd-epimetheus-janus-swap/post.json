@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 1966, Richard Walker spotted a small moon of Saturn. For 12 years it was mixed up with another moon, Janus, because the two share almost the same orbit. Now we know Epimetheus and Janus swap places about every four years. 🪐\n📷 NASA/JPL/Space Science Institute",
+ "image": "image.jpg",
+ "image_alt": "Saturn's small moon Epimetheus, a lumpy, heavily cratered gray world lit from the right against black space, seen by the Cassini spacecraft.",
+ "reply_text": "Source: https://science.nasa.gov/saturn/moons/epimetheus",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "Saturn has two moons that trade places every four years",
+  "highlight": [
+   "trade places"
+  ],
+  "slides": [
+   "On December 18, 1966, Richard Walker observed a moon of Saturn that is now credited as the discovery of Epimetheus. Three days earlier, Audouin Dollfus had seen a moon he named Janus. For years, astronomers thought both sightings were one object.",
+   "In 1978, Stephen Larson and John Fountain realized the sightings made more sense as two moons, and Voyager 1 confirmed it in 1980.\n\nTheir orbits are only about 50 km apart. Roughly every four years the inner moon catches up, and the two swap orbits without ever coming close to touching."
+  ],
+  "question": "If you discovered a new moon, what would you name it?"
+ }
+}
