@@ -463,6 +463,7 @@
  {
   "slug": "2026-12-18-deepcut-iapetus-equator-ridge",
   "offered_at": "2026-12-18T03:05:16Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-18T04:04:39Z"
  }
 ]
