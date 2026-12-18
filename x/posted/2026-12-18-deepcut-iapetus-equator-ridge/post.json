@@ -5,5 +5,17 @@
  "reply_text": "Source: https://www.jpl.nasa.gov/news/saturns-moon-iapetus-shows-a-bulging-waistline/",
  "post_at": "2026-12-18T04:16:56Z",
  "retries": 1,
- "last_error": "2026-12-18T04:06:56.961394+00:00 RuntimeError: X returned no tweet (ValueError: empty tweet result); response: {}"
+ "last_error": "2026-12-18T04:06:56.961394+00:00 RuntimeError: X returned no tweet (ValueError: empty tweet result); response: {}",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "Saturn's moon Iapetus has a mountain ridge wrapped around its middle",
+  "highlight": [
+   "mountain ridge"
+  ],
+  "slides": [
+   "Cassini spotted it on New Year's Eve 2004.\n\nThe ridge runs about 1,300 km and sits almost exactly on the moon's equator, giving Iapetus the look of a walnut.",
+   "Its peaks reach up to 20 km high. That's more than twice the height of Mount Everest, on a moon only about 1,400 km across.\n\nHow it formed is still debated."
+  ],
+  "question": "What's your best guess: how does a moon end up with a ridge around its waist?"
+ }
 }

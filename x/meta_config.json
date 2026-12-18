@@ -1,0 +1,9 @@
+{
+ "enabled": true,
+ "facebook": true,
+ "instagram": true,
+ "since": "2026-12-18T04:00:00Z",
+ "reels_per_day": 1,
+ "instagram_hashtags": "#space #astronomy #spacenews",
+ "note": "Matthew, Dec 18, 2026: every X news post also goes to Facebook (branded card, no links) and Instagram (carousel). Clip posts: about 1 Reel a day, the rest as cards. Set enabled to false to pause."
+}

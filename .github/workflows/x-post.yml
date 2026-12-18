@@ -26,13 +26,13 @@ permissions:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install twikit
+      - run: pip install twikit pillow requests imageio-ffmpeg
       - name: Post the next due item
         run: python tools/x_post.py
         env:
@@ -47,6 +47,20 @@ jobs:
           git add -A x
           git diff --cached --quiet && exit 0
           git commit -m "X post update"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Cross-post to Facebook and Instagram
+        if: always()
+        run: python tools/meta_post.py
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - name: Save Facebook/Instagram results
+        if: always()
+        run: |
+          git add -A x
+          git diff --cached --quiet && exit 0
+          git commit -m "Facebook/Instagram update"
           for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
       - name: Wake again for the next approved post
         if: always()
