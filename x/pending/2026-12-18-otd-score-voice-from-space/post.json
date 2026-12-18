@@ -1,0 +1,14 @@
+{
+ "text": "On this day in 1958, an entire Atlas rocket went into orbit as a satellite called SCORE. The next day it played back a recorded Christmas greeting from President Eisenhower, the first time a human voice was broadcast from space. 📡",
+ "reply_text": "Source: https://prologue.blogs.archives.gov/2012/12/19/merry-christmas-from-space/",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "In 1958, a whole rocket became a satellite and spoke from orbit",
+  "highlight": ["spoke"],
+  "slides": [
+   "Project SCORE launched from Cape Canaveral on December 18, 1958. The Atlas rocket itself reached orbit and served as the satellite, with its radio gear and tape recorders built into the rocket.",
+   "On December 19, SCORE beamed down a recorded Christmas message wishing peace on Earth and goodwill to people everywhere.\n\nSCORE stood for Signal Communications by Orbiting Relay Equipment. It fell back into the atmosphere in January 1959."
+  ],
+  "question": "If you could send one short message from orbit, what would it say?"
+ }
+}
