@@ -128,6 +128,16 @@ def fb_photo(folder, caption):
     return j.get("post_id") or j.get("id")
 
 
+def fb_text(caption):
+    """Plain text post (Matthew, Dec 18, 2026: no image -> text post on Facebook, not a text-only card)."""
+    r = requests.post(f"{GRAPH}/{PAGE}/feed", data={"message": caption, "access_token": TOKEN}, timeout=120)
+    return check(r, "Facebook text post").get("id")
+
+
+def has_picture(folder, post):
+    return any(post.get(k) and (folder / post[k]).exists() for k in ("image", "gif", "video", "card_image"))
+
+
 def fb_video(path, caption):
     with open(path, "rb") as f:
         r = requests.post(f"{GRAPH_VIDEO}/{PAGE}/videos", data={"description": caption, "access_token": TOKEN},
@@ -231,7 +241,12 @@ def main():
         for plat in need:
             try:
                 if plat == "facebook":
-                    rec["facebook"] = fb_video(video, caption) if kind == "video" else fb_photo(folder, caption)
+                    if kind == "video":
+                        rec["facebook"] = fb_video(video, caption)
+                    elif has_picture(folder, post):
+                        rec["facebook"] = fb_photo(folder, caption)
+                    else:
+                        rec["facebook"] = fb_text(caption)
                 else:
                     if (e := ig_existing(ig_caption)):
                         rec["instagram"] = e
