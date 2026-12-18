@@ -11,7 +11,9 @@ import requests
 
 ALLOWED = ("nasa.gov", "esa.int", "stsci.edu", "stsci-opo.org", "esawebb.org", "esahubble.org", "jpl.nasa.gov",
            "caltech.edu", "chandra.cfa.harvard.edu", "chandra.harvard.edu", "noirlab.edu", "eso.org", "jaxa.jp", "ligo.org", "gwosc.org",
-           "solarsystemscope.com")  # CC BY 4.0 planet texture maps (credit: Solar System Scope)
+           "solarsystemscope.com",
+           # public-domain U.S. government photos for history posts (Matthew, Dec 18, 2026)
+           "af.mil", "army.mil", "navy.mil", "spaceforce.mil", "defense.gov", "dvidshub.net", "archives.gov", "noaa.gov")  # CC BY 4.0 planet texture maps (credit: Solar System Scope)
 UA = {"User-Agent": "AncientSkiesMediaFetcher/1.0 (+https://www.ancientskies.org)"}
 MAX = 60 * 1024 * 1024
 
