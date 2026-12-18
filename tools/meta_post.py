@@ -84,6 +84,31 @@ def push(msg):
     raise RuntimeError("couldn't push the card images")
 
 
+def replacements():
+    """posted.json "meta_replace": ["facebook", "instagram"] -> delete those cross-posts so this run posts them again
+    (used when a post was fixed after it went out, e.g. an image added; Matthew, Dec 18, 2026)."""
+    for pj in sorted((ROOT / "posted").glob("*/posted.json")):
+        rec = json.loads(pj.read_text())
+        plats = rec.get("meta_replace")
+        if not plats:
+            continue
+        for plat in list(plats):
+            pid = rec.get(plat)
+            if pid:
+                try:
+                    check(requests.delete(f"{GRAPH}/{pid}", params={"access_token": TOKEN}, timeout=60), f"delete {plat}")
+                    print(f"{pj.parent.name}: deleted old {plat} {pid}")
+                except Exception as e:
+                    rec.setdefault("meta_delete_errors", {})[plat] = f"{pid}: {str(e)[:300]}"
+                    print(f"{pj.parent.name}: couldn't delete {plat} {pid}: {e}")
+                rec.setdefault("replaced", {})[plat] = pid
+            rec.pop(plat, None)
+        rec.pop("meta_replace", None)
+        rec["meta_tries"] = 0
+        rec.pop("meta_errors", None)
+        pj.write_text(json.dumps(rec, indent=1))
+
+
 def todo():
     out = []
     for pj in sorted((ROOT / "posted").glob("*/posted.json")):
@@ -215,6 +240,7 @@ def ig_reel(path, caption, cover_url=None):
 
 # ---------------------------------------------------------------- main
 def main():
+    replacements()
     items = todo()
     if not items:
         print("Nothing to cross-post.")
