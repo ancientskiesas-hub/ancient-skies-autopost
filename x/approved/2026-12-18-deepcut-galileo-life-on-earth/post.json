@@ -3,5 +3,7 @@
  "image": "image.jpg",
  "image_alt": "Earth seen by NASA's Galileo spacecraft on Dec. 11, 1990, from about 1.5 million miles away, showing Australia, the Indian Ocean and swirling clouds over Antarctica.",
  "reply_text": "Source: https://link.springer.com/article/10.1038/365715a0",
- "post_at": "2026-12-18T01:59:15Z"
+ "post_at": "2026-12-18T02:11:10Z",
+ "retries": 1,
+ "last_error": "2026-12-18T02:01:10.975259+00:00 CouldNotTweet: {'code': 226, 'extensions': {'code': 226, 'kind': 'Permissions', 'name': 'AuthorizationError', 'source': 'Client'}, 'kind': 'Permissions', 'locations': [{'column': 3, 'line': 18}], 'message': \"Authorization: This request looks like it might be automated. To protect our users from spam and other mali"
 }
