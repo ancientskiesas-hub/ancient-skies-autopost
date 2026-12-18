@@ -15,5 +15,7 @@
   ],
   "question": "What's the first thing you notice in this picture?"
  },
- "post_at": "2026-12-18T21:14:27Z"
+ "post_at": "2026-12-18T21:25:31Z",
+ "retries": 1,
+ "last_error": "2026-12-18T21:15:31.233686+00:00 CouldNotTweet: {'code': 344, 'extensions': {'code': 344, 'kind': 'Permissions', 'name': 'AuthorizationError', 'source': 'Client'}, 'kind': 'Permissions', 'locations': [{'column': 3, 'line': 18}], 'message': 'Authorization: You have reached your daily limit for sending Tweets and messages. Please try again later. ("
 }
