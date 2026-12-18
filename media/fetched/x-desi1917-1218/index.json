@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://cdn.eso.org/images/screen/eso2616a.jpg",
+    "file": "eso2616a.jpg",
+    "bytes": 90361
+  },
+  {
+    "url": "https://cdn.eso.org/images/screen/eso2616b.jpg",
+    "file": "eso2616b.jpg",
+    "bytes": 64710
+  },
+  {
+    "url": "https://cdn.eso.org/images/screen/eso2616c.jpg",
+    "file": "eso2616c.jpg",
+    "bytes": 94529
+  },
+  {
+    "url": "https://cdn.eso.org/videos/medium_podcast/eso2616a.mp4",
+    "file": "eso2616a.mp4",
+    "bytes": 16565069
+  },
+  {
+    "url": "https://cdn.eso.org/videos/medium_podcast/eso2616b.mp4",
+    "file": "eso2616b.mp4",
+    "bytes": 13892851
+  }
+]
