@@ -3,5 +3,7 @@
  "image": "image.jpg",
  "image_alt": "Saturn's moon Iapetus seen by NASA's Cassini spacecraft on Dec. 31, 2004: a grey, cratered globe with a long ridge running across its middle along the equator, giving it a walnut-like edge on the left side.",
  "reply_text": "Source: https://www.jpl.nasa.gov/news/saturns-moon-iapetus-shows-a-bulging-waistline/",
- "post_at": "2026-12-18T04:04:39Z"
+ "post_at": "2026-12-18T04:16:56Z",
+ "retries": 1,
+ "last_error": "2026-12-18T04:06:56.961394+00:00 RuntimeError: X returned no tweet (ValueError: empty tweet result); response: {}"
 }
