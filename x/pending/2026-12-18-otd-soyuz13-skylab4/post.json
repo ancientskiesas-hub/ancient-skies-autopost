@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 1973, the Soviet Union launched Soyuz 13 while three NASA astronauts were already living aboard Skylab. For the first time, American and Soviet crews were in space at once, in different orbits, unable to see or talk to each other. 🛰️ 📷 NASA",
+ "image": "image.jpg",
+ "image_alt": "NASA's Skylab space station, with its cross-shaped solar arrays and gold sunshade, floating above a cloud-covered Earth, photographed by the departing Skylab 4 crew.",
+ "reply_text": "Source: https://www.nasa.gov/history/forty-five-years-ago-americans-soviets-orbit-earth-at-same-time",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "In 1973, Soviet and American crews were in space together for the first time",
+  "highlight": [
+   "first time"
+  ],
+  "slides": [
+   "Soyuz 13 launched on December 18, 1973, with cosmonauts Pyotr Klimuk and Valentin Lebedev aboard. At that moment, Skylab 4 astronauts Gerald Carr, Edward Gibson and William Pogue were on their 33rd day aboard Skylab.",
+   "The two crews were in different orbits and could neither see nor talk to each other.\n\nSoyuz 13 flew an eight-day science mission with the Orion-2 ultraviolet telescope, then landed in Kazakhstan in the middle of a snowstorm on December 26."
+  ],
+  "question": "Would you rather spend 8 days in a tiny Soyuz or 84 days on Skylab?"
+ }
+}
