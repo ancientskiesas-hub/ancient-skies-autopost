@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://www.af.mil/News/Photos/igphoto/2000295983",
+    "error": "403 Client Error: Forbidden for url: https://www.af.mil/News/Photos/igphoto/2000295983"
+  },
+  {
+    "url": "https://www.secretsdeclassified.af.mil/News/Photos/igphoto/2000295984",
+    "error": "HTTPSConnectionPool(host='www.secretsdeclassified.af.mil', port=443): Max retries exceeded with url: /News/Photos/igphoto/2000295984 (Caused by NameResolutionError(\"HTTPSConnection(host='www.secretsdeclassified.af.mil', port=443): Failed to resolve 'www.secretsdeclassified.af.mil' ([Errno -2] Name or service not known)\"))"
+  }
+]
