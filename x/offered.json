@@ -487,11 +487,13 @@
  {
   "slug": "2026-12-18-gwtc6-490-signals",
   "offered_at": "2026-12-18T16:58:17Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-18T17:57:51Z"
  },
  {
   "slug": "2026-12-18-moon-zinc-apollo",
   "offered_at": "2026-12-18T16:58:17Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-18T17:57:51Z"
  }
 ]
