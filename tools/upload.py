@@ -222,13 +222,26 @@ def post_instagram(folder, spec):
         print(f"{folder.name}: Reel already on Instagram ({e})")
         return e
     path = video_path(folder, spec)
-    c = check(requests.post(f"{GRAPH}/{ig}/media", data={
-        "media_type": "REELS", "upload_type": "resumable", "caption": cap, "share_to_feed": "true",
-        "access_token": token, **ig_cover(folder, spec)}, timeout=60), "IG reel container")
+    base = {"media_type": "REELS", "caption": cap, "share_to_feed": "true", "access_token": token,
+            **ig_cover(folder, spec)}
+    c = check(requests.post(f"{GRAPH}/{ig}/media", data={**base, "upload_type": "resumable"}, timeout=60),
+              "IG reel container")
     data = path.read_bytes()
-    check(requests.post(f"https://rupload.facebook.com/ig-api-upload/v21.0/{c['id']}", data=data, timeout=900,
-                        headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))}),
-          "IG reel upload")
+    try:
+        check(requests.post(f"https://rupload.facebook.com/ig-api-upload/v21.0/{c['id']}", data=data, timeout=900,
+                            headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))}),
+              "IG reel upload")
+    except RuntimeError as e:
+        # Dec 18, 2026: direct uploads of full-size Shorts (48-98 MB) started failing with a non-retriable
+        # ProcessingFailedError. Fall back to letting Instagram fetch the file from the public repo
+        # (the folder is on main while it posts; GitHub serves files under 100 MB).
+        repo = os.environ.get("GITHUB_REPOSITORY", "ancientskiesas-hub/ancient-skies-autopost")
+        if "queue/" not in path.as_posix():
+            raise
+        url = f"https://raw.githubusercontent.com/{repo}/main/queue/{path.as_posix().split('queue/', 1)[-1]}"
+        print(f"{folder.name}: direct Instagram upload failed ({e}); retrying with video_url")
+        c = check(requests.post(f"{GRAPH}/{ig}/media", data={**base, "video_url": url}, timeout=120),
+                  "IG reel container (video_url)")
     for _ in range(60):
         s = check(requests.get(f"{GRAPH}/{c['id']}", params={"fields": "status_code,status", "access_token": token},
                                timeout=30), "IG reel status")
