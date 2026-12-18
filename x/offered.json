@@ -439,6 +439,7 @@
  {
   "slug": "2026-12-17-starliner1-jan19",
   "offered_at": "2026-12-17T23:03:04Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-18T00:01:53Z"
  }
 ]
