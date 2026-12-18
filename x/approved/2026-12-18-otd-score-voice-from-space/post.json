@@ -4,11 +4,14 @@
  "card": {
   "tag": "ON THIS DAY",
   "headline": "In 1958, a whole rocket became a satellite and spoke from orbit",
-  "highlight": ["spoke"],
+  "highlight": [
+   "spoke"
+  ],
   "slides": [
    "Project SCORE launched from Cape Canaveral on December 18, 1958. The Atlas rocket itself reached orbit and served as the satellite, with its radio gear and tape recorders built into the rocket.",
    "On December 19, SCORE beamed down a recorded Christmas message wishing peace on Earth and goodwill to people everywhere.\n\nSCORE stood for Signal Communications by Orbiting Relay Equipment. It fell back into the atmosphere in January 1959."
   ],
   "question": "If you could send one short message from orbit, what would it say?"
- }
+ },
+ "post_at": "2026-12-18T18:53:51Z"
 }
