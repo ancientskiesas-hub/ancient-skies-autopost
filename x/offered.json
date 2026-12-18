@@ -441,5 +441,15 @@
   "offered_at": "2026-12-17T23:03:04Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-18T00:01:53Z"
+ },
+ {
+  "slug": "2026-12-18-x59-50th-flight",
+  "offered_at": "2026-12-18T00:09:06Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-18-hubble-sn2023ono",
+  "offered_at": "2026-12-18T00:09:06Z",
+  "status": "offered"
  }
 ]
