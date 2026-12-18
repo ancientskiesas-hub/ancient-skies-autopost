@@ -15,5 +15,7 @@
   ],
   "question": "If you could see one moment of cosmic history up close, which would you pick?"
  },
- "post_at": "2026-12-18T15:55:40Z"
+ "post_at": "2026-12-18T16:07:59Z",
+ "retries": 1,
+ "last_error": "2026-12-18T15:57:59.177814+00:00 RuntimeError: X returned no tweet (ValueError: empty tweet result); response: {}"
 }
