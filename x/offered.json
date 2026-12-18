@@ -501,5 +501,10 @@
   "offered_at": "2026-12-18T17:58:14Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-18T18:53:51Z"
+ },
+ {
+  "slug": "2026-12-18-otd-cheops-kids-drawings",
+  "offered_at": "2026-12-18T19:02:00Z",
+  "status": "offered"
  }
 ]

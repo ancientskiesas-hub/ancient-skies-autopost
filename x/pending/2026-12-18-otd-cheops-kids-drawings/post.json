@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 2019, ESA's CHEOPS exoplanet telescope launched from French Guiana with two titanium plaques on board, engraved with more than 2,700 children's drawings. Each drawing was shrunk a thousand times to fit. 🎨\n📷 G. Bucher/Bern University of Applied Sciences",
+ "image": "image.jpg",
+ "image_alt": "Two blue titanium plaques side by side, each covered in a grid of tiny engraved children's drawings, with the CHEOPS logo near the top.",
+ "reply_text": "Source: https://www.esa.int/Science_Exploration/Space_Science/Artwork_unveiled_on_exoplanet_satellite",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "In 2019, a space telescope launched carrying 2,700 children's drawings",
+  "highlight": [
+   "drawings"
+  ],
+  "slides": [
+   "ESA's CHEOPS launched on a Soyuz rocket from Kourou, French Guiana, on December 18, 2019. Its job is to measure planets around nearby stars as they pass in front of them.",
+   "Children aged 8 to 14 sent in drawings in 2016. More than 2,700 were picked, shrunk by a factor of 1,000 and engraved on two titanium plaques, each about 18 by 24 cm. They ride along with the telescope in orbit."
+  ],
+  "question": "What would you have drawn to send into space?"
+ }
+}
