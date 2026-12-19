@@ -245,14 +245,14 @@
   "offered_at": "2026-12-15T18:03:00Z",
   "status": "approved",
   "approved": "2026-12-15T18:39:03Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-15-otd-gemini6a-rendezvous",
   "offered_at": "2026-12-15T18:03:00Z",
   "status": "approved",
   "approved": "2026-12-15T18:39:03Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-15-ballistic-mixing-monster-star",
@@ -301,14 +301,14 @@
   "offered_at": "2026-12-16T14:55:19Z",
   "status": "approved",
   "approved": "2026-12-16T14:59:01Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-16-otd-voyager1-termination-shock",
   "offered_at": "2026-12-16T14:55:19Z",
   "status": "approved",
   "approved": "2026-12-16T14:59:01Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-16-otd-curiosity-methane-spike",
@@ -547,6 +547,11 @@
  {
   "slug": "2026-12-18-percy-doughnut-hole",
   "offered_at": "2026-12-19T02:01:41Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-18-otd-gemini7-splashdown",
+  "offered_at": "2026-12-19T02:56:47Z",
   "status": "offered"
  }
 ]
