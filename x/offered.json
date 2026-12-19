@@ -595,6 +595,12 @@
  {
   "slug": "2026-12-19-otd-mr1a-retry",
   "offered_at": "2026-12-19T19:03:35Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-19T20:00:50Z"
+ },
+ {
+  "slug": "2026-12-19-otd-beagle2-release",
+  "offered_at": "2026-12-19T20:00:50Z",
   "status": "offered"
  }
 ]

@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 2003, Mars Express let go of the Beagle 2 lander, aiming for a Christmas Day touchdown. It never called home. In 2015 a NASA orbiter found it on Mars, solar panels only partly open and blocking its antenna 🔴\n📷 NASA/JPL-Caltech/Univ. of Arizona/Univ. of Leicester",
+ "image": "image.jpg",
+ "image_alt": "Black-and-white orbital image of the dusty Martian plain Isidis Planitia, with three labeled boxes marking Beagle 2, a possible parachute, and the lander's rear cover.",
+ "reply_text": "Source: https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Beagle-2_lander_found_on_Mars",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "Lost on Christmas, found 11 years later sitting on Mars",
+  "highlight": [
+   "11 years"
+  ],
+  "slides": [
+   "Beagle 2 separated from ESA's Mars Express on December 19, 2003, six days before its planned landing in Isidis Planitia. A small camera on the orbiter, VMC, was carried just to watch it drift away. Christmas came, but the lander never made contact.",
+   "In January 2015, the HiRISE camera on NASA's Mars Reconnaissance Orbiter spotted Beagle 2 about 5 km from the centre of its target, parachute and rear cover nearby. Only one to three of its four solar panels had opened, and all four were needed to uncover its radio antenna."
+  ],
+  "question": "What would you name a lander you sent to Mars?"
+ }
+}

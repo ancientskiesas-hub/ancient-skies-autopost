@@ -6,11 +6,14 @@
  "card": {
   "tag": "ON THIS DAY",
   "headline": "The rocket that rose only inches got a second chance",
-  "highlight": ["second chance"],
+  "highlight": [
+   "second chance"
+  ],
   "slides": [
    "On November 21, 1960, the uncrewed MR-1 test lit up, rose a few inches and shut down. The escape tower fired off on its own and the parachutes spilled out beside the rocket on the pad. The cause was traced to an electrical plug that disconnected a split second too early.",
    "On December 19, 1960, MR-1A reflew the very same Mercury capsule, with a borrowed escape tower and antenna fairing. This time it worked: over 130 miles up and about 235 miles downrange. Less than five months later, Alan Shepard rode a Mercury-Redstone into space."
   ],
   "question": "Would you have trusted the same capsule after that first try?"
- }
+ },
+ "post_at": "2026-12-19T20:00:50Z"
 }
