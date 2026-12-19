@@ -1,0 +1,16 @@
+{
+ "text": "SpaceX is aiming to launch Starship Flight 16 from Starbase, Texas, tomorrow, Dec 20, with a window opening at 3 p.m. CT. The plan: catch both Booster 23 and Ship 43 back at the tower. If it works, SpaceX says it'll be the first full recovery of an orbital launch system 🚀",
+ "reply_text": "Source: https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/",
+ "card": {
+  "tag": "LAUNCH",
+  "headline": "SpaceX wants to catch both halves of Starship tomorrow",
+  "highlight": [
+   "both halves"
+  ],
+  "slides": [
+   "Flight 16 is targeting Sunday, December 20, from Starbase, Texas, with a 75-minute window opening at 3 p.m. CT. Booster 23 and Ship 43 will carry 24 Starlink V3 satellites. Backup days run through December 22.",
+   "The ship catch will only be tried if flight controllers confirm its reentry and landing systems are healthy. On Flight 15 the booster ran low on fuel during its boostback burn and came down offshore, so SpaceX is holding more propellant in reserve this time."
+  ],
+  "question": "Which catch would you rather watch live: the booster or the ship?"
+ }
+}

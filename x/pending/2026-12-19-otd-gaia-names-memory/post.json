@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 2013, ESA launched Gaia, which went on to chart nearly two billion stars and other objects. When it was retired in March 2025, the team wrote the names of around 1,500 people who worked on it into its memory as part of the shutdown 💫\n📷 ESA",
+ "image": "image.jpg",
+ "image_alt": "ESA's mission control room in Darmstadt, with rows of consoles and a wall of screens, one showing an illustration of the Gaia spacecraft, as staff watch the final commands being sent to Gaia.",
+ "reply_text": "Source: https://www.esa.int/Enabling_Support/Operations/Farewell_Gaia!_Spacecraft_operations_come_to_an_end",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "The star-mapping spacecraft that carries its team's names forever",
+  "highlight": [
+   "names"
+  ],
+  "slides": [
+   "Gaia launched on December 19, 2013, on a Soyuz rocket from Kourou, French Guiana. Over more than a decade it measured the positions, distances and motions of nearly two billion stars and other objects.",
+   "On March 27, 2025, controllers switched it off. So it couldn't wake up if its solar panels found sunlight, they deliberately corrupted its software, overwriting some of it with around 1,500 team names and personal farewell messages. It now drifts in a retirement orbit around the Sun."
+  ],
+  "question": "If you could send a message out into deep space, what would it say?"
+ }
+}

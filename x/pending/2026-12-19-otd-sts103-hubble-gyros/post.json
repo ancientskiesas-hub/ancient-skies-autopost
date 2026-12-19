@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 1999, Discovery launched to rescue Hubble. A fourth gyroscope had failed in November, leaving the telescope in safe mode and unable to observe. Spacewalkers replaced all six gyros, and the crew spent Christmas in orbit doing it 🔭\n📷 NASA",
+ "image": "image.jpg",
+ "image_alt": "Two spacewalking astronauts in white suits work at the base of the Hubble Space Telescope, held upright in the shuttle's cargo bay, with its solar panels spread out and blue Earth and white clouds behind.",
+ "reply_text": "Source: https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-3a",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "The Christmas house call that got Hubble working again",
+  "highlight": [
+   "Hubble"
+  ],
+  "slides": [
+   "Hubble needs at least three working gyroscopes to point. By November 13, 1999, four of its six had failed and the telescope went into safe mode. NASA split its next servicing mission in two and moved the first half up.",
+   "Discovery launched on December 19, 1999. In three spacewalks the crew replaced all six gyros, installed a new computer about 20 times faster than the old one, and fitted a new fine guidance sensor. Hubble was released back into orbit on Christmas Day."
+  ],
+  "question": "What's your all-time favorite Hubble image?"
+ }
+}
