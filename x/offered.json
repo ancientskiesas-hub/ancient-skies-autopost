@@ -609,5 +609,10 @@
   "offered_at": "2026-12-19T20:57:00Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-19T21:51:09Z"
+ },
+ {
+  "slug": "2026-12-19-archive-skylab-fire",
+  "offered_at": "2026-12-19T22:05:47Z",
+  "status": "offered"
  }
 ]

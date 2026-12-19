@@ -1,0 +1,19 @@
+{
+ "text": "Rare 16 mm film from NASA's archive: lighting fires aboard Skylab. The last Skylab crew ran 37 burn tests on six materials inside a sealed chamber. Flames burned significantly slower than on Earth, and the crew saw a soft blue flame the film never picked up 🔥\n🎥 NASA",
+ "video": "clip.mp4",
+ "image_alt": "Grainy 1970s color film through a round porthole of a test chamber on Skylab, showing a bright strip of burning material against a dark background.",
+ "reply_text": "Source: https://ntrs.nasa.gov/citations/20260001908",
+ "card_image": "card_frame.jpg",
+ "card": {
+  "tag": "ARCHIVE FOOTAGE",
+  "headline": "Astronauts set fires on purpose aboard Skylab, and filmed it",
+  "highlight": [
+   "on purpose"
+  ],
+  "slides": [
+   "Experiment M479, Zero Gravity Flammability, flew on Skylab 4, the station's third and final crew. The astronauts ran 37 burn tests on six different materials inside a closed chamber and filmed them on 16 mm film at 24 frames per second.",
+   "Burning rates were significantly lower than on Earth, as earlier aircraft tests had hinted. The crew also reported a soft blue flame that the film itself never captured, so their voice notes became part of the data."
+  ],
+  "question": "Would you volunteer to light a fire inside a space station?"
+ }
+}
