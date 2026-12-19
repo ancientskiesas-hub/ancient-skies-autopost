@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://images-assets.nasa.gov/image/s103e5347/s103e5347~orig.jpg",
+    "file": "s103e5347_orig.jpg",
+    "bytes": 102197
+  },
+  {
+    "url": "https://science.nasa.gov/wp-content/uploads/2022/05/28024329425-c407a7da5d-o-jpg.webp",
+    "file": "28024329425-c407a7da5d-o-jpg.webp",
+    "bytes": 859713
+  },
+  {
+    "url": "https://science.nasa.gov/wp-content/uploads/2023/05/28024339885-e19509765f-c-jpg.webp",
+    "file": "28024339885-e19509765f-c-jpg.webp",
+    "bytes": 103992
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/s31-76-034/s31-76-034~large.jpg",
+    "title": "STS-31 Hubble Space Telescope (HST) is grappled by OV-103 RMS",
+    "credit": "NASA (JSC)",
+    "date": "1990-04-24",
+    "page": "https://images.nasa.gov/details/s31-76-034",
+    "file": "s31-76-034_large.jpg",
+    "bytes": 682394
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/s31-10-035/s31-10-035~large.jpg",
+    "title": "STS-31 Hubble Space Telescope (HST) solar array panel deploy aboard OV-103",
+    "credit": "NASA (JSC)",
+    "date": "1990-04-25",
+    "page": "https://images.nasa.gov/details/s31-10-035",
+    "file": "s31-10-035_large.jpg",
+    "bytes": 355688
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/s31-10-019/s31-10-019~large.jpg",
+    "title": "Hubble Space Telescope (HST) grappled by OV-103's RMS during STS-31 checkout",
+    "credit": "NASA (JSC)",
+    "date": "1990-04-25",
+    "page": "https://images.nasa.gov/details/s31-10-019",
+    "file": "s31-10-019_large.jpg",
+    "bytes": 238679
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/s31-10-016/s31-10-016~large.jpg",
+    "title": "STS-31 pre-deployment checkout of the Hubble Space Telescope (HST) on OV-103",
+    "credit": "NASA (JSC)",
+    "date": "1990-04-25",
+    "page": "https://images.nasa.gov/details/s31-10-016",
+    "file": "s31-10-016_large.jpg",
+    "bytes": 266740
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/s31-10-018/s31-10-018~large.jpg",
+    "title": "STS-31 pre-deployment checkout of the Hubble Space Telescope (HST) on OV-103",
+    "credit": "NASA (JSC)",
+    "date": "1990-04-25",
+    "page": "https://images.nasa.gov/details/s31-10-018",
+    "file": "s31-10-018_large.jpg",
+    "bytes": 216828
+  }
+]
