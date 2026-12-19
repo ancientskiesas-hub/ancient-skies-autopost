@@ -589,7 +589,8 @@
  {
   "slug": "2026-12-19-niac-enceladus-hoppers-mars-plane",
   "offered_at": "2026-12-19T18:06:03Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-19T19:05:16Z"
  },
  {
   "slug": "2026-12-19-otd-mr1a-retry",
