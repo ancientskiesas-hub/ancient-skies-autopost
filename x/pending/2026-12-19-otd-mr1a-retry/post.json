@@ -1,0 +1,16 @@
+{
+ "text": "On this day in 1960, Mercury-Redstone 1A flew over 130 miles high and 235 miles downrange. A month earlier, MR-1 rose a few inches, shut down, and popped its escape tower and parachutes right on the pad. NASA's fix? Fly that same capsule again 🚀\n📷 NASA",
+ "image": "image.jpg",
+ "image_alt": "Archival color photo of the white Mercury-Redstone rocket with a black-and-white checkered upper section and red escape tower lifting off from Cape Canaveral on December 19, 1960.",
+ "reply_text": "Source: https://www.nasa.gov/history/mercury-redstone-launch-vehicle/",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "The rocket that rose only inches got a second chance",
+  "highlight": ["second chance"],
+  "slides": [
+   "On November 21, 1960, the uncrewed MR-1 test lit up, rose a few inches and shut down. The escape tower fired off on its own and the parachutes spilled out beside the rocket on the pad. The cause was traced to an electrical plug that disconnected a split second too early.",
+   "On December 19, 1960, MR-1A reflew the very same Mercury capsule, with a borrowed escape tower and antenna fairing. This time it worked: over 130 miles up and about 235 miles downrange. Less than five months later, Alan Shepard rode a Mercury-Redstone into space."
+  ],
+  "question": "Would you have trusted the same capsule after that first try?"
+ }
+}
