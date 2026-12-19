@@ -579,5 +579,10 @@
   "offered_at": "2026-12-19T15:56:00Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-19T16:51:32Z"
+ },
+ {
+  "slug": "2026-12-19-falcon9-booster-30th-flight",
+  "offered_at": "2026-12-19T16:57:37Z",
+  "status": "offered"
  }
 ]

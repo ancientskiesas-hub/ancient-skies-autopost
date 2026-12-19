@@ -1,0 +1,18 @@
+{
+ "text": "A Falcon 9 booster just flew for the 30th time. It lifted off from Cape Canaveral at 6:18 a.m. ET today with 24 Amazon Leo satellites, then landed on a droneship in the Atlantic. Among its earlier jobs: launching ESA's Euclid telescope 🚀\n📷 NASA/Kim Shiflett (earlier landing)",
+ "image": "image.jpg",
+ "image_alt": "A Falcon 9 first stage descending on its engine flame over Cape Canaveral's coastline during an earlier mission in 2024.",
+ "reply_text": "Source: https://teslanorth.com/2026/12/19/spacex-amazon-leo-lf04-launch-24-satellites/",
+ "card": {
+  "tag": "LAUNCH",
+  "headline": "One Falcon 9 booster just finished its 30th flight",
+  "highlight": [
+   "30th flight"
+  ],
+  "slides": [
+   "Falcon 9 lifted off from Space Launch Complex 40 at Cape Canaveral at 6:18 a.m. ET on Dec 19, right at the end of its launch window. It carried 24 Amazon Leo internet satellites, and SpaceX confirmed all of them deployed. The booster then landed on the droneship A Shortfall of Gravitas in the Atlantic.",
+   "This same booster has launched ESA's Euclid space telescope, two private Axiom crew missions and a cargo run to the space station. The photo shows a Falcon 9 booster landing at the Cape on an earlier mission."
+  ],
+  "question": "Would you rather watch a rocket launch or a booster landing in person?"
+ }
+}
