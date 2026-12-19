@@ -1,0 +1,18 @@
+{
+ "text": "Perseverance has been leaving its mark on Mars 🍩 This doughnut-shaped hole is what's left of a failed attempt to drill a rock core, with a flat ground-down patch beside it. Its team now calls the rover \"the Martian graffiti artist.\"\n📷 NASA/JPL-Caltech",
+ "image": "image.jpg",
+ "image_alt": "Close-up of pale, cracked Martian rock with a round doughnut-shaped hole drilled into it at center, a smaller raised plug in its middle, and a smooth circular ground-down patch at the lower right.",
+ "reply_text": "Source: https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+ "card": {
+  "tag": "MARS",
+  "headline": "A failed drill attempt left a perfect doughnut on Mars",
+  "highlight": [
+   "doughnut"
+  ],
+  "slides": [
+   "NASA's Perseverance rover grinds small circles into rocks to see fresh, unweathered surfaces, and drills cores to keep as samples. On one target, a coring attempt failed and left this doughnut-shaped hole behind. The flat circle at the lower right is an abrasion patch called \"Badger Peak.\"",
+   "After that miss, the rover moved to a nearby rock and collected its newest sample, nicknamed \"Singita.\"\n\nOutside Jezero crater its marks keep piling up, and some of them look like symbols. Its team now calls it \"the Martian graffiti artist.\""
+  ],
+  "question": "If you could leave one mark on Mars, what would it be?"
+ }
+}

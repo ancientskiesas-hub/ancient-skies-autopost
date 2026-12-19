@@ -543,5 +543,10 @@
   "offered_at": "2026-12-19T00:55:30Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-19T01:50:44Z"
+ },
+ {
+  "slug": "2026-12-18-percy-doughnut-hole",
+  "offered_at": "2026-12-19T02:01:41Z",
+  "status": "offered"
  }
 ]
