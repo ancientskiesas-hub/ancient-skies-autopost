@@ -1,0 +1,18 @@
+{
+ "text": "One last look back 🌍 NASA's ESCAPADE Gold spacecraft photographed Earth on Nov. 9 from about 38,500 miles away, three hours after swinging past us on its way to Mars. Its twin, Blue, is making the same 10-month trip.\n📷 NASA/UC Berkeley/Northern Arizona University/Lucint",
+ "image": "image.jpg",
+ "image_alt": "A half-lit Earth with white cloud swirls over blue ocean hangs in black space, with dark spacecraft hardware and a gold-edged panel cutting diagonally across the lower right.",
+ "reply_text": "Source: https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "A Mars-bound spacecraft takes one last look back at Earth",
+  "highlight": [
+   "last look"
+  ],
+  "slides": [
+   "NASA's twin ESCAPADE spacecraft, Blue and Gold, swung past Earth in November for a boost toward Mars. About three hours after its close approach on Nov. 9, Gold took this picture from roughly 38,500 miles away.",
+   "The camera was built by Northern Arizona University and sees in both visible and infrared light.\n\nAt Mars, the two spacecraft will study how the solar wind strips away the planet's thin atmosphere."
+  ],
+  "question": "If you could send one photo of Earth to Mars, what would it show?"
+ }
+}
