@@ -1,0 +1,21 @@
+[
+  {
+    "url": "https://photojournal.jpl.nasa.gov/tiff/PIA22956.tif",
+    "file": "file.html",
+    "bytes": 300979
+  },
+  {
+    "url": "https://photojournal.jpl.nasa.gov/jpeg/PIA22956.jpg",
+    "file": "file.html",
+    "bytes": 300979
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/PIA19144/PIA19144~large.jpg",
+    "title": "Testing for Instrument Deployment by InSight Robotic Arm",
+    "credit": "NASA/JPL-Caltech",
+    "date": "2015-03-04",
+    "page": "https://images.nasa.gov/details/PIA19144",
+    "file": "PIA19144_large.jpg",
+    "bytes": 413628
+  }
+]
