@@ -245,14 +245,14 @@
   "offered_at": "2026-12-15T18:03:00Z",
   "status": "approved",
   "approved": "2026-12-15T18:39:03Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-15-otd-gemini6a-rendezvous",
   "offered_at": "2026-12-15T18:03:00Z",
   "status": "approved",
   "approved": "2026-12-15T18:39:03Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-15-ballistic-mixing-monster-star",
@@ -301,14 +301,14 @@
   "offered_at": "2026-12-16T14:55:19Z",
   "status": "approved",
   "approved": "2026-12-16T14:59:01Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-16-otd-voyager1-termination-shock",
   "offered_at": "2026-12-16T14:55:19Z",
   "status": "approved",
   "approved": "2026-12-16T14:59:01Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-16-otd-curiosity-methane-spike",
@@ -583,6 +583,7 @@
  {
   "slug": "2026-12-19-falcon9-booster-30th-flight",
   "offered_at": "2026-12-19T16:57:37Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-19T17:51:11Z"
  }
 ]
