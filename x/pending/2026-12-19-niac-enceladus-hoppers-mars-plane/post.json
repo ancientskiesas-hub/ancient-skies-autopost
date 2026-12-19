@@ -1,0 +1,18 @@
+{
+ "text": "Jumping robots on Enceladus and a solar-powered aircraft that could cover 40,000 km of Mars in one Martian year: two of 11 far-out ideas NASA just funded for a closer look. Each team gets up to $750,000 over two years 🚀\n📷 NASA/JPL/Space Science Institute",
+ "image": "image.jpg",
+ "image_alt": "Cassini view of Saturn's moon Enceladus, with bright jets of icy material spraying from its south polar region along the curved horizon.",
+ "reply_text": "Source: https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Hopping robots for Enceladus and a solar plane for Mars",
+  "highlight": [
+   "Hopping robots"
+  ],
+  "slides": [
+   "NASA's Innovative Advanced Concepts program picked 11 ideas for Phase II funding on Dec 18. Each team gets up to $750,000 over two years to keep developing its concept. Among them: LEAP, teams of small jumping robots that would explore the icy surface of Saturn's moon Enceladus and sample material from its plumes.",
+   "Another pick, MAGGIE, is a solar-powered aircraft that takes off and lands vertically and could travel more than 40,000 km across Mars in one Martian year. The list also includes a Venus cloud sample return and a telescope array on the Moon. The photo shows Enceladus's icy jets, seen by Cassini."
+  ],
+  "question": "Which would you send first: hopping robots to Enceladus or a solar plane to Mars?"
+ }
+}
