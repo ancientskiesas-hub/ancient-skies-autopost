@@ -601,6 +601,12 @@
  {
   "slug": "2026-12-19-otd-beagle2-release",
   "offered_at": "2026-12-19T20:00:50Z",
+  "status": "auto_approved",
+  "auto_approved": "2026-12-19T20:56:00Z"
+ },
+ {
+  "slug": "2026-12-19-otd-apollo17-splashdown",
+  "offered_at": "2026-12-19T20:57:00Z",
   "status": "offered"
  }
 ]
