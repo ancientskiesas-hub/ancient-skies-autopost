@@ -559,16 +559,19 @@
  {
   "slug": "2026-12-19-starship-flight16-double-catch",
   "offered_at": "2026-12-19T14:58:13Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-19T15:53:40Z"
  },
  {
   "slug": "2026-12-19-otd-sts103-hubble-gyros",
   "offered_at": "2026-12-19T14:58:13Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-19T15:53:40Z"
  },
  {
   "slug": "2026-12-19-otd-gaia-names-memory",
   "offered_at": "2026-12-19T14:58:13Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-19T15:53:40Z"
  }
 ]
