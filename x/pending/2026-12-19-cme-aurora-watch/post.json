@@ -1,0 +1,18 @@
+{
+ "text": "Heads up, sky watchers: a cloud of solar material that left the Sun on Dec 17 should reach Earth late Dec 20 or early Dec 21 (UTC). NOAA forecasters expect minor (G1) storming, maybe G2, so the northern lights could reach farther south than usual this weekend 🌌\n📷 NASA",
+ "image": "image.jpg",
+ "image_alt": "Green aurora glowing along Earth's curved horizon at night, seen from the International Space Station, with city lights below and a solar panel at the top.",
+ "reply_text": "Source: https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/",
+ "card": {
+  "tag": "SPACE WEATHER",
+  "headline": "A cloud from the Sun could bring northern lights this weekend",
+  "highlight": [
+   "northern lights"
+  ],
+  "slides": [
+   "A coronal mass ejection showed up in SOHO images from 07 UTC on Dec 17, after a slow eruption on the Sun's northern half. Part of it is aimed at Earth, and NOAA expects it late Dec 20 or early Dec 21 (UTC). It may merge with a fast solar-wind stream from a coronal hole.",
+   "In a minor G1 storm, auroras can reach as far south as northern Michigan and Maine. If it reaches G2, they can show up as far as New York and Idaho. Clear skies and a dark spot away from city lights help a lot."
+  ],
+  "question": "Have you ever seen the northern lights in person?"
+ }
+}

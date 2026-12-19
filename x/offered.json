@@ -573,5 +573,10 @@
   "offered_at": "2026-12-19T14:58:13Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-19T15:53:40Z"
+ },
+ {
+  "slug": "2026-12-19-cme-aurora-watch",
+  "offered_at": "2026-12-19T16:05:00Z",
+  "status": "offered"
  }
 ]
