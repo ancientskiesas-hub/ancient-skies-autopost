@@ -15,5 +15,7 @@
   ],
   "question": "What would you name a lander you sent to Mars?"
  },
- "post_at": "2026-12-19T20:56:00Z"
+ "post_at": "2026-12-19T21:10:44Z",
+ "retries": 1,
+ "last_error": "2026-12-19T21:00:44.975015+00:00 RuntimeError: X returned no tweet (ValueError: empty tweet result); response: {}"
 }
