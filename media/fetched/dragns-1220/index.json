@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/dragonfly/DraGNS_Rotate_7MB.gif",
+    "file": "DraGNS_Rotate_7MB.gif",
+    "bytes": 7012803
+  },
+  {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip",
+    "file": "DraGNS_Install.jpg",
+    "bytes": 305112
+  },
+  {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Adjust.jpg?w=2048&h=2048&fit=clip",
+    "file": "DraGNS_Adjust.jpg",
+    "bytes": 330838
+  }
+]
