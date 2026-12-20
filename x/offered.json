@@ -631,6 +631,7 @@
  {
   "slug": "2026-12-20-dragonfly-dragns",
   "offered_at": "2026-12-20T14:57:40Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-20T15:51:59Z"
  }
 ]
