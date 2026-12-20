@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://media.esa.int/global/public/on-demand/image/2026/12/metop-sg-b1-ready103464.jpg",
+    "file": "metop-sg-b1-ready103464.jpg",
+    "bytes": 1380323
+  },
+  {
+    "url": "https://media.esa.int/global/public/on-demand/image/2026/12/403210/image-thumb__403210__fit_large/metop-sg-b1-ready103464@2x.590abdbc.webp",
+    "error": "404 Client Error: Not Found for url: https://media.esa.int/global/public/on-demand/image/2026/12/403210/image-thumb__403210__fit_large/metop-sg-b1-ready103464@2x.590abdbc.webp"
+  },
+  {
+    "url": "https://media.esa.int/global/public/on-demand/image/2026/12/403210/image-thumb__403210__frame_card/metop-sg-b1-ready103464@2x.590abdbc.webp",
+    "file": "metop-sg-b1-ready103464_2x.590abdbc.webp",
+    "bytes": 74474
+  }
+]
