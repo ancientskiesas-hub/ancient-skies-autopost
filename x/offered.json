@@ -621,5 +621,10 @@
   "offered_at": "2026-12-20T00:01:19Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-20T00:59:38Z"
+ },
+ {
+  "slug": "2026-12-19-otd-soyuz-tma07m-hadfield",
+  "offered_at": "2026-12-20T02:01:51Z",
+  "status": "offered"
  }
 ]

@@ -1,0 +1,16 @@
+{
+ "text": "On this day in 2012, a Soyuz lifted off from Baikonur with Chris Hadfield, Tom Marshburn and Roman Romanenko aboard. Hadfield later became the first Canadian to command the ISS. And Romanenko's dad Yuri? Also a cosmonaut, who flew to Salyut 6 back in 1977 🚀\n📷 NASA/Carla Cioffi",
+ "image": "image.jpg",
+ "image_alt": "A Soyuz rocket climbs into a dark evening sky on a bright orange column of flame and exhaust.",
+ "reply_text": "Source: https://www.nasa.gov/image-article/expedition-34-soyuz-launch/",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "The Soyuz that carried a future commander and a cosmonaut's son",
+  "highlight": ["cosmonaut's son"],
+  "slides": [
+   "On December 19, 2012, Soyuz TMA-07M launched from the Baikonur Cosmodrome in Kazakhstan at 6:12 p.m. local time. Aboard were Roman Romanenko of Roscosmos, Chris Hadfield of the Canadian Space Agency and Tom Marshburn of NASA. They docked with the ISS two days later.",
+   "Hadfield later took over as ISS commander, the first Canadian to hold the job. Romanenko is a second-generation space traveler: his father Yuri flew to the Salyut 6 space station on Soyuz 26 in December 1977."
+  ],
+  "question": "Would you follow your parents into their line of work?"
+ }
+}
