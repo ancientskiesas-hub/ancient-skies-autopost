@@ -619,6 +619,7 @@
  {
   "slug": "2026-12-19-otd-insight-seismometer",
   "offered_at": "2026-12-20T00:01:19Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-20T00:59:38Z"
  }
 ]
