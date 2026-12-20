@@ -651,5 +651,10 @@
   "offered_at": "2026-12-20T16:58:25Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-20T17:51:24Z"
+ },
+ {
+  "slug": "2026-12-20-otd-arase-chorus",
+  "offered_at": "2026-12-20T17:56:27Z",
+  "status": "offered"
  }
 ]
