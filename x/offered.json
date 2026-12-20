@@ -643,5 +643,10 @@
   "slug": "2026-12-20-otd-starliner-oft-clock",
   "offered_at": "2026-12-20T16:06:22Z",
   "status": "offered"
+ },
+ {
+  "slug": "2026-12-20-metop-sgb1-winds-dec22",
+  "offered_at": "2026-12-20T16:58:25Z",
+  "status": "offered"
  }
 ]

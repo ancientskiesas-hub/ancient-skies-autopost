@@ -1,0 +1,18 @@
+{
+ "text": "Europe's MetOp-SG B1 weather satellite is still waiting on the pad in Kourou. Saturday night's Ariane 6 launch was called off due to high-altitude winds, and the new target is 00:36 UTC on Tuesday, Dec 22. A weather satellite, delayed by weather. 🛰️\n\n📷 ESA–S. Corvaja",
+ "image": "image.jpg",
+ "image_alt": "An Ariane 6 rocket stands on its launch pad in Kourou under a blue sky, next to the large mobile gantry and lightning towers.",
+ "reply_text": "Source: https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation",
+ "card": {
+  "tag": "LAUNCH",
+  "headline": "Europe's new weather satellite is grounded by the weather, for now",
+  "highlight": [
+   "weather satellite"
+  ],
+  "slides": [
+   "An Ariane 6 rocket carrying MetOp-SG B1 was set to lift off from Europe's Spaceport in Kourou, French Guiana, on Saturday night local time. High-altitude winds forced the launch team to stand down. ESA says the next try is Tuesday, 22 December at 00:36 UTC (Monday 21:36 in Kourou).",
+   "After the scrub, the rocket and satellite were reported to be in a stable and safe condition. Once in orbit, about 800 km up, MetOp-SG B1 will track ocean winds, rain, sea ice and icy clouds to help sharpen weather forecasts."
+  ],
+  "question": "Would you stay up late to watch a rocket launch live?"
+ }
+}
