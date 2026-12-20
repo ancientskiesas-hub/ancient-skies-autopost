@@ -649,6 +649,7 @@
  {
   "slug": "2026-12-20-metop-sgb1-winds-dec22",
   "offered_at": "2026-12-20T16:58:25Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-20T17:51:24Z"
  }
 ]
