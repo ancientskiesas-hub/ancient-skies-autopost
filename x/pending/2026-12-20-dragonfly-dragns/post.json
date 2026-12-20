@@ -1,0 +1,18 @@
+{
+  "text": "NASA's Titan rotorcraft Dragonfly has a new sense: a gamma-ray and neutron spectrometer that will read the ground's elements at every landing. Titan is so cold (-179 °C) its germanium detector needs no cryocooler ❄️ Launch: July 2028.\n📷 NASA/Johns Hopkins APL/Ed Whitman",
+  "image": "image.jpg",
+  "image_alt": "Two engineers in white cleanroom suits and masks fit a gold cylindrical instrument onto a long landing-skid rail of the Dragonfly rotorcraft.",
+  "reply_text": "Source: https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+  "card": {
+    "tag": "SPACE NEWS",
+    "headline": "Dragonfly gets the instrument that will sniff out Titan's elements",
+    "highlight": [
+      "Titan's elements"
+    ],
+    "slides": [
+      "Engineers at Johns Hopkins APL have installed DraGNS, the Dragonfly Gamma-ray and Neutron Spectrometer, on NASA's Titan rotorcraft. The gamma-ray sensor rides on a landing skid and measures the ground right under the craft each time it lands. Dragonfly is set to launch in July 2028 and reach Titan in late 2034.",
+      "Titan's surface sits around −179 °C (−290 °F), so the gamma-ray sensor can be cooled by convection alone, with no cryocooler needed. A small americium-beryllium neutron source called FIRE will be added in spring 2027 to help the instrument probe the ground."
+    ],
+    "question": "If you could fly a drone anywhere in the solar system, where would you send it?"
+  }
+}
