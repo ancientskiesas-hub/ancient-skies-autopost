@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 2018, NASA's InSight lander reached out with its robotic arm and set a seismometer down on Mars, about 1.6 m in front of itself. It was the first time a spacecraft robotically placed a seismometer on another planet 🔴\n📷 NASA/JPL-Caltech",
+ "image": "image.jpg",
+ "image_alt": "View from InSight's arm camera: the white robotic arm holds a tether and grapple above a copper-colored hexagonal seismometer sitting on reddish, pebbly Martian ground.",
+ "reply_text": "Source: https://www.jpl.nasa.gov/news/nasas-insight-places-first-instrument-on-mars/",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "The day a robot arm set a seismometer down on Mars",
+  "highlight": [
+   "seismometer"
+  ],
+  "slides": [
+   "On December 19, 2018, InSight's robotic arm lowered its seismometer, called SEIS, onto the ground at Elysium Planitia. It sat about 1.636 m in front of the lander, roughly as far as the arm could reach. Engineers rehearsed the move on a test-bed lander at JPL first.",
+   "SEIS was provided by France's space agency CNES and the Institut de Physique du Globe de Paris. The ground under it tilted only 2 to 3 degrees, so the instrument could level itself. Later, the arm also covered it with a shield against wind and temperature swings."
+  ],
+  "question": "If you could put one instrument anywhere in the solar system, what and where?"
+ }
+}
