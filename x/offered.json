@@ -637,12 +637,14 @@
  {
   "slug": "2026-12-20-otd-kepler20-earth-size",
   "offered_at": "2026-12-20T16:06:22Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-20T17:06:09Z"
  },
  {
   "slug": "2026-12-20-otd-starliner-oft-clock",
   "offered_at": "2026-12-20T16:06:22Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-20T17:06:09Z"
  },
  {
   "slug": "2026-12-20-metop-sgb1-winds-dec22",
