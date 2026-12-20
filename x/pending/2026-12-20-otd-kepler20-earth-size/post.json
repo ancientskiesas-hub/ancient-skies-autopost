@@ -1,0 +1,18 @@
+{
+  "text": "On this day in 2011, NASA announced Kepler-20e and 20f: the first Earth-size planets found around a Sun-like star. 20e is a bit smaller than Venus, 20f almost exactly Earth's size. Neither is livable: 20e is hotter than 760 °C 🔥\n📷 NASA/Ames/JPL-Caltech",
+  "image": "image.jpg",
+  "image_alt": "Artist's illustration of four planets in a row, labeled Kepler-20e, Venus, Earth and Kepler-20f. The two exoplanets are about the same size as Venus and Earth; 20e is glowing red-hot.",
+  "reply_text": "Source: https://www.jpl.nasa.gov/news/nasa-discovers-first-earth-size-planets-beyond-our-solar-system/",
+  "card": {
+    "tag": "ON THIS DAY",
+    "headline": "The day we found the first Earth-size planets around a Sun-like star",
+    "highlight": [
+      "Earth-size"
+    ],
+    "slides": [
+      "On Dec. 20, 2011, NASA's Kepler mission announced Kepler-20e and Kepler-20f. Kepler-20e is 0.87 times Earth's width, slightly smaller than Venus. Kepler-20f is 1.03 times Earth's width, almost a perfect match.",
+      "Both are far too hot for life as we know it. Kepler-20e circles its star every 6.1 days and is hotter than 760 °C, while 20f takes 19.6 days and sits around 430 °C. They share their Sun-like star with three larger planets, five in all."
+    ],
+    "question": "Would you rather visit a world the size of Earth or one twice as big?"
+  }
+}

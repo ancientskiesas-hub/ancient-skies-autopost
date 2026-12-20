@@ -1,0 +1,18 @@
+{
+  "text": "On this day in 2019, Boeing's Starliner launched on its first uncrewed test flight. Its onboard clock was off by about 11 hours, so a key engine burn didn't fire on time. It used too much fuel and never reached the ISS. Rosie, a test dummy, rode along 🚀\n📷 NASA/Joel Kowsky",
+  "image": "image.jpg",
+  "image_alt": "Black-and-white photo of a United Launch Alliance Atlas V rocket topped with Boeing's Starliner capsule standing on its launch pad between tall lightning towers, under dramatic clouds.",
+  "reply_text": "Source: https://aerospaceamerica.aiaa.org/nasa-boeing-will-attempt-dramatic-recovery-of-wayward-capsule/",
+  "card": {
+    "tag": "ON THIS DAY",
+    "headline": "Starliner's first test flight was thrown off by an 11-hour clock error",
+    "highlight": [
+      "clock error"
+    ],
+    "slides": [
+      "Boeing's Starliner lifted off on an Atlas V from Cape Canaveral on Dec. 20, 2019, with no crew aboard. Its mission elapsed timer had grabbed the wrong time, about 11 hours off, so the capsule didn't fire its thrusters when it should have. It burned so much fuel that the planned docking with the ISS was called off.",
+      "Riding in the commander's seat was Rosie, a sensor-packed test dummy in a Boeing flight suit. The capsule landed at White Sands, New Mexico, on Dec. 22, 2019, after about two days in orbit. Engineers also caught a second software bug in flight and fixed it before reentry."
+    ],
+    "question": "Would you volunteer to fly on a brand-new spacecraft's first crewed mission?"
+  }
+}

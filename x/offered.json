@@ -633,5 +633,15 @@
   "offered_at": "2026-12-20T14:57:40Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-20T15:51:59Z"
+ },
+ {
+  "slug": "2026-12-20-otd-kepler20-earth-size",
+  "offered_at": "2026-12-20T16:06:22Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-20-otd-starliner-oft-clock",
+  "offered_at": "2026-12-20T16:06:22Z",
+  "status": "offered"
  }
 ]
