@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://global.jaxa.jp/projects/sas/erg/images/erg_main_001.jpg",
+    "error": "403 Client Error: Forbidden for url: https://global.jaxa.jp/projects/sas/erg/images/erg_main_001.jpg"
+  },
+  {
+    "url": "https://www.isas.jaxa.jp/en/missions/files/erg_main.jpg",
+    "file": "erg_main.jpg",
+    "bytes": 128716
+  },
+  {
+    "url": "https://global.jaxa.jp/projects/sas/erg/images/sp_vanalen.jpg",
+    "error": "403 Client Error: Forbidden for url: https://global.jaxa.jp/projects/sas/erg/images/sp_vanalen.jpg"
+  },
+  {
+    "url": "https://www.isas.jaxa.jp/en/topics/files/20161220_thmbERG.png",
+    "file": "20161220_thmbERG.png",
+    "bytes": 138531
+  }
+]
