@@ -231,11 +231,28 @@ def fb_card(img, post, out):
     brand_header(cv, 72, 70, 74)
     y = 230
     y += pill(cv, 72, y, (c.get("tag") or "SPACE NEWS").upper(), 24) + 34
-    f, lines, size = fit_headline(d, headline_of(post), c.get("highlight"), textw, 820 - y - 70, 72)
-    draw_headline(d, 72, y, f, lines, size)
+    # Keep attribution in the headline column, growing upward from the footer.
     cr = credit_of(post)
+    headline_bottom = 750
     if cr:
-        d.text((72, 830), ("Image: " if post.get("image") else "Video: ") + cr, font=medium(22), fill=SOFT, anchor="ls")
+        label = ("Image: " if post.get("image") else "Video: ") + cr
+        face = medium(22)
+        rows = []
+        for row in wrap_text(d, label, face, textw):
+            # A single long handle or URL can exceed the column on its own.
+            while d.textlength(row, font=face) > textw:
+                cut = len(row) - 1
+                while cut > 1 and d.textlength(row[:cut], font=face) > textw:
+                    cut -= 1
+                rows.append(row[:cut])
+                row = row[cut:]
+            rows.append(row)
+        baseline = 830 - 32 * (len(rows) - 1)
+        headline_bottom = baseline - 80
+        for i, row in enumerate(rows):
+            d.text((72, baseline + 32 * i), row, font=face, fill=SOFT, anchor="ls")
+    f, lines, size = fit_headline(d, headline_of(post), c.get("highlight"), textw, headline_bottom - y, 72)
+    draw_headline(d, 72, y, f, lines, size)
     cv.convert("RGB").save(out, quality=92)
 
 
