@@ -1,0 +1,18 @@
+{
+ "text": "Did Webb catch a young world flaring like a star?\n\nIn Orion, an object estimated at nine times Jupiter’s mass briefly lit up. It could be the first flare ever seen on a planetary-mass object.\n\n📷 Orion Bar: ESA/Webb, NASA, CSA, M. Zamani (ESA/Webb), the PDRs4All ERS Team",
+ "image": "image.jpg",
+ "image_alt": "Webb’s infrared view of the Orion Bar. A bright orange ridge separates blue wisps from dark clouds. This shows the region, not the flash itself.",
+ "reply_text": "Source: https://arxiv.org/abs/2612.15026\nWebb’s Orion Bar image: https://esawebb.org/images/weic2315b/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Did Webb catch a young world flaring like a star?",
+  "highlight": [
+   "flaring like a star?"
+  ],
+  "slides": [
+   "Webb watched the Orion Nebula Cluster for 36 hours. Among hundreds of objects, one called STORM 80 briefly brightened.",
+   "STORM 80 may weigh just nine times as much as Jupiter. If astronomers confirm its mass and identify the flash as a flare, it could be the first flare ever detected on a planetary-mass object."
+  ],
+  "question": "Could Jupiter have flared like this when it was young?"
+ }
+}
