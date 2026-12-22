@@ -704,5 +704,10 @@
   "offered_at": "2026-12-22T15:02:21Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-22T16:02:24Z"
+ },
+ {
+  "slug": "2026-12-22-deep-cut-pluto-floating-hills",
+  "offered_at": "2026-12-22T16:06:12Z",
+  "status": "offered"
  }
 ]

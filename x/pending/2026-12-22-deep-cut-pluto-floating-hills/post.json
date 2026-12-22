@@ -1,0 +1,18 @@
+{
+ "text": "On Pluto, entire hills may drift like icebergs.\n\nNew Horizons spotted chains of hills on a glacier of frozen nitrogen. Scientists think they’re chunks of water ice, light enough to float in the denser nitrogen ice.\n\n📷 NASA/JHUAPL/SwRI",
+ "image": "image.jpg",
+ "image_alt": "A color view of Pluto beside a labeled New Horizons close-up of its bright plain. Arrows point to small chains of hills near the rugged terrain on the right.",
+ "reply_text": "Source: https://science.nasa.gov/photojournal/plutos-mysterious-floating-hills/\nhttps://skyandtelescope.org/astronomy-news/plutos-floating-hills-02152016/",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "Entire hills may drift like icebergs on Pluto",
+  "highlight": [
+   "drift like icebergs"
+  ],
+  "slides": [
+   "Look at the little bumps scattered across Pluto’s bright plain. Some are several miles wide. Scientists think they broke off the nearby highlands and hitched a ride on a glacier.",
+   "The glacier is mostly frozen nitrogen. Water ice is less dense, so chunks of it can float in the slowly flowing ice. The hills line up in chains along the paths the ice takes."
+  ],
+  "question": "If you could watch a time-lapse of Pluto, would you follow one hill or the whole glacier?"
+ }
+}
