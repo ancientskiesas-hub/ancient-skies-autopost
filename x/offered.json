@@ -714,7 +714,8 @@
  {
   "slug": "2026-12-22-deep-cut-gaia-optical-tracking",
   "offered_at": "2026-12-22T17:03:11Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-22T18:03:14Z"
  },
  {
   "slug": "2026-12-22-roman-lmc-12-million-stars",
