@@ -1,0 +1,18 @@
+{
+ "text": "See that bright spot at 11 o’clock on Titan? That’s sunlight bouncing off a sea of liquid methane and ethane. The glare was so intense it maxed out Cassini’s infrared detector.\n\n📷 NASA/JPL-Caltech/Univ. Arizona/Univ. Idaho",
+ "image": "image.jpg",
+ "image_alt": "Cassini’s false-color infrared mosaic of Titan. A yellow glint shines near the upper left of the greenish globe, with most of the lower half in shadow.",
+ "reply_text": "Source: https://science.nasa.gov/resource/specular-spectacular/\nhttps://www.esa.int/Science_Exploration/Space_Science/Titanic_Sea",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "A sea on Titan dazzled Cassini",
+  "highlight": [
+   "dazzled Cassini"
+  ],
+  "slides": [
+   "In 2014, Cassini caught sunlight bouncing off Kraken Mare, the largest sea on Saturn’s moon Titan. Look near 11 o’clock. That tiny flash overwhelmed the infrared detector.",
+   "There’s a second clue along the shore. A bright ring of deposits suggests the sea once reached farther inland. As methane and ethane evaporated, they left a mark like a ring around a bathtub."
+  ],
+  "question": "If you could explore Kraken Mare by boat, would you head for the islands or follow the old shoreline?"
+ }
+}
