@@ -1,0 +1,18 @@
+{
+ "text": "On December 22, 1968, Apollo 8 tried to show Earth on live TV. Through the wide-angle lens, our planet was a bright blur.\n\nThe next day, Houston told the crew to tape a red filter to the telephoto lens. This time, Earth came into view.\n\n📷 NASA, Apollo 8 crew portrait",
+ "image": "image.jpg",
+ "image_alt": "Frank Borman, Jim Lovell and Bill Anders pose in white spacesuits on steps beside a simulator at Kennedy Space Center before Apollo 8.",
+ "reply_text": "Flight transcript: https://www.apollojournals.org/afj/ap08fj/09day3_green.html\nTimeline: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf#page=58\nPortrait: https://images.nasa.gov/details/S68-50265",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "Earth was too bright for Apollo 8’s TV camera",
+  "highlight": [
+   "too bright"
+  ],
+  "slides": [
+   "On December 22, 1968, Apollo 8’s crew tried to share the view from their window. Their wide-angle lens turned Earth into a bright blur. Switching lenses didn’t solve it that day.",
+   "The next day, Houston asked the crew to tape a red filter to the telephoto lens. Earth finally showed up on the black-and-white TV feed. Jim Lovell filled in the colors by describing the blue oceans and white clouds."
+  ],
+  "question": "How would you describe Earth from space to someone listening on the radio?"
+ }
+}
