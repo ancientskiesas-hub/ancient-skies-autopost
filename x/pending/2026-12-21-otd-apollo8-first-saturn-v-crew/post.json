@@ -1,0 +1,19 @@
+{
+ "text": "The first time anyone rode a Saturn V, they went all the way to the Moon.\n\nOn December 21, 1968, Apollo 8 lifted off. Frank Borman, Jim Lovell and Bill Anders became the first people to leave Earth orbit. Here’s what they saw looking back.\n\n📷 NASA/Apollo 8",
+ "image": "image.jpg",
+ "image_alt": "Earth hangs against black space in an Apollo 8 photograph. White clouds swirl over blue ocean, with the lower left edge of the planet in shadow.",
+ "reply_text": "Source: https://science.nasa.gov/resource/apollo-8-first-humans-to-leave-earth-orbit/\nhttps://airandspace.si.edu/explore/stories/apollo-missions/apollo-8\nPhoto: https://images.nasa.gov/details/AS08-16-2593",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "The first crew to ride a Saturn V went to the Moon",
+  "highlight": [
+   "first crew",
+   "Moon"
+  ],
+  "slides": [
+   "On December 21, 1968, Frank Borman, Jim Lovell and Bill Anders launched aboard Apollo 8. No one had ever flown on a Saturn V before.",
+   "As the first people to leave Earth orbit, they had a view no human had seen in person. They could look back and see the entire outline of Earth against black space."
+  ],
+  "question": "Which would you photograph first, the Moon ahead or Earth behind you?"
+ }
+}
