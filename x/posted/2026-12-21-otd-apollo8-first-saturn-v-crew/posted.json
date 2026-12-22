@@ -2,5 +2,10 @@
  "tweet_id": "2135195659590651935",
  "reply_id": "2135195745472901462",
  "posted_at": "2026-12-22T02:08:08.781395+00:00",
- "url": "https://x.com/i/status/2135195659590651935"
+ "url": "https://x.com/i/status/2135195659590651935",
+ "meta_tries": 1,
+ "facebook": "583836328142960_122218896764779894",
+ "meta_errors": {
+  "instagram": "2026-12-22T02:09:22.125853+00:00 RuntimeError: IG publish failed: 400 {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"A7Qzc2z0wZYCdqT"
+ }
 }
