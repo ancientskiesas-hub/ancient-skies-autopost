@@ -1,0 +1,19 @@
+{
+ "text": "See the bright bar across NGC 1365? Most of its stars are old, but their gravity helps make new ones.\n\nThe bar steers gas inward, squeezing it in places where fresh clusters of stars can form.\n\n📷 ESO/P. Grosbøl",
+ "image": "image.jpg",
+ "image_alt": "Infrared view of NGC 1365. A bright horizontal bar crosses the glowing center, with a long spiral arm curling away from each end.",
+ "reply_text": "Sources: https://www.eso.org/public/news/eso1038/\nhttps://arxiv.org/abs/2104.04928\nInfrared image: https://www.eso.org/public/images/eso1038a/",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "How old stars help make new ones",
+  "highlight": [
+   "old stars",
+   "new ones"
+  ],
+  "slides": [
+   "Look at the bright stripe between the two spiral arms. That’s a bar made mostly of older stars. In this infrared view of NGC 1365, their light shines through much of the dust.",
+   "The bar’s gravity steers gas toward the center. In some places, the gas gets squeezed enough for new stars to form. Astronomers have mapped a whole ring of star formation around the galaxy’s core."
+  ],
+  "question": "Which caught your eye first, the bar or the spiral arms?"
+ }
+}
