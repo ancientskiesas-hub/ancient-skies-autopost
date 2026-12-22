@@ -692,5 +692,10 @@
   "offered_at": "2026-12-22T04:03:17Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-22T14:05:47Z"
+ },
+ {
+  "slug": "2026-12-22-metop-ice-cloud-dec23-utc",
+  "offered_at": "2026-12-22T14:09:31Z",
+  "status": "offered"
  }
 ]

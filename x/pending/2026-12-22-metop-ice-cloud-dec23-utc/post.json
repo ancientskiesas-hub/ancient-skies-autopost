@@ -1,0 +1,18 @@
+{
+ "text": "How much ice is hiding inside a cloud? Europe’s MetOp-SG-B1 satellite will measure it from orbit.\n\nAfter another weather delay, Ariane 6 is now targeting Dec. 22 at 6:36 p.m. Central for liftoff from French Guiana (00:36 UTC Dec. 23).\n\n📷 ESA–S. Corvaja",
+ "image": "image.jpg",
+ "image_alt": "An Ariane 6 rocket carrying MetOp-SG-B1 stands beside the mobile gantry at Kourou, framed by four towers under a partly cloudy sky.",
+ "reply_text": "Launch update: https://cnes.fr/en/node/2993\nInstrument: https://space.oscar.wmo.int/satellites/view/metop_sg_b1",
+ "card": {
+  "tag": "LAUNCH",
+  "headline": "How much ice is hiding inside a cloud?",
+  "highlight": [
+   "ice"
+  ],
+  "slides": [
+   "High, icy clouds can reflect sunlight back into space and trap heat rising from Earth. Even the size and shape of the ice crystals can affect which effect wins out.",
+   "MetOp-SG-B1 carries an Ice Cloud Imager to measure ice in clouds from orbit. After another weather delay, Ariane 6 is targeting December 22 at 6:36 p.m. Central for launch from French Guiana."
+  ],
+  "question": "If you could see one hidden part of a storm from space, what would you look for?"
+ }
+}
