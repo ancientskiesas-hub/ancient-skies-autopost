@@ -732,7 +732,8 @@
  {
   "slug": "2026-12-22-deep-cut-titan-kraken-mare",
   "offered_at": "2026-12-22T20:01:26Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-22T21:01:48Z"
  },
  {
   "slug": "2026-12-22-deep-cut-ida-dactyl",
