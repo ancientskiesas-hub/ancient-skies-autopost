@@ -1,0 +1,18 @@
+{
+ "text": "See that tiny speck to the right of asteroid Ida? It’s a moon about a mile across.\n\nGalileo caught Dactyl on camera in 1993. The data came back so slowly that it took months for the discovery to reach Earth.\n\n📷 NASA/JPL-Caltech",
+ "image": "image.jpg",
+ "image_alt": "Enhanced-color Galileo image of the elongated, cratered asteroid Ida against black space. Its moon Dactyl appears as a tiny bright speck to the right.",
+ "reply_text": "Source: https://www.jpl.nasa.gov/news/photograph-of-a-moon-of-an-asteroid-released/\nhttps://science.nasa.gov/image-detail/pia00069/",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "That tiny dot is an asteroid’s moon",
+  "highlight": [
+   "asteroid’s moon"
+  ],
+  "slides": [
+   "Galileo flew past Ida in August 1993. The spacecraft sent data home so slowly that months went by before scientists got a look at the little world beside it.",
+   "The moon, now called Dactyl, is about a mile across. Together, Galileo’s pictures and infrared measurements gave scientists the first solid proof that asteroids can have moons."
+  ],
+  "question": "If you landed on Dactyl, what would you photograph first, the ground under your feet or Ida overhead?"
+ }
+}
