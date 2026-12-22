@@ -1,0 +1,18 @@
+{
+ "text": "While Gaia watched the stars, telescopes on Earth watched Gaia.\n\nThat faint dotted line in the inset is the spacecraft. To map the Milky Way, astronomers needed to know where Gaia was to within 150 meters from about 1.5 million kilometers away.\n\n📷 ESO",
+ "image": "image.jpg",
+ "image_alt": "Black-and-white star field with a box near the bottom center. An enlarged inset at upper right shows a faint diagonal row of dots marking Gaia’s successive positions.",
+ "reply_text": "Observation: https://www.eso.org/public/images/eso1908b/\nTracking requirements: https://sci.esa.int/documents/33580/36006/1567260353925-ESA_Gaia_DR2_MediaKit_23042018.pdf#page=32",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "Who watched Gaia while it watched the stars?",
+  "highlight": [
+   "watched Gaia"
+  ],
+  "slides": [
+   "Look closely at the inset. Each faint dot along the diagonal is the same spacecraft at a different moment. ESO combined several observations from its VLT Survey Telescope in Chile to show Gaia moving against the stars.",
+   "Hold up a finger and close one eye, then switch eyes. Your finger seems to jump. Gaia used a similar shift to measure stellar distances. That only works if you know exactly where you’re looking from."
+  ],
+  "question": "Could you spot Gaia’s trail before you looked at the inset?"
+ }
+}
