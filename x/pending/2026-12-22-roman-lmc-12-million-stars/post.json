@@ -1,0 +1,18 @@
+{
+ "text": "NASA’s Roman team aimed at the Large Magellanic Cloud to calibrate the telescope. They stayed a little longer.\n\nThe full image contains over 12 million stars, and it only covers part of the galaxy.\n\n📷 NASA, STScI, Caltech/IPAC",
+ "image": "image.jpg",
+ "image_alt": "Roman’s view of the central Large Magellanic Cloud. A dense field of tiny golden and white stars surrounds clusters and a violet S-shaped nebula at lower right. The stepped edges mark the limits of the observations.",
+ "reply_text": "NASA tour: https://science.nasa.gov/asset/roman/narrated-tour-of-large-magellanic-cloud/\nImage: https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/\nProcessing: Joseph DePasquale, Alyssa Pagan, Robert Hurt, Dario Fadda, Maxime Rizzo",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Roman captured over 12 million stars in one mosaic",
+  "highlight": [
+   "12 million stars"
+  ],
+  "slides": [
+   "The Large Magellanic Cloud is a galaxy orbiting the Milky Way. Roman’s team chose it to calibrate the telescope, then spent extra time imaging the dense band of stars across its center.",
+   "Look for the violet S near the lower right. That’s a glowing cloud of gas and dust. Elsewhere in this same view, you can even spot galaxies far behind the stars."
+  ],
+  "question": "Where would you zoom in first, the violet nebula or a dense star cluster?"
+ }
+}
