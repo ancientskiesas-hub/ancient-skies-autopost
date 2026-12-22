@@ -1,0 +1,18 @@
+{
+ "text": "That dust on Abraham Lincoln’s face is from Mars.\n\nCuriosity carries a 1909 penny as a familiar size reference for its close-up camera. Even mounted upright, the coin collected clumps of Martian dust in just 14 months.\n\n📷 NASA/JPL-Caltech/MSSS",
+ "image": "image.jpg",
+ "image_alt": "A close-up taken on Mars shows fine dust speckling Lincoln’s face and coat on a penny. The date 1909 is clearly visible to the right.",
+ "reply_text": "Sources: https://science.nasa.gov/resource/lucky-penny-on-mars/\nhttps://science.nasa.gov/resource/lincoln-cent-on-mars-rover/",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "Why is there a 1909 penny on Mars?",
+  "highlight": [
+   "1909 penny"
+  ],
+  "slides": [
+   "Geologists often put a coin beside a rock so you can tell how big it is. Curiosity carries one on a panel used to check the close-up camera on its robotic arm.",
+   "Look to the right of Lincoln’s face. That’s 1909, the first year the U.S. minted Lincoln cents. When Curiosity took this photo in 2013, the upright coin had already collected 14 months of Martian dust."
+  ],
+  "question": "What familiar object would you send to Mars for scale?"
+ }
+}
