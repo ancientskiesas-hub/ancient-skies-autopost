@@ -1,0 +1,18 @@
+{
+ "text": "See the ripples just left of that tiny moon? They’re waves in Saturn’s rings.\n\nDaphnis is only about 5 miles across, but its gravity pulls ring particles sideways and lifts them above the ring plane.\n\n📷 NASA/JPL-Caltech/Space Science Institute",
+ "image": "image.jpg",
+ "image_alt": "Cassini’s grayscale photo shows Daphnis as a bright oval in a dark gap in Saturn’s rings. Two crests rise along the lower edge to the moon’s left.",
+ "reply_text": "Source: https://science.nasa.gov/resource/daphnis-up-close/\nhttps://science.nasa.gov/saturn/moons/daphnis/",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "A tiny moon makes waves in Saturn’s rings",
+  "highlight": [
+   "makes waves"
+  ],
+  "slides": [
+   "Find the bright speck in the dark stripe. That’s Daphnis, a moon about 5 miles across. It orbits inside a 26-mile-wide opening called the Keeler Gap.",
+   "Follow the lower edge to the left of Daphnis. Those ripples trace the tug of the moon’s gravity. Some particles even move up and down, giving the waves real height."
+  ],
+  "question": "What caught your eye first, the moon or its waves?"
+ }
+}
