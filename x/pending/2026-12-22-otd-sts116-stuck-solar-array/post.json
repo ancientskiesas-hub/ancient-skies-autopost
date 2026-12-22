@@ -1,0 +1,18 @@
+{
+ "text": "A solar panel that wouldn’t fold kept seven astronauts in space an extra day.\n\nDiscovery landed on December 22, 2006, after an extra spacewalk to free a jammed solar array on the International Space Station.\n\n📷 NASA, Robert Curbeam during STS-116",
+ "image": "image.jpg",
+ "image_alt": "Robert Curbeam in a white spacesuit working on the space station’s S1 truss above blue Earth and scattered clouds during STS-116. This was a separate spacewalk from the solar array repair.",
+ "reply_text": "Mission: https://www.nasa.gov/mission/sts-116/\nSpacewalk: https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Celsius_Mission_-_English_version/Spacewalk_completes_solar_array_retraction",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "A stuck solar array kept Discovery in orbit an extra day",
+  "highlight": [
+   "an extra day"
+  ],
+  "slides": [
+   "The crew spent six hours trying to fold up a solar array on the International Space Station. It kept snagging. Mission managers added a fourth spacewalk and pushed the landing back a day.",
+   "Robert Curbeam tugged on guide wires while Christer Fuglesang shook the panel. Little by little, the array folded into its box. Discovery landed in Florida on December 22, 2006."
+  ],
+  "question": "Which job would you take, guiding the robotic arm or riding on the end of it?"
+ }
+}
