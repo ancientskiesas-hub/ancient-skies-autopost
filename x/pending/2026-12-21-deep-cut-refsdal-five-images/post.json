@@ -1,0 +1,18 @@
+{
+ "text": "Those four arrows point to the same exploding star.\n\nIn 2014, Hubble saw four images of supernova Refsdal. Astronomers predicted where a fifth would appear. In December 2015, Hubble spotted it right there.\n\n📷 NASA/ESA, FrontierSN, GLASS, Frontier Fields, CLASH, Z. Levay",
+ "image": "image.jpg",
+ "image_alt": "Hubble view of a galaxy cluster. In the magnified inset at right, four arrows mark points of light surrounding a bright golden galaxy. Each is an image of supernova Refsdal.",
+ "reply_text": "Study: https://arxiv.org/abs/1512.04654\nImage: https://esahubble.org/images/heic1505a/\nNASA, ESA, S. Rodney & FrontierSN, T. Treu, P. Kelly & GLASS, J. Lotz & Frontier Fields, M. Postman & CLASH, Z. Levay",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "One star exploded. Hubble saw it five times.",
+  "highlight": [
+   "five times."
+  ],
+  "slides": [
+   "Look at the four arrows around the golden galaxy. Its gravity bent light from one distant explosion along different paths, giving Hubble four views of the same supernova in 2014.",
+   "Some light took longer to reach us because of the gravity of the surrounding galaxy cluster. Astronomers used a map of the cluster’s mass to predict where to look. In December 2015, a fifth image appeared there."
+  ],
+  "question": "If you could watch one event in space twice, which would you pick?"
+ }
+}
