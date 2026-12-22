@@ -15,5 +15,7 @@
   ],
   "question": "Where would you zoom in first, the violet nebula or a dense star cluster?"
  },
- "post_at": "2026-12-22T18:59:10Z"
+ "post_at": "2026-12-22T19:11:02Z",
+ "retries": 1,
+ "last_error": "2026-12-22T19:01:02.593400+00:00 Exception: Couldn't get KEY_BYTE indices"
 }
