@@ -1,0 +1,18 @@
+{
+ "text": "Two catches, 22 hours apart.\n\nSpaceX caught Super Heavy in Texas on Monday. On Tuesday, Starship came back from orbit. For the first time, the tower caught both stages of the same flight.\n\n📷 A different Super Heavy in Florida · NASA/John Kraus",
+ "image": "image.jpg",
+ "image_alt": "Black-and-white night photo of Super Heavy Booster 24 moving past NASA’s Vehicle Assembly Building in Florida on December 17. A different booster flew Flight 16 in Texas.",
+ "reply_text": "Mission: https://www.spacex.com/launches/starship-flight-16/\nRecovery: https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d\nPhoto: https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Starship’s first double catch took 22 hours",
+  "highlight": [
+   "double catch"
+  ],
+  "slides": [
+   "On December 21, Super Heavy lifted Starship off the pad in Texas, then flew back into the tower’s arms. The photo shows a different Super Heavy on its way to a Florida pad.",
+   "Starship took the long way home. After circling Earth, it returned on December 22 for the second catch. SpaceX had caught each stage before, but never both on the same flight."
+  ],
+  "question": "Which would you rather see from the beach, the booster coming straight back or the ship returning from orbit?"
+ }
+}
