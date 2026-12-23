@@ -228,6 +228,16 @@ Scripts sent Dec 16, 2026 (Dec 16 idea chat):
   - 2026 in Space in 50 Seconds (post Dec 30/31)
 - Dec 16: the 9 older waiting Short scripts were rewritten and re-sent as .txt (earlier .txt files unreachable); Matthew recorded from the Dec 16 versions.
 
+Scripts sent Dec 23, 2026 (Dec 23 idea chat; .txt copies saved in `studio/scripts/2026-12-23/`, so re-send those instead of rewriting):
+- Shorts, waiting for voiceover (slots are suggestions, confirm at queue time):
+  - The Most Famous Photo of Earth Wasn't on the Schedule (Apollo 8 Earthrise; suggested Thu 12/24 17:00, must post by Fri 12/25)
+  - You'll Travel 185 Miles During the New Year's Countdown (suggested Thu 12/31 17:00, must post by Fri 1/1)
+  - We Found Every Part of Life's Battery on an Asteroid (Bennu ATP; suggested Fri 1/1 12:00)
+  - Hubble Is Falling. Who's Going to Catch It? (suggested Mon 1/4 12:00)
+  - We Can Finally See the Solar Wind in 3D (PUNCH; suggested Tue 1/5 12:00)
+  - This Galaxy Grew Up Way Too Fast (Alaknanda; suggested Wed 1/6 12:00)
+- Wed 12/30 17:00 is kept open for "2026 in Space in 50 Seconds".
+
 ## X (Twitter) news posts — @AncientSkies X account (Matthew, Dec 12, 2026)
 - **News only**: no replies to other accounts, no auto-engagement. Real news always comes first.
 - **Slow hours** (Matthew, Dec 12, 2026): no generic fun facts (people have seen them all). Instead offer any mix of: **On this day in space history** (a specific, lesser-known event on today's date, year in the text; several posts are fine if the date has several good events), **deep-cut facts** (things even space fans don't know), and **rare archive footage** (rarely seen NASA film/video clips, trimmed to 20–60 s, credited "🎥 NASA"). Same two-source fact check as news. To find archive video, put `https://images-api.nasa.gov/search?media_type=video&q=<terms>` in a requests/<id>.json `urls` list (one search per file, since every search saves as `search`), then fetch `https://images-api.nasa.gov/asset/<nasa_id>` and a `~small`/`~mobile` MP4 under 60 MB.
