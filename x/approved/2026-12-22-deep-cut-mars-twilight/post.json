@@ -15,5 +15,7 @@
   ],
   "question": "Where would you park a rover to watch the Sun go down, on a crater rim or among the dunes?"
  },
- "post_at": "2026-12-23T01:01:05Z"
+ "post_at": "2026-12-23T01:13:30Z",
+ "retries": 1,
+ "last_error": "2026-12-23T01:03:30.229385+00:00 CouldNotTweet: {'code': 226, 'extensions': {'code': 226, 'kind': 'Permissions', 'name': 'AuthorizationError', 'source': 'Client'}, 'kind': 'Permissions', 'locations': [{'column': 3, 'line': 18}], 'message': \"Authorization: This request looks like it might be automated. To protect our users from spam and other mali"
 }
