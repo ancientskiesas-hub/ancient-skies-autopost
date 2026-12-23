@@ -15,5 +15,5 @@ json.dump([[t, f.replace(R + '/', ''), g] for t, f, g in ev], open(f'{R}/studio/
 inp = ['-i', T + '/v.mp4', '-i', wav]; fl = ['[1:a]aresample=48000,aformat=channel_layouts=mono[v0]']; lb = ['[v0]']
 for i, (t, f, g) in enumerate(ev): inp += ['-i', f]; fl.append(f'[{i+2}:a]aresample=48000,aformat=channel_layouts=mono,volume={g}dB,adelay={int(t*1000)}:all=1[s{i}]'); lb.append(f'[s{i}]')
 fl.append(''.join(lb) + f'amix=inputs={len(lb)}:normalize=0:duration=longest,alimiter=limit=0.9:level=false,loudnorm=I=-14.5:TP=-1:LRA=11,aresample=48000,aformat=channel_layouts=stereo,apad[a]')
-run('ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fl), '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out)
+run('ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fl), '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-maxrate', '12M', '-bufsize', '24M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out)
 print(len(fs), 'chunks', subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,duration,nb_frames,width,height', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout, os.path.getsize(out) / 1e6, 'MB', len(ev), 'sfx')
