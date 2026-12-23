@@ -1,0 +1,18 @@
+{
+ "text": "How long can a sunset linger on Mars? Rovers have caught a faint glow up to two hours after the Sun disappeared.\n\nDust high above the dark ground still catches sunlight and scatters it back down.\n\n📷 Spirit, 2005 · NASA/JPL/Texas A&M/Cornell",
+ "image": "image.jpg",
+ "image_alt": "Spirit rover mosaic in slightly exaggerated colors. A tiny white Sun touches the dark rim of Gusev Crater beneath a blue glow fading into a dusty pink sky.",
+ "reply_text": "Source: https://www.jpl.nasa.gov/images/pia07997-a-moment-frozen-in-time/\nhttps://www.nasa.gov/image-article/sunset-mars/",
+ "card": {
+  "tag": "DEEP CUT",
+  "headline": "Twilight on Mars can last two hours",
+  "highlight": [
+   "two hours"
+  ],
+  "slides": [
+   "In 2005, NASA kept Spirit awake a little longer to photograph sunset at Gusev Crater. Scientists use views like this to figure out how high the dust reaches.",
+   "The ground slips into shadow first. High overhead, dust grains still catch sunlight and scatter it toward the surface. Other photos show a faint glow up to two hours after sunset."
+  ],
+  "question": "Where would you park a rover to watch the Sun go down, on a crater rim or among the dunes?"
+ }
+}
