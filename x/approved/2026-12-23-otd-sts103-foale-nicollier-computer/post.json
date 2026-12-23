@@ -6,11 +6,14 @@
  "card": {
   "tag": "ON THIS DAY",
   "headline": "1999: Two astronauts spent 8 hours giving Hubble a new brain",
-  "highlight": ["new brain"],
+  "highlight": [
+   "new brain"
+  ],
   "slides": [
    "On December 23, 1999, Michael Foale and Claude Nicollier stepped outside Discovery during the third Hubble servicing mission. Their spacewalk lasted 8 hours and 10 minutes.",
    "They installed a new, more powerful 486 computer and replaced one of Hubble's three fine guidance sensors, the units that help the telescope point steadily at its targets."
   ],
   "question": "If you could fix one thing on a spacecraft in orbit, what would it be?"
- }
+ },
+ "post_at": "2026-12-23T21:50:16Z"
 }

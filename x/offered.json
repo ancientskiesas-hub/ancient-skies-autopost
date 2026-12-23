@@ -763,6 +763,7 @@
  {
   "slug": "2026-12-23-otd-sts103-foale-nicollier-computer",
   "offered_at": "2026-12-23T20:54:02Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-23T21:50:16Z"
  }
 ]
