@@ -757,6 +757,7 @@
  {
   "slug": "2026-12-23-lro-fuel-2040",
   "offered_at": "2026-12-23T18:00:40Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-23T18:55:36Z"
  }
 ]
