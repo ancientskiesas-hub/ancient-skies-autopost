@@ -24,6 +24,9 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
    - Posts at `post_at` to YouTube + Facebook + Instagram, records the IDs in `uploaded.json`, then moves the folder to `queue/posted/`.
 
 ## Video defaults (apply to EVERY video unless Matthew says otherwise)
+**Model to use (Matthew, Dec 23, 2026)**
+- Use **Claude Opus 5.6** (`claude-opus-5-6`) for all Ancient Skies pipeline work from now on: ideas, scripts, scenes, review and packaging. If a session is running on another model, tell him in one line before building.
+
 **Script**
 - Hook grabs attention in the first second but is strictly true: no clickbait. It sounds human (no AI-ish phrasing), makes a promise the script pays off, and never confuses anyone. No flat label-style openers.
 - Laid-back, curious tone, like talking with a friend; never know-it-all.
@@ -33,6 +36,11 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Humor (Matthew, Dec 9, 2026): a savage, edgy but never cancelable joke in the hook works well on an educational channel. Use it on a script or two per batch only where it fits naturally; never force it.
 
 **Blender (required)**
+- **Every scene is completely modeled (Matthew, Dec 23, 2026: "I want all scenes to be completely modeled moving forward")**. This applies to every scene of every Short and long-form, every time.
+  - Everything in the shot is a finished 3D model: the main subject, the supporting objects and the surroundings (ground, terrain, buildings, spacecraft, planets).
+  - No flat cut-outs, picture cards standing in for objects, bare placeholder shapes, half-built props or empty backdrops.
+  - Before sending stills, check every scene for anything not modeled, and finish it first.
+  - Real photos (see the Real images rule) and on-screen text, captions and cards still work as before; a photo never replaces modeling a scene.
 - Build every scene in the Blender workspace: models, materials, lighting and scene layout are made in Blender (`pip install bpy --break-system-packages`, then follow `studio/blender_assets.py`, which builds detailed props with real PBR materials and exports GLBs). NASA 3D models are loaded and lit there too.
 - Rendering:
   - Shorts: built in Blender, rendered with the browser renderer (studio/render.py), as Matthew chose on Nov 12, 2026.
