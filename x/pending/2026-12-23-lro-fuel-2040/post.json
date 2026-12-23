@@ -1,0 +1,18 @@
+{
+ "text": "NASA's Lunar Reconnaissance Orbiter no longer fires thrusters to manage its reaction wheels. It now reorients itself using sunlight and the Moon's gravity instead.\n\nWith 20 pounds of fuel left, it could last until about 2040. The mission was planned for 3 years.\n\n🎨 NASA Goddard",
+ "image": "image.jpg",
+ "image_alt": "Artist's concept of NASA's Lunar Reconnaissance Orbiter above the gray, cratered surface of the Moon, with blue solar panels, a gold-wrapped body and a white dish antenna on a boom.",
+ "reply_text": "Source: https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "A Moon orbiter just learned to stretch one tank of fuel until 2040",
+  "highlight": [
+   "until 2040"
+  ],
+  "slides": [
+   "LRO used to fire thrusters about every 18 days to manage its reaction wheels, which used about 4 pounds of fuel a year. Now the spacecraft reorients itself, using sunlight and the Moon's gravity, so the wheels can unwind.",
+   "Roughly 20 pounds of fuel remain. NASA says that could last until about 2040, though aging hardware could shorten its life. LRO was planned as a 3-year mission."
+  ],
+  "question": "What would you most want a Moon orbiter to keep photographing for the next 15 years?"
+ }
+}
