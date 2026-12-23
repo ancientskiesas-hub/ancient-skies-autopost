@@ -4,7 +4,7 @@
 const v = new URLSearchParams(location.search).get('v');
 const mod = await import(`./scenes/${v}.js`);
 const caps = await (await fetch(`timing/${mod.CAPS}_caps.json`)).json();
-const cfg = await mod.config(caps);
+let cfg; try { cfg = await mod.config(caps); } catch (e) { window.err = String(e) + e.stack; throw e; }
 const E = await import(mod.ENGINE || './engine.js');
 try { await E.setup(cfg); } catch (e) { window.err = String(e) + e.stack; }
 </script></body></html>

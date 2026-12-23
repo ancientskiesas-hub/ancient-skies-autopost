@@ -23,3 +23,9 @@ export function waterBall(radius) {
   g.add(E.atmosphere(radius * 1.06, 0x4aa8ff, 5, 0.5));
   return g;
 }
+
+// start time of a spoken phrase, matched word by word across caption chunks (punctuation and case ignored)
+export function finder(caps) {
+  const cl = (x) => x.toLowerCase().replace(/[\u2019]/g, "'").replace(/[^a-z0-9'%-]/g, ''); const ws = []; for (const c of caps) for (const w of c.words) ws.push({ w: cl(w.w), t: w.t });
+  return (p, after = -1) => { const q = p.split(/\s+/).map(cl); for (let i = 0; i + q.length <= ws.length; i++) if (ws[i].t >= after && q.every((x, j) => ws[i + j].w === x)) return ws[i].t; throw new Error('phrase not found: ' + p); };
+}
