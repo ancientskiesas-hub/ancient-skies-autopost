@@ -771,5 +771,10 @@
   "offered_at": "2026-12-24T16:10:23Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-24T17:06:42Z"
+ },
+ {
+  "slug": "2026-12-24-otd-apollo8-christmas-eve",
+  "offered_at": "2026-12-24T19:54:33Z",
+  "status": "offered"
  }
 ]

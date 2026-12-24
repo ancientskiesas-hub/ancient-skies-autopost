@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 1968, three astronauts went live from lunar orbit on Christmas Eve. Frank Borman, Jim Lovell and Bill Anders took turns reading the first 10 verses of Genesis, with an estimated billion people in 64 countries tuned in.\n\n📷 NASA",
+ "image": "image.jpg",
+ "image_alt": "The blue-and-white Earth hangs above the gray, cratered surface of the Moon against black space, photographed by Apollo 8 astronauts in lunar orbit.",
+ "reply_text": "Source: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "1968: A billion people heard Christmas Eve from the Moon",
+  "highlight": [
+   "Christmas Eve"
+  ],
+  "slides": [
+   "On December 24, 1968, the Apollo 8 crew began their ninth trip around the Moon with a live TV broadcast. It lasted 27 minutes. NASA estimates about one billion people in 64 countries were tuned in.",
+   "Anders, Lovell and Borman closed the broadcast by taking turns reading the first 10 verses of Genesis. Borman ended with a wish for everyone on the good Earth."
+  ],
+  "question": "What's the most memorable space photo you've ever seen?"
+ }
+}
