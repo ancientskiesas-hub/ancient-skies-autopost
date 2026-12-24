@@ -37,6 +37,8 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 
 **Blender (required)**
 - **Every scene is completely modeled (Matthew, Dec 23, 2026: "I want all scenes to be completely modeled moving forward")**. This applies to every scene of every Short and long-form, every time.
+  - Real photos and footage can stay real pictures, same as before (Matthew, Dec 23, 2026: "anything with real pictures can stay as real pictures"). Everything else is a 3D model.
+  - Tools: `studio/bl_kit.py` (Blender helpers), `studio/scenes/short_kit.js` + `orbit_kit.js` (scene helpers), `studio/finish_short.py` (joins chunks, adds click/whooshes, levels sound, keeps the file under GitHub's 100 MB limit), `studio/flash_scan.py` (finds black-box and white-flash frames; run it on every finished video, contact sheets miss single frames).
   - Everything in the shot is a finished 3D model: the main subject, the supporting objects and the surroundings (ground, terrain, buildings, spacecraft, planets).
   - No flat cut-outs, picture cards standing in for objects, bare placeholder shapes, half-built props or empty backdrops.
   - Before sending stills, check every scene for anything not modeled, and finish it first.
@@ -198,6 +200,7 @@ Scripts sent Dec 15, 2026 (Dec 15 idea chat, picked Tue Dec 15):
 - Dec 15: Matthew asked for every still-unrecorded script to be re-sent. The 6 long-form docs were exported to .txt and re-sent. The 5 Dec 14 Shorts were rewritten fresh and re-sent, because the Dec 14 chat's .txt files weren't reachable; record from the Dec 15 versions.
 
 - Received (being built):
+  - Dec 23: voiceovers in for all six Dec 23 Shorts (Apollo 8, New Year's 185 miles, Bennu, Hubble falling, Solar wind, Alaknanda). Videos finished and sent the same day. **Waiting for his approval, then Gemini thumbnails; nothing queued yet.** Titles/descriptions/captions: `studio/scripts/2026-12-23/posting_text.txt`. Rendered chunks are on the `render/<scene>` branches (scenes apollo8, newyear, bennu, hubble, solarwind, alaknanda); rebuild with `studio/finish_short.py` (New Year's chunk 8 and Hubble chunks 1, 2, 3, 4, 8 must be re-rendered from main first, the branch copies are older).
   - Dec 17: all 9 Dec 16 Shorts APPROVED with Gemini thumbnails and QUEUED (CT): Ursids Mon 12/21 17:00 · Jupiter shadows Tue 12/22 12:00 · Reindeer Fri 12/25 12:00 · Europa Clipper Mon 12/28 12:00 · Saturn vs Hubble Mon 12/28 17:00 · Black hole pair Tue 12/29 12:00 · Dead galaxy Tue 12/29 17:00 · Perihelion Wed 12/30 12:00 · Algol Thu 12/31 12:00. Fri 12/25 17:00 held for Planet Parade. (bh_pair.js shader fixed Dec 17: unclamped pow() made NaN black tiles under bloom; both bh_pair and dead_galaxy re-rendered clean.)
   - Dec 16 (00:17 CT): voiceovers for Planet X2 (Short), Why Hubble Can't See the Flag on the Moon (Short; Matthew skipped the outro CTA line on purpose and asked for a "Source: trust me bro" joke with the vine boom), The Longest Night (long-form, must post before Mon 12/21) and Voyager (long-form). Building now.
   - Dec 16: all four APPROVED by Matthew. Voyager queued Thu 12/24 15:00 CT (parts on media/voyager). Longest Night queued Sat 12/19 15:00 CT (Matthew OK'd Saturday). Planet X2 queued Fri 12/18 12:00 CT, Hubble flags Fri 12/18 17:00 CT. All with Gemini thumbnails.
@@ -229,13 +232,8 @@ Scripts sent Dec 16, 2026 (Dec 16 idea chat):
 - Dec 16: the 9 older waiting Short scripts were rewritten and re-sent as .txt (earlier .txt files unreachable); Matthew recorded from the Dec 16 versions.
 
 Scripts sent Dec 23, 2026 (Dec 23 idea chat; .txt copies saved in `studio/scripts/2026-12-23/`, so re-send those instead of rewriting):
-- Shorts, waiting for voiceover (slots are suggestions, confirm at queue time):
-  - The Most Famous Photo of Earth Wasn't on the Schedule (Apollo 8 Earthrise; suggested Thu 12/24 17:00, must post by Fri 12/25)
-  - You'll Travel 185 Miles During the New Year's Countdown (suggested Thu 12/31 17:00, must post by Fri 1/1)
-  - We Found Every Part of Life's Battery on an Asteroid (Bennu ATP; suggested Fri 1/1 12:00)
-  - Hubble Is Falling. Who's Going to Catch It? (suggested Mon 1/4 12:00)
-  - We Can Finally See the Solar Wind in 3D (PUNCH; suggested Tue 1/5 12:00)
-  - This Galaxy Grew Up Way Too Fast (Alaknanda; suggested Wed 1/6 12:00)
+- Shorts, waiting for voiceover: none (all six received Dec 23, see Received). Slots below are suggestions, confirm at queue time:
+  - Apollo 8 Earthrise Thu 12/24 17:00 (3rd post that day, needs his OK) · New Year's 185 miles Thu 12/31 17:00 · Bennu Fri 1/1 12:00 · Hubble Mon 1/4 12:00 · Solar wind Tue 1/5 12:00 · Alaknanda Wed 1/6 12:00
 - Wed 12/30 17:00 is kept open for "2026 in Space in 50 Seconds".
 
 ## X (Twitter) news posts — @AncientSkies X account (Matthew, Dec 12, 2026)

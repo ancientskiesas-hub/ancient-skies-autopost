@@ -5,6 +5,7 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
 export const W = 1080, H = 1920, FPS = 30;
@@ -327,7 +328,9 @@ export async function setup(cfg) {
   const composer = new EffectComposer(gl);
   const rp = new RenderPass(new THREE.Scene(), new THREE.PerspectiveCamera());
   const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.6, 0.5, 0.85);
-  composer.addPass(rp); composer.addPass(bloom); composer.addPass(new OutputPass());
+  // one bad (NaN/inf) pixel turns into a big black box once bloom blurs it, so patch those from a neighbour first
+  const clean = new ShaderPass({ uniforms: { tDiffuse: { value: null } }, vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }', fragmentShader: 'uniform sampler2D tDiffuse; varying vec2 vUv; bool bad(vec4 c){ return any(isnan(c)) || any(isinf(c)); } void main(){ vec4 c = texture2D(tDiffuse, vUv); if (bad(c)) { vec2 p = vec2(2./1080., 0.); vec4 a = texture2D(tDiffuse, vUv + p), b = texture2D(tDiffuse, vUv - p); c = !bad(a) ? a : (!bad(b) ? b : vec4(0., 0., 0., 1.)); } gl_FragColor = c; }' });
+  composer.addPass(rp); composer.addPass(clean); composer.addPass(bloom); composer.addPass(new OutputPass());
   const tmp = document.createElement('canvas'); tmp.width = W; tmp.height = H; const tctx = tmp.getContext('2d');
   // build all shots
   for (const s of cfg.shots) { s.obj = await s.build(); }

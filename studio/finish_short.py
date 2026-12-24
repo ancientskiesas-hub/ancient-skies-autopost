@@ -7,6 +7,7 @@ R = '/home/claude/ancient-skies-autopost'; run = lambda *a, **k: subprocess.run(
 run('git', '-C', R, 'fetch', '-q', 'origin', f'+render/{sc}:refs/remotes/origin/render/{sc}')
 names = subprocess.run(['git', '-C', R, 'ls-tree', '-r', '--name-only', f'origin/render/{sc}'], capture_output=True, text=True).stdout.split()
 for n in sorted(names): open(f'{T}/{os.path.basename(n)}', 'wb').write(subprocess.run(['git', '-C', R, 'show', f'origin/render/{sc}:{n}'], capture_output=True).stdout)
+for o in glob.glob(f'/home/claude/w/ov_{sc}/c*.mp4'): shutil.copy(o, T)   # locally re-rendered chunks win
 fs = sorted(glob.glob(T + '/c*.mp4')); open(T + '/l.txt', 'w').write(''.join(f"file '{f}'\n" for f in fs)); run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', T + '/l.txt', '-c', 'copy', T + '/v.mp4')
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']); g = b.new_page(); g.goto(f'http://127.0.0.1:8765/video.html?v={sc}'); g.wait_for_function('window.__sfx || window.err', timeout=300000); sfx = sorted(set(g.evaluate('window.__sfx'))); b.close()
