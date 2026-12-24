@@ -769,6 +769,7 @@
  {
   "slug": "2026-12-24-otd-ariane-first-launch",
   "offered_at": "2026-12-24T16:10:23Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-24T17:06:42Z"
  }
 ]
