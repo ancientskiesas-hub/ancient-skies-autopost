@@ -15,5 +15,7 @@
   ],
   "question": "What's the longest you've ever waited for a launch to finally happen?"
  },
- "post_at": "2026-12-24T17:06:42Z"
+ "post_at": "2026-12-24T17:19:00Z",
+ "retries": 1,
+ "last_error": "2026-12-24T17:09:00.250980+00:00 CouldNotTweet: {'code': 344, 'extensions': {'code': 344, 'kind': 'Permissions', 'name': 'AuthorizationError', 'source': 'Client'}, 'kind': 'Permissions', 'locations': [{'column': 3, 'line': 18}], 'message': 'Authorization: You have reached your daily limit for sending Tweets and messages. Please try again later. ("
 }
