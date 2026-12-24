@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 1979, Europe's first Ariane rocket lifted off from Kourou, French Guiana.\n\nIt took three tries: halted on December 15 and again on December 23, it finally flew on Christmas Eve, carrying a capsule that sent engineering data back to Earth.\n\n📷 ESA",
+ "image": "image.jpg",
+ "image_alt": "The first Ariane rocket, a slim white launcher, climbs through thick clouds on a pillar of exhaust shortly after liftoff from Kourou, French Guiana, in 1979.",
+ "reply_text": "Source: https://www.esa.int/About_Us/ESA_history/History_Ariane_L01_1979",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "1979: Europe's first Ariane rocket needed three tries to leave the ground",
+  "highlight": [
+   "three tries"
+  ],
+  "slides": [
+   "On December 24, 1979, the first Ariane lifted off from Europe's Spaceport in Kourou, French Guiana. A first attempt on December 15 was halted, and a second on December 23 was postponed.",
+   "The test flight carried a technology capsule that sent engineering data about the flight back to Earth. Ariane went on to become Europe's own way of launching satellites."
+  ],
+  "question": "What's the longest you've ever waited for a launch to finally happen?"
+ }
+}
