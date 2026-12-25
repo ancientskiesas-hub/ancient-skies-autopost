@@ -781,11 +781,13 @@
  {
   "slug": "2026-12-25-snow-angel-s106",
   "offered_at": "2026-12-25T15:03:48Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-25T16:01:25Z"
  },
  {
   "slug": "2026-12-25-otd-skylab4-christmas-eva",
   "offered_at": "2026-12-25T15:03:48Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-25T16:01:25Z"
  }
 ]
