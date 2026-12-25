@@ -87,6 +87,26 @@ def get_frames(self, response=None):
     return frames or response.select("[id^='loading-x-anim']")
 
 
+_orig_migration = tx.handle_x_migration
+
+
+async def handle_x_migration_anon(session, headers):
+    """Dec 25, 2026: with the login cookies, x.com now returns an app shell with no loading-animation SVGs
+    (diag: 'all anim ids: []'), so the transaction id can't be built. The build-wide key/frames are the same on
+    the public page, so read them from a cookie-less request."""
+    import httpx
+    try:
+        async with httpx.AsyncClient(follow_redirects=True, timeout=30) as anon:
+            page = await _orig_migration(anon, headers)
+        if page.select("svg[id^='loading-x-anim-']"):
+            return page
+        print("anonymous x.com page had no animation frames; using the logged-in page")
+    except Exception as e:
+        print(f"anonymous x.com lookup failed ({type(e).__name__}: {e}); using the logged-in page")
+    return await _orig_migration(session, headers)
+
+
 def apply():
+    tx.handle_x_migration = handle_x_migration_anon
     tx.ClientTransaction.get_indices = get_indices
     tx.ClientTransaction.get_frames = get_frames

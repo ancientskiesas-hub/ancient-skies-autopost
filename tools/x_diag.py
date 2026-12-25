@@ -11,7 +11,8 @@ async def main():
     client = Client("en-US")
     client.set_cookies({"auth_token": os.environ["X_AUTH_TOKEN"], "ct0": os.environ["X_CT0"]})
     import bs4
-    from twikit.x_client_transaction.utils import handle_x_migration
+    from twikit.x_client_transaction import transaction as _tx
+    handle_x_migration = _tx.handle_x_migration
     page = await handle_x_migration(client.http, {"User-Agent": client._user_agent, "Referer": "https://x.com"})
     for f in page.select("svg[id^='loading-x-anim-']")[:1]:
         print("frame", f.get("id"), "children:", [c.name for c in f.children])
