@@ -1,0 +1,16 @@
+{
+  "text": "Five years ago today, on Christmas morning, Webb rode an Ariane 5 out of French Guiana. The launch was so precise it saved fuel, stretching the telescope's expected life from 10 years to about 20. 🎄🔭\n\n📷 NASA/Chris Gunn",
+  "image": "image.jpg",
+  "image_alt": "An Ariane 5 rocket carrying the James Webb Space Telescope lifts off from Kourou, French Guiana, on Christmas Day 2021, with a bright flame beneath it and the ESA logo on the launch building.",
+  "reply_text": "Source: https://science.nasa.gov/asset/webb/webb-5-years-since-launch/ and https://www.esa.int/Science_Exploration/Space_Science/Webb/One_year_ago_a_perfect_launch_for_the_James_Webb_Space_Telescope",
+  "card": {
+    "tag": "ON THIS DAY",
+    "headline": "Five years ago, Webb launched on Christmas Day and changed astronomy",
+    "highlight": ["Christmas Day"],
+    "slides": [
+      "On December 25, 2021, an Ariane 5 rocket lifted the James Webb Space Telescope off from Europe's spaceport in Kourou, French Guiana. The rocket let go of Webb about 1,400 km above Earth.",
+      "The launch was so accurate that Webb's first course-correction burn was much shorter than planned. The saved fuel changed the outlook from a 10-year mission to about 20 years."
+    ],
+    "question": "What's the best Webb image you've seen so far?"
+  }
+}
