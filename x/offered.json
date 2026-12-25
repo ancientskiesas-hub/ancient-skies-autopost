@@ -793,6 +793,7 @@
  {
   "slug": "2026-12-25-otd-webb-launch-5yr",
   "offered_at": "2026-12-25T19:57:57Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-25T20:56:43Z"
  }
 ]

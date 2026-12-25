@@ -6,11 +6,14 @@
   "card": {
     "tag": "ON THIS DAY",
     "headline": "Five years ago, Webb launched on Christmas Day and changed astronomy",
-    "highlight": ["Christmas Day"],
+    "highlight": [
+      "Christmas Day"
+    ],
     "slides": [
       "On December 25, 2021, an Ariane 5 rocket lifted the James Webb Space Telescope off from Europe's spaceport in Kourou, French Guiana. The rocket let go of Webb about 1,400 km above Earth.",
       "The launch was so accurate that Webb's first course-correction burn was much shorter than planned. The saved fuel changed the outlook from a 10-year mission to about 20 years."
     ],
     "question": "What's the best Webb image you've seen so far?"
-  }
+  },
+  "post_at": "2026-12-25T20:56:43Z"
 }
