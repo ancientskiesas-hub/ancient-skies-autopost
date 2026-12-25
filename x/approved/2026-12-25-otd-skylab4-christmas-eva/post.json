@@ -15,5 +15,7 @@
   ],
   "question": "What's the most unusual place you've spent a holiday?"
  },
- "post_at": "2026-12-25T16:16:25Z"
+ "post_at": "2026-12-25T16:32:52Z",
+ "retries": 1,
+ "last_error": "2026-12-25T16:22:52.349186+00:00 Exception: Couldn't get KEY_BYTE indices"
 }
