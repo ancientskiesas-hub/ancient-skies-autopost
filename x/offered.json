@@ -245,14 +245,14 @@
   "offered_at": "2026-12-15T18:03:00Z",
   "status": "approved",
   "approved": "2026-12-15T18:39:03Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-15-otd-gemini6a-rendezvous",
   "offered_at": "2026-12-15T18:03:00Z",
   "status": "approved",
   "approved": "2026-12-15T18:39:03Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-15-ballistic-mixing-monster-star",
@@ -301,14 +301,14 @@
   "offered_at": "2026-12-16T14:55:19Z",
   "status": "approved",
   "approved": "2026-12-16T14:59:01Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-16-otd-voyager1-termination-shock",
   "offered_at": "2026-12-16T14:55:19Z",
   "status": "approved",
   "approved": "2026-12-16T14:59:01Z",
-  "note": "Matthew 👍 (both)"
+  "note": "Matthew \ud83d\udc4d (both)"
  },
  {
   "slug": "2026-12-16-otd-curiosity-methane-spike",
@@ -777,5 +777,15 @@
   "offered_at": "2026-12-24T19:54:33Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-24T20:50:05Z"
+ },
+ {
+  "slug": "2026-12-25-snow-angel-s106",
+  "offered_at": "2026-12-25T15:03:48Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-25-otd-skylab4-christmas-eva",
+  "offered_at": "2026-12-25T15:03:48Z",
+  "status": "offered"
  }
 ]
