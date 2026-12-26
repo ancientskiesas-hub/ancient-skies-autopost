@@ -1,0 +1,19 @@
+{
+ "text": "A stuck clamp stalled the space station's cooling pump swap, so NASA moved the next spacewalk to no earlier than Sunday, Dec. 27, 7:30 a.m. EST.\n\nAnil Menon and Joshua Kutryk go back out. The crew is safe and the other cooling loop is working. 🛠️\n\n📷 NASA",
+ "image": "image.jpg",
+ "image_alt": "A spacewalking astronaut in a white suit with red stripes works among trusses and equipment on the outside of the International Space Station.",
+ "reply_text": "Source: https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "A stuck clamp just delayed the space station's emergency pump repair",
+  "highlight": [
+   "stuck clamp"
+  ],
+  "slides": [
+   "On Dec. 21, one of the station's two external cooling loops shut down unexpectedly. The crew is safe, and the other loop is working normally.",
+   "During the Dec. 24 spacewalk, astronauts Anil Menon and Joshua Kutryk couldn't remove a stuck clamp on the failed pump. Engineers on the ground are working on a plan, and the next spacewalk is set for no earlier than Sunday, Dec. 27."
+  ],
+  "question": "Would you take a spacewalk to fix something, if you could?"
+ },
+ "post_at": "2026-12-26T00:00:00Z"
+}
