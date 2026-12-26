@@ -1,0 +1,18 @@
+{
+ "text": "Curiosity is now the longest-operating spacecraft on the surface of another world 🤖\n\nOn Dec. 23 it hit sol 5,112 on Mars, one day past Opportunity. It marked the moment with its first selfie in five years, stitched from 57 images.\n\n📷 NASA/JPL-Caltech/MSSS",
+ "image": "image.jpg",
+ "image_alt": "A dusty Curiosity rover selfie on Mars in a valley, with a butte behind it and the hazy rim of Gale Crater on the horizon.",
+ "reply_text": "Source: https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Curiosity just became the longest-working rover ever on Mars",
+  "highlight": [
+   "longest-working"
+  ],
+  "slides": [
+   "On Dec. 23, 2026, Curiosity reached its 5,112th Martian day, or sol, one more than NASA's Opportunity rover. That makes it the longest-operating mission on the surface of another world.",
+   "To celebrate, Curiosity took its first selfie in five years. It needed 57 images from the arm camera, and each one required an arm movement. Engineers kept wear on the arm's brakes low by planning the motions carefully."
+  ],
+  "question": "What would you ask a rover that has worked on Mars for 14 years?"
+ }
+}

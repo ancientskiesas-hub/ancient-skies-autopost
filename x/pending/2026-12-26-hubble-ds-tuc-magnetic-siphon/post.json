@@ -1,0 +1,18 @@
+{
+ "text": "Hubble found a planet whose air is falling the wrong way.\n\nGas leaking from DS Tucanae A b, a Neptune-sized world 140 light-years away, streams toward its young star at 60–250 miles per second, likely funneled by the star's magnetic field.\n\n🎨 NASA, ESA, Ralf Crawford (STScI)",
+ "image": "image.jpg",
+ "image_alt": "Artist's concept of a planet close to its star, with gas torn from the planet flowing along curved magnetic field lines toward the star's poles.",
+ "reply_text": "Source: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Hubble caught a planet's atmosphere being siphoned into its own star",
+  "highlight": [
+   "siphoned"
+  ],
+  "slides": [
+   "DS Tucanae A b is a warm, Neptune-sized planet that orbits a young, Sun-like star every eight days. The star is about 140 light-years from Earth.",
+   "Hubble saw hydrogen flowing toward the star at 60 to 250 miles per second. The team thinks the star's magnetic field is capturing the planet's escaping atmosphere. The finding was published in Nature Astronomy."
+  ],
+  "question": "Which would you rather visit: a planet losing its air or one with rings?"
+ }
+}

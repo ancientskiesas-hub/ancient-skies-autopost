@@ -795,5 +795,15 @@
   "offered_at": "2026-12-25T19:57:57Z",
   "status": "auto_approved",
   "auto_approved": "2026-12-25T20:56:43Z"
+ },
+ {
+  "slug": "2026-12-26-curiosity-longest-operating-selfie",
+  "offered_at": "2026-12-26T14:57:11Z",
+  "status": "offered"
+ },
+ {
+  "slug": "2026-12-26-hubble-ds-tuc-magnetic-siphon",
+  "offered_at": "2026-12-26T14:57:11Z",
+  "status": "offered"
  }
 ]
