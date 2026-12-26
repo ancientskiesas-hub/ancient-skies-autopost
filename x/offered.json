@@ -799,11 +799,13 @@
  {
   "slug": "2026-12-26-curiosity-longest-operating-selfie",
   "offered_at": "2026-12-26T14:57:11Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-26T15:54:26Z"
  },
  {
   "slug": "2026-12-26-hubble-ds-tuc-magnetic-siphon",
   "offered_at": "2026-12-26T14:57:11Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-26T15:54:26Z"
  }
 ]
