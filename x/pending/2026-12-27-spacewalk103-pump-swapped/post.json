@@ -1,0 +1,18 @@
+{
+ "text": "Spacewalk number two got it done. Anil Menon and Joshua Kutryk spent 6 hours 9 minutes outside the station, pulled the failed cooling pump and bolted in the spare. Its fluid lines get hooked up on a third spacewalk, no earlier than Dec. 29. 🛠️\n\n📷 NASA",
+ "image": "image.jpg",
+ "image_alt": "NASA astronaut Anil Menon floats at the end of the Canadarm2 robotic arm, holding a pump module, above clouds over the South Atlantic Ocean.",
+ "reply_text": "Source: https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Spacewalkers swapped the space station's failed cooling pump for the spare",
+  "highlight": [
+   "cooling pump"
+  ],
+  "slides": [
+   "Astronauts Anil Menon and Joshua Kutryk spent 6 hours 9 minutes outside the station. They took out the failed pump module and bolted the spare in its place.",
+   "The spare's four fluid lines still need connecting. NASA says a third spacewalk is planned for no earlier than Tuesday, Dec. 29."
+  ],
+  "question": "What would be the hardest part of working in a spacesuit for six hours?"
+ }
+}
