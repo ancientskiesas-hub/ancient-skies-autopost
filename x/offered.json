@@ -829,6 +829,7 @@
   {
     "slug": "2026-12-27-spacewalk103-pump-swapped",
     "offered_at": "2026-12-27T19:53:35Z",
-    "status": "offered"
+    "status": "auto_approved",
+    "auto_approved": "2026-12-27T20:52:37Z"
   }
 ]
