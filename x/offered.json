@@ -837,5 +837,10 @@
     "offered_at": "2026-12-28T15:05:20Z",
     "status": "auto_approved",
     "auto_approved": "2026-12-28T15:59:28Z"
+  },
+  {
+    "slug": "2026-12-28-otd-giove-a-launch",
+    "offered_at": "2026-12-28T20:57:39Z",
+    "status": "offered"
   }
 ]

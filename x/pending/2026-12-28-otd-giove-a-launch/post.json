@@ -1,0 +1,16 @@
+{
+ "text": "On this day in 2005, GIOVE-A lifted off from Baikonur on a Soyuz rocket: Europe's first Galileo navigation satellite. The 600 kg test craft secured Galileo's radio frequencies and flew a prototype atomic clock. 🛰️\n\n📷 ESA",
+ "image": "image.jpg",
+ "image_alt": "A Soyuz rocket climbs on a bright flame above a snowy plain at Baikonur, with a cloud of exhaust smoke near the launch pad below.",
+ "reply_text": "Source: https://www.esa.int/ESA_Multimedia/Images/2025/12/GIOVE-A_launch_2005",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "2005: Europe launched its first Galileo satellite to test a new GPS rival",
+  "highlight": ["Galileo"],
+  "slides": [
+   "On December 28, 2005, a Soyuz-Fregat rocket launched GIOVE-A from Baikonur in Kazakhstan. The 600 kg satellite was built by Surrey Satellite Technology in the UK.",
+   "Its job was to secure Galileo's radio frequencies, test key navigation technologies and carry a prototype rubidium atomic clock. Its first signal from space came on January 12, 2006."
+  ],
+  "question": "Do you remember the first time you used satellite navigation?"
+ }
+}
