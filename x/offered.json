@@ -843,5 +843,10 @@
     "offered_at": "2026-12-28T20:57:39Z",
     "status": "auto_approved",
     "auto_approved": "2026-12-28T21:55:32Z"
+  },
+  {
+    "slug": "2026-12-28-otd-galileo-neptune",
+    "offered_at": "2026-12-28T23:01:53Z",
+    "status": "offered"
   }
 ]

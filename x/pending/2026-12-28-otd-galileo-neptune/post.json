@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 1612, Galileo sketched a faint \"star\" near Jupiter in his notes. It was Neptune, a planet nobody knew existed yet. It took until 1846 for anyone to recognize it as one. 🔭\n\n📷 NASA/JPL",
+ "image": "image.jpg",
+ "image_alt": "Neptune in deep blue, photographed by Voyager 2, with the dark oval of the Great Dark Spot and bright white clouds near its center.",
+ "reply_text": "Source: https://www.space.com/26972-neptune-planet-discovery-skywatching.html",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "1612: Galileo drew Neptune in his notes, 234 years before anyone knew it was a planet",
+  "highlight": [
+   "Neptune"
+  ],
+  "slides": [
+   "On December 28, 1612, Galileo pointed his telescope at Jupiter and plotted a faint point of light nearby. He recorded it as an ordinary fixed star.",
+   "Neptune was only recognized as a planet in 1846, when Johann Galle found it where Urbain Le Verrier's calculations predicted. Voyager 2 flew past it in 1989 and took this view."
+  ],
+  "question": "If you could have looked through Galileo's telescope for one night, what would you check first?"
+ }
+}
