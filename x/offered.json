@@ -831,5 +831,10 @@
     "offered_at": "2026-12-27T19:53:35Z",
     "status": "auto_approved",
     "auto_approved": "2026-12-27T20:52:37Z"
+  },
+  {
+    "slug": "2026-12-28-artemis3-short-stack-rollout",
+    "offered_at": "2026-12-28T15:05:20Z",
+    "status": "offered"
   }
 ]
