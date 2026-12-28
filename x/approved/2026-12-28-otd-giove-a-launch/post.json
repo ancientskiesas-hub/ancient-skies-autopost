@@ -6,11 +6,14 @@
  "card": {
   "tag": "ON THIS DAY",
   "headline": "2005: Europe launched its first Galileo satellite to test a new GPS rival",
-  "highlight": ["Galileo"],
+  "highlight": [
+   "Galileo"
+  ],
   "slides": [
    "On December 28, 2005, a Soyuz-Fregat rocket launched GIOVE-A from Baikonur in Kazakhstan. The 600 kg satellite was built by Surrey Satellite Technology in the UK.",
    "Its job was to secure Galileo's radio frequencies, test key navigation technologies and carry a prototype rubidium atomic clock. Its first signal from space came on January 12, 2006."
   ],
   "question": "Do you remember the first time you used satellite navigation?"
- }
+ },
+ "post_at": "2026-12-28T21:55:32Z"
 }
