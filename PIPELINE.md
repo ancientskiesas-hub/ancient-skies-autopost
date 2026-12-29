@@ -219,21 +219,32 @@ Scripts sent Dec 15, 2026 (Dec 15 idea chat, picked Tue Dec 15):
   - The Shortest Day of the Year Isn't the Coldest. Here's Why
 
 Scripts sent Dec 16, 2026 (Dec 16 idea chat):
-- Shorts, waiting for voiceover:
-  - NASA Just Made a Star Disappear (Roman coronagraph)
-  - Even Hubble Can't See Through This Cloud (Northern Coalsack frEGGs)
-  - Life on Another Planet Could Be a False Alarm (TRAPPIST-1)
-  - The Planet Parade After Christmas (must post by Fri 12/25 or Sat 12/26)
-  - Starship Just Moved to Florida
-  - Does It Lightning on Venus?
-  - Atomic Clocks Could Hear Black Holes Collide
-  - 2026 in Space in 50 Seconds (post Dec 30/31)
+- Matthew, Dec 28, 2026: keep only "2026 in Space in 50 Seconds" and "Does It Lightning on Venus?" (both rewritten, see Dec 28 below). SCRAPPED (don't remind, don't pitch again unless he asks): NASA Just Made a Star Disappear, Even Hubble Can't See Through This Cloud, Life on Another Planet Could Be a False Alarm, The Planet Parade After Christmas, Starship Just Moved to Florida, Atomic Clocks Could Hear Black Holes Collide.
 - Dec 16: the 9 older waiting Short scripts were rewritten and re-sent as .txt (earlier .txt files unreachable); Matthew recorded from the Dec 16 versions.
 
 Scripts sent Dec 23, 2026 (Dec 23 idea chat; .txt copies saved in `studio/scripts/2026-12-23/`, so re-send those instead of rewriting):
 - Shorts, waiting for voiceover: none (all six received Dec 23, see Received). All queued at these times (CT):
   - Apollo 8 Earthrise Thu 12/24 17:00 (3rd post that day, OK'd by him Dec 23) · New Year's 185 miles Thu 12/31 17:00 · Bennu Fri 1/1 12:00 · Hubble Mon 1/4 12:00 · Solar wind Tue 1/5 12:00 · Alaknanda Wed 1/6 12:00
 - Wed 12/30 17:00 is kept open for "2026 in Space in 50 Seconds".
+
+Scripts sent Dec 28, 2026 (Dec 28 idea chat; .txt copies in `studio/scripts/2026-12-28/`, long-form with headings in its `long/` folder; re-send those instead of rewriting):
+- Shorts, waiting for voiceover (suggested slots, CT):
+  - The Space Station Is Running on One Cooling Loop (NEWS: Tue 12/29 or Wed 12/30, 3rd post OK; re-check the latest spacewalk result before posting)
+  - 2026 in Space in 50 Seconds (Wed 12/30 17:00; must post by Thu 12/31)
+  - Voyager 1 Went Silent for 35 Days (NEWS: Wed 12/30 or Thu 12/31, 3rd post OK)
+  - Quadrantids / Deleted Constellation (Fri 1/1 17:00; must post before Sun 1/3 night)
+  - That Bright Light Before Sunrise (Venus) (Sat 1/2 12:00; must post before Sun 1/3 morning)
+  - NASA Rolled Out a Moon Rocket With No Top (Tue 1/5 17:00; must post before the Jan 6 tanking test)
+  - The Astronaut Covered in Frozen Ammonia (Wed 1/6 17:00)
+  - The Moon Has Been Keeping a Diary of Exploding Stars (Thu 1/7 12:00)
+  - This Tiny Animal Could Last 1,000 Years on Mars (Thu 1/7 17:00)
+  - A Company Wants to Sell Sunlight at Night (Fri 1/8 12:00)
+  - Does It Lightning on Venus? (Mon 1/11 12:00)
+- Long-form, waiting for voiceover (suggested slots, CT):
+  - Everything Happening in Space in 2027 (Mon 1/4 15:00)
+  - SpaceX Finally Caught the Whole Rocket. Now What? (Fri 1/8 15:00)
+  - The Moon Is Hiding Our History (Tue 1/12 15:00)
+  - The Eclipse of the Century Is Coming in 2027 (Fri 1/15 15:00)
 
 ## X (Twitter) news posts — @AncientSkies X account (Matthew, Dec 12, 2026)
 - **News only**: no replies to other accounts, no auto-engagement. Real news always comes first.
