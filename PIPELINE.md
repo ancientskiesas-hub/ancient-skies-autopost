@@ -235,7 +235,7 @@ Scripts sent Dec 28, 2026 (Dec 28 idea chat; .txt copies in `studio/scripts/2026
 - Shorts, NO voiceover needed from Matthew (cloned voice, Dec 28; don't put these in the voiceover reminder). Waiting to be built, suggested slots, CT:
   - The Space Station Is Running on One Cooling Loop: APPROVED, thumbnail in, QUEUED Tue 12/29 12:00 CT (Black Hole Pair moved from that slot to Thu 1/7 12:00 CT)
   - 2026 in Space: APPROVED, thumbnail in, QUEUED Wed 12/30 17:00 CT
-  - Voyager 1 Went Silent for 35 Days (NEWS: Wed 12/30 or Thu 12/31, 3rd post OK; voice approved, thumbnail saved in queue/pending/voyager-silent/, video being built, scene voyager_silent)
+  - Voyager 1 Went Silent for 35 Days (NEWS: Wed 12/30 or Thu 12/31, 3rd post OK; voice approved, thumbnail saved in queue/pending/voyager-silent/, video finished and staged in queue/pending/voyager-silent/, WAITING FOR MATTHEW'S APPROVAL; when he approves, move the folder to queue/approved/2026-12-30-voyager-silent, planned Wed 12/30 14:30 CT)
   - Quadrantids / Deleted Constellation (Fri 1/1 17:00; must post before Sun 1/3 night)
   - That Bright Light Before Sunrise (Venus) (Sat 1/2 12:00; must post before Sun 1/3 morning)
   - NASA Rolled Out a Moon Rocket With No Top (Tue 1/5 17:00; must post before the Jan 6 tanking test)
