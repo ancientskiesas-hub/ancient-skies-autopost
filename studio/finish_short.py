@@ -4,7 +4,7 @@ import sys, subprocess, json, os, glob, shutil
 from playwright.sync_api import sync_playwright
 sc, wav, out = sys.argv[1:4]; T = f'/home/claude/w/ch_{sc}'; shutil.rmtree(T, ignore_errors=True); os.makedirs(T)
 R = '/home/claude/ancient-skies-autopost'; run = lambda *a, **k: subprocess.run(a, check=True, **k)
-run('git', '-C', R, 'fetch', '-q', 'origin', f'+render/{sc}:refs/remotes/origin/render/{sc}')
+subprocess.run(['git', '-C', R, 'fetch', '-q', 'origin', f'+render/{sc}:refs/remotes/origin/render/{sc}'])   # no cloud branch is fine when every chunk was rendered locally into /home/claude/w/ov_<scene>/
 names = subprocess.run(['git', '-C', R, 'ls-tree', '-r', '--name-only', f'origin/render/{sc}'], capture_output=True, text=True).stdout.split()
 for n in sorted(names): open(f'{T}/{os.path.basename(n)}', 'wb').write(subprocess.run(['git', '-C', R, 'show', f'origin/render/{sc}:{n}'], capture_output=True).stdout)
 for o in glob.glob(f'/home/claude/w/ov_{sc}/c*.mp4'): shutil.copy(o, T)   # locally re-rendered chunks win
