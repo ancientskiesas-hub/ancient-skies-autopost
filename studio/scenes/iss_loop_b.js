@@ -1,0 +1,103 @@
+import * as E from '../engine.js';
+import * as K from './dec7_kit.js';
+import { glb, trail, sky } from './short_kit.js';
+import { spaceEnv } from './bh_kit.js';
+import { cloudyEarth } from './orbit_kit.js';
+const { THREE, ramp, ease, easeOut, clamp, lerp, bigText, project } = E;
+const { W, H, GOLD, GLOW, V, tag, pop, credit, blank, photo } = K;
+export const CAPS = 'iss_loop_b';
+
+export async function config(caps) {
+  const T = K.finder(caps);
+  const tFour = T('four'), tSo = T('so how'), tAC = T('ac'), tOut2 = T('space', 7), tFirst = T('first'), tTwo = T('two of'), tKept = T('kept'), tBut = T("but that's"), tNasa = T('nasa'), tBroken = T('the broken'), t780 = T('780'), tFridge = T('about the size'),
+    tEve = T('on christmas'), tSix = T('six'), tStop = T('stop'), tOne = T('one stuck'), tDec = T('so on december'), tThey = T('they used'), tAllen = T('allen'), tLever = T('lever'), tLike = T('like they'), tShelf = T('bookshelf'), tIt = T('it worked'), tOld = T('old pump'), tNew = T('new pump'), tMotor = T('motor'), tEven = T('but even'), tMore = T('one more'), tHook = T('hook up'), tFol = T('follow'),
+    tEnd = caps[caps.length - 1].t1 + 0.5;
+  const shots = [];
+  const B = [0.3, 0.4, 0.93];
+  const ill = (ctx) => credit(ctx, 'Illustration');
+  // an orbit set: blue Earth below, sunlight, reflections. Real-size metres.
+  // cloudy ocean below; whites kept below clipping
+  const orbit = async (path, o = {}) => { const s = await K.orbitScene(path, { earthR: 3000, earthY: -3300, ...o }); s.scene.remove(s.earth); const e = await cloudyEarth({ radius: 3000, sun: o.sunDir, cloud: 1.0 }); e.position.set(0, o.earthY ?? -3300, 0); e.rotation.set(...(o.spin || [0, 0, -1])); e.userData.clouds.scale.setScalar(1.0003 / 1.004); s.scene.add(e); s.earth = e;
+    s.scene.traverse((c) => { if (c.isDirectionalLight && c.castShadow) c.intensity = 2.7; }); s.scene.environmentIntensity = .75; return s; };
+  const IM = { a: await E.img('tex/real/iss_pump_kutryk1.jpg'), b: await E.img('tex/real/iss_pump_kutryk2.jpg') };
+  const tone = (o, n) => { if (/white_paint/.test(n)) { o.material.color.setRGB(.5, .51, .53); o.material.roughness = .5; } if (/mli_blanket/.test(n)) { o.material.color.setRGB(.46, .47, .5); o.material.roughness = .62; } if (/steel|alu/.test(n)) o.material.roughness = .36; };
+  // the pump sitting on a truss bay (so nothing floats)
+  async function pumpOnTruss(scene, { x = 0, y = 0, z = 0, bay = 5 } = {}) {
+    const g = new THREE.Group(); const al = new THREE.MeshStandardMaterial({ color: 0xb9bcc2, metalness: .85, roughness: .34 }), wh = new THREE.MeshStandardMaterial({ color: 0xb4b6bb, metalness: .15, roughness: .5 }), mli = new THREE.MeshStandardMaterial({ color: 0xc9ccd2, metalness: .75, roughness: .38 }), yl = new THREE.MeshStandardMaterial({ color: 0xd8960f, roughness: .45 });
+    const add = (geo, m, p, r) => { const o = new THREE.Mesh(geo, m); o.position.set(...p); if (r) o.rotation.set(...r); o.castShadow = o.receiveShadow = true; g.add(o); return o; };
+    const rod = (a, b, r, m) => { const d = V(...b).sub(V(...a)); const o = add(new THREE.CylinderGeometry(r, r, d.length(), 24), m, V(...a).add(V(...b)).multiplyScalar(.5).toArray()); o.quaternion.setFromUnitVectors(V(0, 1, 0), d.clone().normalize()); return o; };
+    const X = 9, y0 = -.82, y1 = -3.2, z0 = 1.0, z1 = -1.9;
+    for (const [yy, zz] of [[y0, z0], [y0, z1], [y1, z0], [y1, z1]]) rod([-X, yy, zz], [X, yy, zz], .085, wh);
+    for (let i = -4; i <= 4; i++) { const xx = i * 2.2; rod([xx, y0, z0], [xx, y1, z0], .06, al); rod([xx, y0, z1], [xx, y1, z1], .06, al); rod([xx, y0, z0], [xx, y0, z1], .06, al); rod([xx, y1, z0], [xx, y1, z1], .06, al); if (i < 4) { rod([xx, y1, z0], [xx + 2.2, y0, z0], .045, al); rod([xx, y0, z1], [xx + 2.2, y0, z0], .04, al); }
+      for (const zz of [z0, z1]) { add(new THREE.SphereGeometry(.13, 32, 20), al, [xx, y0, zz]); add(new THREE.SphereGeometry(.13, 32, 20), al, [xx, y1, zz]); } }
+    add(new THREE.BoxGeometry(2.5, .08, 1.5), wh, [0, -.75, -.1]); for (const s of [-1, 1]) add(new THREE.BoxGeometry(.1, .14, 1.9), al, [s * 1.15, -.8, -.3]);
+    // neighbours: avionics boxes with radiator fins, insulated trays, cable runs, handrails
+    for (const [bx, bw, bh, bd, m] of [[-3.3, 1.9, 1.0, 1.1, wh], [3.4, 1.7, 1.25, 1.2, mli], [-5.8, 1.6, .8, 1.2, mli], [5.9, 1.9, .9, 1.1, wh]]) { add(new THREE.BoxGeometry(bw, bh, bd, 1, 1, 1), m, [bx, y0 + .1 + bh / 2, -.35]); for (let k = 0; k < 14; k++) add(new THREE.BoxGeometry(.018, bh * .82, .05), al, [bx - bw / 2 + .12 + k * (bw - .24) / 13, y0 + .1 + bh / 2, -.35 + bd / 2 + .025]); for (const s of [-1, 1]) add(new THREE.CylinderGeometry(.025, .025, .06, 6), al, [bx + s * (bw / 2 - .08), y0 + .13 + bh, 0]); }
+    const cable = (pts, r, m) => { const o = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => V(...p))), 160, r, 12), m); o.castShadow = o.receiveShadow = true; g.add(o); };
+    const bk = new THREE.MeshStandardMaterial({ color: 0x15161a, roughness: .6 }); for (let k = 0; k < 4; k++) cable([[-8, y0 + .12, .82 - k * .07], [-4, y0 + .14, .86 - k * .07], [-1.6, y0 + .11, .8 - k * .07], [1.6, y0 + .14, .84 - k * .07], [4.5, y0 + .11, .8 - k * .07], [8, y0 + .13, .84 - k * .07]], .028, k % 2 ? bk : mli);
+    for (const bx of [-4.4, -1.9, 2.0, 4.6]) { rod([bx - .5, y0 + .22, 1.12], [bx + .5, y0 + .22, 1.12], .022, yl); for (const s of [-1, 1]) rod([bx + s * .5, y0, 1.05], [bx + s * .5, y0 + .22, 1.12], .02, yl); }
+    const p = await glb('pm_pump', tone); g.add(p); g.position.set(x, y, z); scene.add(g); g.userData.pump = p; return g;
+  }
+  const spaceSet = async ({ sun = V(.55, .5, .75).normalize(), fov = 34 } = {}) => orbit(null, { sunDir: sun, fov });
+  async function lineSet() { const o = await spaceSet({ sun: V(.45, .55, .8).normalize() }); const l = await glb('pm_line', tone); o.scene.add(l); o.sun = o.scene.children.find((c) => c.isDirectionalLight && c.castShadow); if (o.sun) { const c = o.sun.shadow.camera; c.left = c.bottom = -3; c.right = c.top = 3; c.updateProjectionMatrix(); o.sun.shadow.normalBias = .004; }
+    const cl = []; for (const x of [-.95, -.32, .32, .95]) { const c = await glb('pm_clamp'); c.position.set(x, .1, .11); c.userData.x = x; o.scene.add(c); cl.push(c); } return { ...o, line: l, cl }; }
+  const tight = (o, s = 4) => { o.scene.traverse((c) => { if (c.isDirectionalLight && c.castShadow) { const k = c.shadow.camera; k.left = k.bottom = -s; k.right = k.top = s; k.updateProjectionMatrix(); c.shadow.normalBias = .01; } }); };
+  // glowing coolant loop over the station: racetrack through the truss and out along the radiators
+  const loopCurve = (s) => new THREE.CatmullRomCurve3([[s * 2, 3.2, 1], [s * 9, 3.2, 1], [s * 13.5, 2, -2], [s * 14, -.8, -8], [s * 14, -.8, -20], [s * 11, -.8, -23], [s * 7.6, -.8, -20], [s * 7.4, -.8, -8], [s * 6, 1.6, -3], [s * 2.4, 3.2, -1]].map((p) => V(...p)), true);
+  async function loops(scene) { const mk = (s, c) => { const cv = loopCurve(s); const m = new THREE.Mesh(new THREE.TubeGeometry(cv, 400, .34, 14, true), new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: .9, roughness: .4, transparent: true, opacity: .95 })); scene.add(m); const beads = []; for (let i = 0; i < 22; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(.62, 24, 16), new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: c, emissiveIntensity: 1.6 })); scene.add(b); beads.push(b); } return { cv, m, beads, s }; }; return { A: mk(-1, new THREE.Color(0x36b6ff)), B: mk(1, new THREE.Color(0xff4a3a)) }; }
+  const run = (L, ph) => L.beads.forEach((b, i) => b.position.copy(L.cv.getPointAt((((i / L.beads.length) + ph) % 1 + 1) % 1)));
+
+  // A. Hook: the station from above its radiators; one of the two loops goes red
+  shots.push({ t0: 0, t1: tSo - .1, build: async () => { const o = await orbit('assets/iss.glb', { sunDir: V(.5, .7, .5).normalize() }); const L = await loops(o.scene);
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .92, update(lt, dur, t) { const k = ease(lt / dur), a = lerp(2.55, 2.85, k), d = lerp(150, 112, k); o.cam.position.set(Math.sin(a) * d, lerp(88, 72, k), Math.cos(a) * d); o.cam.lookAt(0, -4, -8);
+        run(L.A, t * .06); const q = ramp(t, 2.3, 2.7); run(L.B, Math.min(t, 2.5) * .06); L.B.m.material.color.set(0x36b6ff).lerp(new THREE.Color(0xff3a2a), q); L.B.m.material.emissive.copy(L.B.m.material.color); L.B.m.material.emissiveIntensity = lerp(.9, .55 + .5 * (Math.sin(t * 9) * .5 + .5), q); L.B.beads.forEach((b) => { b.material.emissive.copy(L.B.m.material.color); b.material.emissiveIntensity = lerp(1.6, .5, q); }); },
+      overlay(ctx, lt, dur, t) { bigText(ctx, 'HALF THE COOLING: OUT', W / 2, 1150, { size: 98, color: GOLD, alpha: ramp(t, 2.44, 2.64), pop: pop(t, 2.44), glow: GLOW }); ill(ctx); } }; } });
+  // B. The AC is outside
+  shots.push({ t0: tSo - .1, t1: tFirst - .1, build: async () => { const o = await spaceSet({ sun: V(.6, .55, .6).normalize() }); const g = await pumpOnTruss(o.scene); tight(o, 9);
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .92, update(lt, dur) { const k = ease(lt / dur); o.cam.position.set(lerp(3.2, -2.6, k), lerp(1.7, 2.6, k), lerp(5.6, 9.2, k)); o.cam.lookAt(0, lerp(-.1, -.4, k), 0); },
+      overlay(ctx, lt, dur, t) { tag(ctx, 'The AC', W / 2, 520, ramp(t, tAC, tAC + .2) * (1 - ramp(t, tOut2 - .5, tOut2 - .2)), { size: 44 }); bigText(ctx, 'OUTSIDE IS SPACE', W / 2, 1150, { size: 112, color: GOLD, alpha: ramp(t, tOut2 - .5, tOut2 - .3), pop: pop(t, tOut2 - .5), glow: GLOW }); ill(ctx); } }; } });
+  // C. Two loops, one still running
+  shots.push({ t0: tFirst - .1, t1: tBut - .1, build: async () => { const o = await orbit('assets/iss.glb', { sunDir: V(-.3, .8, .4).normalize() }); const L = await loops(o.scene); L.B.beads.forEach((b) => (b.material.emissiveIntensity = .5));
+    const pa = V(-11, 4, -22), pb = V(11, 4, -22);
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .92, update(lt, dur, t) { const k = ease(lt / dur), a = lerp(3.4, 3.14, k); o.cam.position.set(Math.sin(a) * 96, lerp(78, 70, k), Math.cos(a) * 96); o.cam.lookAt(0, -2, -9); run(L.A, t * .09); run(L.B, .1); L.B.m.material.emissiveIntensity = .55 + .4 * (Math.sin(t * 6) * .5 + .5); },
+      overlay(ctx, lt, dur, t) { const a = project(pa, o.cam), b = project(pb, o.cam); const k = ramp(t, tTwo, tTwo + .3); tag(ctx, 'Loop A', clamp(a.x, 170, W - 170), a.y + 90, k, { size: 40, sub: 'still working', subColor: '#8fdcff' }); tag(ctx, 'Loop B', clamp(b.x, 170, W - 170), b.y + 90, k, { size: 40, sub: 'shut down', subColor: '#ff8a7a' }); ill(ctx); } }; } });
+  // D. Backup gone -> shutting off extras: the station from below, lights of the modules
+  shots.push({ t0: tBut - .1, t1: tBroken - .1, build: async () => { const o = await orbit('assets/iss.glb', { sunDir: V(.8, .25, -.5).normalize() });
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .95, update(lt, dur) { const k = ease(lt / dur), a = lerp(.4, .75, k); o.cam.position.set(Math.sin(a) * 74, lerp(16, 24, k), Math.cos(a) * 74); o.cam.lookAt(0, 0, -4); },
+      overlay(ctx, lt, dur, t) { bigText(ctx, 'NO BACKUP', W / 2, 1150, { size: 130, color: GOLD, alpha: ramp(t, tBut + .3, tBut + .5) * (1 - ramp(t, tNasa - .1, tNasa + .1)), pop: pop(t, tBut + .3), glow: GLOW }); tag(ctx, 'Nonessential equipment: powered down', W / 2, 500, ramp(t, tNasa + .3, tNasa + .6), { size: 38 }); ill(ctx); } }; } });
+  // E. The pump, and a fridge for scale
+  shots.push({ t0: tBroken - .1, t1: tEve - .1, build: async () => { const o = await spaceSet({ sun: V(-.5, .55, .75).normalize() }); const g = await pumpOnTruss(o.scene); tight(o, 7); const f = await glb('pm_fridge'); f.position.set(1.72, -.7, .5); f.rotation.y = -.18; f.traverse((m) => { if (m.isMesh && /fridge_white/.test(m.material.name)) m.material.color.setRGB(.52, .54, .57); }); o.scene.add(f);
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .92, update(lt, dur, t) { const k = ease(lt / dur), q = ease((t - tFridge + .5) / .8); o.cam.position.set(lerp(lerp(-2.4, -1.8, k), .2, q), lerp(1.2, 1.5, q), lerp(lerp(7.0, 6.4, k), 10.4, q)); o.cam.lookAt(lerp(0, .72, q), lerp(-.05, .1, q), 0); const s = easeOut((t - tFridge + .1) / .35); f.visible = s > 0; f.scale.setScalar(Math.max(.001, s)); },
+      overlay(ctx, lt, dur, t) { bigText(ctx, '780 POUNDS', W / 2, 1150, { size: 128, color: GOLD, alpha: ramp(t, t780, t780 + .2) * (1 - ramp(t, tFridge - .1, tFridge + .1)), pop: pop(t, t780), glow: GLOW }); tag(ctx, 'The pump', W / 2, 520, ramp(t, tBroken + .9, tBroken + 1.2) * (1 - ramp(t, tFridge - .3, tFridge)), { size: 42 }); tag(ctx, 'About the size of a big fridge', W / 2, 520, ramp(t, tFridge + .2, tFridge + .5), { size: 38 }); ill(ctx); } }; } });
+  // F. Christmas Eve: a real photo from the repair spacewalks
+  shots.push({ t0: tEve - .1, t1: tSix - .1, build: async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.a, ctx, ease(lt / dur), { fx: IM.a.width * .56, fy: IM.a.height * .5, cx0: IM.a.width * .42, z0: 1.0, z1: 1.14 });
+      tag(ctx, 'Anil Menon (NASA) & Joshua Kutryk (CSA)', W / 2, 330, ramp(t, tEve + .6, tEve + .9), { size: 34, sub: 'pictured: Kutryk' }); credit(ctx, 'Real photo of the pump repair · Image: NASA'); } }) });
+  // G. Six hours... one stuck clamp (macro)
+  shots.push({ t0: tSix - .1, t1: tDec - .1, build: async () => { const o = await lineSet(); o.cl.forEach((c, i) => (c.rotation.x = i < 2 ? -1.25 : 0));
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .9, update(lt, dur, t) { const k = ease((t - tStop) / 1.2); o.cam.position.set(lerp(-.5, .62, k), lerp(.75, .62, k), lerp(4.3, 2.1, k)); o.cam.lookAt(lerp(0, .32, k), lerp(-.35, -.18, k), .15); const j = t > tOne ? Math.sin(t * 38) * .02 * Math.max(0, Math.sin((t - tOne) * 4)) : 0; o.cl[2].rotation.x = j; },
+      overlay(ctx, lt, dur, t) { bigText(ctx, '6 HOURS OUTSIDE', W / 2, 1150, { size: 112, color: '#fff', alpha: ramp(t, tSix, tSix + .2) * (1 - ramp(t, tOne - .2, tOne)), pop: pop(t, tSix) }); bigText(ctx, 'STUCK CLAMP', W / 2, 1150, { size: 136, color: GOLD, alpha: ramp(t, tOne + .3, tOne + .5), pop: pop(t, tOne + .3), glow: GLOW }); ill(ctx); } }; } });
+  // H. December 27: back out (real photo from the repair spacewalks)
+  shots.push({ t0: tDec - .1, t1: tThey - .1, build: async () => ({ ...blank(), bloom: [0, 0, 1], overlay(ctx, lt, dur, t) { photo(IM.b, ctx, ease(lt / dur), { fx: IM.b.width * .36, fy: IM.b.height * .5, cx0: IM.b.width * .5, z0: 1.0, z1: 1.14 });
+      bigText(ctx, 'ROUND TWO', W / 2, 1150, { size: 130, color: GOLD, alpha: ramp(t, tDec + 1.9, tDec + 2.1), pop: pop(t, tDec + 1.9), glow: GLOW }); credit(ctx, 'Real photo of the pump repair · Image: NASA'); } }) });
+  // I. Allen wrench as a lever
+  shots.push({ t0: tThey - .1, t1: tLike - .1, build: async () => { const o = await lineSet(); o.cl.forEach((c, i) => (c.rotation.x = i < 2 ? -1.25 : 0)); const al = await glb('pm_allen'); const pv = new THREE.Group(); pv.add(al); al.scale.setScalar(.62); al.position.set(-.05, .03, 0); o.scene.add(pv);
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .9, update(lt, dur, t) { const k = ease(lt / dur), inn = ease((t - tAllen + .5) / .7), lv = ease((t - tLever + .15) / .55); o.cam.position.set(lerp(1.35, 1.15, k), lerp(.95, .85, k), lerp(2.6, 2.3, k)); o.cam.lookAt(.42, .0, .28); const r = -1.1 * lv; o.cl[2].rotation.x = r; pv.position.set(.32, .1 + Math.sin(-r) * .28, .11 + Math.cos(r) * .28).add(V(lerp(.9, 0, inn), lerp(.4, 0, inn), lerp(.5, 0, inn))); pv.rotation.set(r * .5, -.55, .16 + .42 * lv); },
+      overlay(ctx, lt, dur, t) { bigText(ctx, 'ALLEN WRENCH', W / 2, 1150, { size: 128, color: GOLD, alpha: ramp(t, tAllen, tAllen + .2), pop: pop(t, tAllen), glow: GLOW }); ill(ctx); } }; } });
+  // J. The bookshelf
+  shots.push({ t0: tLike - .1, t1: tIt - .1, build: async () => { const scene = new THREE.Scene(); scene.background = new THREE.Color(0x141a24); const c = K.cam(36, .05, 50); const s = await glb('pm_shelf'); scene.add(s); const al = await glb('pm_allen'); al.scale.setScalar(.26); al.position.set(.3, .05, .62); al.rotation.set(1.45, .5, 0); scene.add(al);
+    scene.environment = spaceEnv(V(.5, .7, .5).normalize(), { fill: .8 }); scene.environmentIntensity = .55; const k0 = new THREE.DirectionalLight(0xffe3bd, 2.6); k0.position.set(3, 4, 4); k0.castShadow = true; k0.shadow.mapSize.set(2048, 2048); Object.assign(k0.shadow.camera, { left: -3, right: 3, top: 3, bottom: -3 }); k0.shadow.normalBias = .01; k0.shadow.radius = 5; scene.add(k0); const lp = new THREE.PointLight(0xffb866, 7, 6, 2); lp.position.set(1.45, 1.5, -.75); scene.add(lp); scene.add(new THREE.HemisphereLight(0xbfd0ff, 0x5a3b22, .6));
+    return { scene, camera: c, bloom: [.25, .5, .92], exposure: 1.0, update(lt, dur) { const k = ease(lt / dur); c.position.set(lerp(.9, .35, k), lerp(1.6, 1.45, k), lerp(5.6, 4.9, k)); c.lookAt(0, .62, -.2); },
+      overlay(ctx, lt, dur, t) { bigText(ctx, 'SAME TOOL', W / 2, 1150, { size: 120, color: GOLD, alpha: ramp(t, tShelf - .2, tShelf), pop: pop(t, tShelf - .2), glow: GLOW }); ill(ctx); } }; } });
+  // K. Old pump out, new pump in, motor spins
+  shots.push({ t0: tIt - .1, t1: tEven - .1, build: async () => { const o = await spaceSet({ sun: V(.55, .55, .75).normalize() }); const g = await pumpOnTruss(o.scene); tight(o, 8); const old = g.userData.pump; old.traverse((m) => { if (m.isMesh) { m.material = m.material.clone(); m.material.color.multiplyScalar(.62); } }); const nw = await glb('pm_pump', tone); g.add(nw); const gl = new THREE.PointLight(0x55c8ff, 0, 4, 2); gl.position.set(.3, -.3, 1.1); g.add(gl); const ring = new THREE.Mesh(new THREE.TorusGeometry(.235, .014, 16, 96, 5.2), new THREE.MeshBasicMaterial({ color: 0x6fd6ff, transparent: true })); ring.rotation.y = Math.PI / 2; ring.position.set(.3, -.3, .62); g.add(ring);
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .92, update(lt, dur, t) { const k = ease(lt / dur), u = ease((t - tOld) / 1.5), n = ease((t - tNew + .3) / 1.0), m = ramp(t, tMotor, tMotor + .4); old.position.set(-u * 5.5, u * 3.4, u * 1.6); old.rotation.z = u * .35; nw.position.set((1 - n) * 5.5, (1 - n) * 3, (1 - n) * 1.4); nw.rotation.z = -(1 - n) * .3; gl.intensity = m * .7; ring.material.opacity = m; ring.rotation.x = t * 14; o.cam.position.set(lerp(-.6, .5, k), lerp(1.6, 1.0, k), lerp(9.4, 6.0, ease((t - tNew - .6) / 1.2))); o.cam.lookAt(0, lerp(.1, -.1, k), 0); },
+      overlay(ctx, lt, dur, t) { const s = (x, a, b) => bigText(ctx, x, W / 2, 1150, { size: 124, color: GOLD, alpha: ramp(t, a, a + .15) * (1 - ramp(t, b - .15, b)), pop: pop(t, a), glow: GLOW }); s('OLD PUMP OUT', tOld, tNew - .05); s('NEW PUMP IN', tNew, tMotor - .05); s('MOTOR: SPINNING', tMotor, 999); ill(ctx); } }; } });
+  // L. Four ammonia lines still to hook up
+  shots.push({ t0: tEven - .1, t1: tFol - .1, build: async () => { const o = await lineSet(); o.cl.forEach((c) => (c.rotation.x = -1.25)); const P = [-.95, -.32, .32, .95].map((x) => V(x, .52, .1));
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .9, update(lt, dur) { const k = ease(lt / dur); o.cam.position.set(lerp(-1.5, .3, k), lerp(.6, .9, k), lerp(5.4, 6.6, k)); o.cam.lookAt(0, -.35, .1); },
+      overlay(ctx, lt, dur, t) { bigText(ctx, 'ONE MORE SPACEWALK', W / 2, 1150, { size: 98, color: '#fff', alpha: ramp(t, tMore, tMore + .2) * (1 - ramp(t, tHook + .1, tHook + .3)), pop: pop(t, tMore) }); bigText(ctx, '4 AMMONIA LINES', W / 2, 1150, { size: 114, color: GOLD, alpha: ramp(t, tHook + .35, tHook + .55), pop: pop(t, tHook + .35), glow: GLOW }); P.forEach((p, i) => { const q = project(p, o.cam), a = ramp(t, tHook + .4 + i * .14, tHook + .55 + i * .14); if (a > 0) { ctx.save(); ctx.globalAlpha = a; ctx.beginPath(); ctx.arc(q.x, q.y, 40, 0, 7); ctx.fillStyle = GOLD; ctx.fill(); ctx.font = '900 46px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#0b0d1c'; ctx.fillText(i + 1, q.x, q.y + 3); ctx.restore(); } }); ill(ctx); } }; } });
+  // M. Out: the station sails on
+  shots.push({ t0: tFol - .1, t1: tEnd, build: async () => { const o = await orbit('assets/iss.glb', { sunDir: V(.7, .3, -.45).normalize() });
+    return { scene: o.scene, camera: o.cam, bloom: B, exposure: .95, update(lt, dur) { const k = ease(lt / dur), a = lerp(.5, .72, k), d = lerp(120, 165, k); o.cam.position.set(Math.sin(a) * d, lerp(34, 52, k), Math.cos(a) * d); o.cam.lookAt(0, lerp(-10, -20, k), 0); }, overlay(ctx) { ill(ctx); } }; } });
+  return { duration: tEnd, shots, captions: caps, hook: 'Half the space station\'s\n*cooling just quit*', xfade: 0.25 };
+}
