@@ -9,8 +9,11 @@ names = subprocess.run(['git', '-C', R, 'ls-tree', '-r', '--name-only', f'origin
 for n in sorted(names): open(f'{T}/{os.path.basename(n)}', 'wb').write(subprocess.run(['git', '-C', R, 'show', f'origin/render/{sc}:{n}'], capture_output=True).stdout)
 for o in glob.glob(f'/home/claude/w/ov_{sc}/c*.mp4'): shutil.copy(o, T)   # locally re-rendered chunks win
 fs = sorted(glob.glob(T + '/c*.mp4')); open(T + '/l.txt', 'w').write(''.join(f"file '{f}'\n" for f in fs)); run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', T + '/l.txt', '-c', 'copy', T + '/v.mp4')
-with sync_playwright() as p:
-    b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']); g = b.new_page(); g.goto(f'http://127.0.0.1:8765/video.html?v={sc}'); g.wait_for_function('window.__sfx || window.err', timeout=300000); sfx = sorted(set(g.evaluate('window.__sfx'))); b.close()
+LB = f'{R}/studio/timing/{sc}_labels.json'   # optional: times when boxed labels pop up (engine.js has no __sfx hook)
+if os.path.exists(LB): sfx = json.load(open(LB))
+else:
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']); g = b.new_page(); g.goto(f'http://127.0.0.1:8765/video.html?v={sc}'); g.wait_for_function('window.__sfx || window.err', timeout=300000); sfx = sorted(set(g.evaluate('window.__sfx'))); b.close()
 S = R + '/studio/sfx/single/'; ev = [[0.0, S + 'Mouse click.wav', -5]] + [[max(0, t - 0.04), S + 'Whoosh (Matthew).wav', -11] for t in sfx]
 json.dump([[t, f.replace(R + '/', ''), g] for t, f, g in ev], open(f'{R}/studio/timing/{sc}_sfx.json', 'w'), indent=0)
 inp = ['-i', T + '/v.mp4', '-i', wav]; fl = ['[1:a]aresample=48000,aformat=channel_layouts=mono[v0]']; lb = ['[v0]']
