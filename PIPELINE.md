@@ -233,14 +233,14 @@ Scripts sent Dec 23, 2026 (Dec 23 idea chat; .txt copies saved in `studio/script
 
 Scripts sent Dec 28, 2026 (Dec 28 idea chat; .txt copies in `studio/scripts/2026-12-28/`, long-form with headings in its `long/` folder; re-send those instead of rewriting):
 - Shorts, NO voiceover needed from Matthew (cloned voice, Dec 28; don't put these in the voiceover reminder). Waiting to be built, suggested slots, CT:
-  - The Space Station Is Running on One Cooling Loop: APPROVED, waiting only for the Gemini thumbnail (or "no thumbnail"). Staged in queue/pending/2026-12-29-space-station-cooling/. Plan: Tue 12/29 12:00 CT, moving 2026-12-29-black-hole-pair to Thu 1/7 12:00 CT
+  - The Space Station Is Running on One Cooling Loop: APPROVED, thumbnail in, QUEUED Tue 12/29 12:00 CT (Black Hole Pair moved from that slot to Thu 1/7 12:00 CT)
   - 2026 in Space: APPROVED, thumbnail in, QUEUED Wed 12/30 17:00 CT
-  - Voyager 1 Went Silent for 35 Days (NEWS: Wed 12/30 or Thu 12/31, 3rd post OK)
+  - Voyager 1 Went Silent for 35 Days (NEWS: Wed 12/30 or Thu 12/31, 3rd post OK; voice approved, thumbnail saved in queue/pending/voyager-silent/, video being built, scene voyager_silent)
   - Quadrantids / Deleted Constellation (Fri 1/1 17:00; must post before Sun 1/3 night)
   - That Bright Light Before Sunrise (Venus) (Sat 1/2 12:00; must post before Sun 1/3 morning)
   - NASA Rolled Out a Moon Rocket With No Top (Tue 1/5 17:00; must post before the Jan 6 tanking test)
   - The Astronaut Covered in Frozen Ammonia (Wed 1/6 17:00)
-  - The Moon Has Been Keeping a Diary of Exploding Stars (Thu 1/7 12:00)
+  - The Moon Has Been Keeping a Diary of Exploding Stars (Mon 1/11 17:00)
   - This Tiny Animal Could Last 1,000 Years on Mars (Thu 1/7 17:00)
   - A Company Wants to Sell Sunlight at Night (Fri 1/8 12:00)
   - Does It Lightning on Venus? (Mon 1/11 12:00)
