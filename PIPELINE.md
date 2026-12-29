@@ -1,6 +1,6 @@
 # Ancient Skies autopost pipeline
 
-Matthew only does two things: **picks/approves** and **records voice**. Everything else runs here.
+Matthew only does two things: **picks/approves** and **records voice for long-form** (Shorts use his cloned voice since Dec 28, 2026). Everything else runs here.
 
 ## The weekly loop
 1. **Ideas (scheduled task)**
@@ -12,7 +12,7 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 3. **Scripts**: written in his tone (laid-back, curious, never know-it-all).
    - Shorts use the short-form-script skill; long-form uses the ancient-skies-script skill.
    - Every script comes with a read-aloud .txt.
-4. **Matthew records** and sends the voiceover.
+4. **Voice**: Matthew records long-form and sends it. Shorts use his cloned voice (see Audio below).
 5. **Build**:
    - Clean the audio: cut flubs and his spoken notes; keep ad-libs; best full take of repeated lines; pauses max ~0.3 s; never clip word ends (studio/audio/*).
    - Always add the Ancient Skies music bed under the cleaned voice: `python studio/audio/add_music.py voice.wav final_audio.wav` (add `--clips clips.json` so the music fades out around real NASA sound clips). Use `final_audio.wav` as the video's audio track.
@@ -68,6 +68,10 @@ Matthew only does two things: **picks/approves** and **records voice**. Everythi
 - Follow card: a Follow button only (no Subscribe), text "Follow for more space videos", appears at exactly 5 seconds, confetti burst when Follow is clicked, never covers text or anything important.
 
 **Audio**
+- **Voice (Matthew, Dec 28, 2026): Shorts use a clone of his own voice; long-form always uses his real recorded voice.**
+  - Shorts no longer wait for a voiceover. Flow: he picks ideas, Claude writes the script, makes the cloned voice, builds the video and sends it for approval. He still approves every video before it's queued.
+  - Build it only from his own recordings, and use it only on his own channels. Re-transcribe every clip and check each word, number and name against the script; regenerate any line that is off.
+  - YouTube lists cloning your own voice for voiceovers as something you don't have to disclose (support.google.com/youtube/answer/14328491, checked Dec 28, 2026). Keep each Short's script and scenes original, so nothing looks mass-produced.
 - Ancient Skies music bed under every voiceover (studio/audio/add_music.py), faded out around real sound clips.
 - Use sound effects where they fit, from his Matty Sound Effects pack in `studio/sfx/`. `studio/sfx/index.json` lists every file plus suggested uses (caption pop-up whoosh, correct ding, incorrect, Fahh meme, cinematic hit, suspense, glitch and so on). Keep them subtle under the voice and don't overuse them.
   - Swoosh sound effect (Matthew, Dec 7, 2026, final): ONLY when a boxed title/label pops up (the hook title box at the start and the boxed info labels like "The original wings · launched from 2000"). No swoosh on scene changes, big headline text, captions, small pointer labels or the Follow card, and no other random sound effects.
@@ -228,7 +232,7 @@ Scripts sent Dec 23, 2026 (Dec 23 idea chat; .txt copies saved in `studio/script
 - Wed 12/30 17:00 is kept open for "2026 in Space in 50 Seconds".
 
 Scripts sent Dec 28, 2026 (Dec 28 idea chat; .txt copies in `studio/scripts/2026-12-28/`, long-form with headings in its `long/` folder; re-send those instead of rewriting):
-- Shorts, waiting for voiceover (suggested slots, CT):
+- Shorts, NO voiceover needed from Matthew (cloned voice, Dec 28; don't put these in the voiceover reminder). Waiting to be built, suggested slots, CT:
   - The Space Station Is Running on One Cooling Loop (NEWS: Tue 12/29 or Wed 12/30, 3rd post OK; re-check the latest spacewalk result before posting)
   - 2026 in Space in 50 Seconds (Wed 12/30 17:00; must post by Thu 12/31)
   - Voyager 1 Went Silent for 35 Days (NEWS: Wed 12/30 or Thu 12/31, 3rd post OK)
