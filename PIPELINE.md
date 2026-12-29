@@ -233,8 +233,8 @@ Scripts sent Dec 23, 2026 (Dec 23 idea chat; .txt copies saved in `studio/script
 
 Scripts sent Dec 28, 2026 (Dec 28 idea chat; .txt copies in `studio/scripts/2026-12-28/`, long-form with headings in its `long/` folder; re-send those instead of rewriting):
 - Shorts, NO voiceover needed from Matthew (cloned voice, Dec 28; don't put these in the voiceover reminder). Waiting to be built, suggested slots, CT:
-  - The Space Station Is Running on One Cooling Loop (NEWS: Tue 12/29 or Wed 12/30, 3rd post OK; re-check the latest spacewalk result before posting)
-  - 2026 in Space in 50 Seconds (Wed 12/30 17:00; must post by Thu 12/31)
+  - The Space Station Is Running on One Cooling Loop: APPROVED, waiting only for the Gemini thumbnail (or "no thumbnail"). Staged in queue/pending/2026-12-29-space-station-cooling/. Plan: Tue 12/29 12:00 CT, moving 2026-12-29-black-hole-pair to Thu 1/7 12:00 CT
+  - 2026 in Space: APPROVED, thumbnail in, QUEUED Wed 12/30 17:00 CT
   - Voyager 1 Went Silent for 35 Days (NEWS: Wed 12/30 or Thu 12/31, 3rd post OK)
   - Quadrantids / Deleted Constellation (Fri 1/1 17:00; must post before Sun 1/3 night)
   - That Bright Light Before Sunrise (Venus) (Sat 1/2 12:00; must post before Sun 1/3 morning)
