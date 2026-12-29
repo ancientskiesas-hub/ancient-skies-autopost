@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 1973, Skylab astronauts Gerald Carr and Edward Gibson floated outside the station for 3 hours 29 minutes to photograph Comet Kohoutek, a comet seen from above the atmosphere. 🌠\n\n📷 NASA",
+ "image": "image.jpg",
+ "image_alt": "Black-and-white photograph of Comet Kohoutek, a bright glowing head with a faint tail, among short star trails, taken from Skylab in December 1973.",
+ "reply_text": "Source: https://www.nasa.gov/history/50-years-ago-skylab-4-astronauts-push-past-the-one-month-mark/",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "1973: Two astronauts spent 3.5 hours outside Skylab photographing a comet",
+  "highlight": [
+   "comet"
+  ],
+  "slides": [
+   "On December 29, 1973, Skylab 4 astronauts Gerald Carr and Edward Gibson went on a 3 hour 29 minute spacewalk. Part of the job was photographing Comet Kohoutek.",
+   "They also retrieved experiment samples from outside the station. The comet had been discovered by Czech astronomer Luboš Kohoutek, who talked with the crew by video from Mission Control the day before."
+  ],
+  "question": "Have you ever seen a comet with your own eyes?"
+ }
+}
