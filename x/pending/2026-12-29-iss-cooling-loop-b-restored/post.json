@@ -1,0 +1,18 @@
+{
+ "text": "Cooling is back. On a third spacewalk, Anil Menon and Joshua Kutryk hooked up the spare pump's last four fluid lines, and ground teams started it. Cooling Loop B is running normally again after failing Dec. 21. 🛠️\n\n📷 NASA/Anil Menon (Dec. 27 walk)",
+ "image": "image.jpg",
+ "image_alt": "NASA astronaut Anil Menon in his spacesuit, smiling, with his helmet camera and the station's robotic arm behind him, in a selfie taken during the Dec. 27 spacewalk.",
+ "reply_text": "Source: https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Spacewalkers finished the fix: the space station's cooling loop is running again",
+  "highlight": [
+   "cooling loop"
+  ],
+  "slides": [
+   "Anil Menon and Joshua Kutryk connected the last four fluid lines of the spare pump module on their third spacewalk. They also stowed the failed pump on the station's truss.",
+   "Ground teams started the new pump and Cooling Loop B is running normally. Power is being restored to the payloads and systems shut down after it failed on Dec. 21."
+  ],
+  "question": "Would you volunteer for a six-hour spacewalk? Why or why not?"
+ }
+}
