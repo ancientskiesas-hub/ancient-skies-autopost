@@ -114,6 +114,7 @@ Matthew, Dec 7, 2026:
 - Evergreen videos can be spread out into future days; big hard-hitting news goes the same day at the next open slot once approved.
 - Long-form: at most one per day, preferably every other day so they're spaced out; it takes one of the day's two slots.
 - Check queue/approved/ for what's already booked before picking a time.
+- **Standing override for news (Matthew, Dec 28, 2026):** when something newsworthy needs to go out and the day is already full, add it as a 3rd post that day, or move an already queued evergreen video to a later open slot. No need to ask first; tell him what moved. This only covers scheduling: he still approves every video (and its thumbnail) before it is queued. Never move a date-tied video (holiday, sky event) past its date.
 - One-off exception (Matthew, Dec 10, 2026): Thu Dec 10 has 3 posts (Webb moons at 15:30 CT).
 - One-off exception (Matthew, Dec 15, 2026): Tue Dec 15 has 3 posts; Starship Flight 16 goes out at 14:30 CT, the day before its NET Dec 16 launch.
 - One-off exception (Matthew, Dec 23, 2026): Thu Dec 24 has 3 posts; Apollo 8 Earthrise goes out at 17:00 CT.
@@ -157,10 +158,7 @@ For long-form, replace `"video"` with:
 Every scheduled idea run must open with a short reminder listing any picked scripts below whose voiceover hasn't come in yet (long-form and Shorts), including on Mondays and Fridays, until each one is submitted. When a voiceover arrives, move it to "Received". Keep this list current.
 
 Scripts sent Dec 4, 2026 (all in the Dec 4 idea chat):
-- Long-form, waiting for voiceover:
-  - The Milky Way's Sleeping Black Holes
-  - The Monsters at the Dawn of Time
-  - Titan: The Moon NASA Is Sending a Drone To
+- Long-form: none waiting. SCRAPPED by Matthew Dec 28, 2026 (don't remind, don't pitch again unless he asks): The Milky Way's Sleeping Black Holes, The Monsters at the Dawn of Time, Titan: The Moon NASA Is Sending a Drone To.
 - Shorts, waiting for voiceover:
   - (none)
 
@@ -181,9 +179,9 @@ Scripts sent Dec 14, 2026 (Dec 11 idea chat, picked Mon Dec 14):
 - Long-form, waiting for voiceover (scripts sent Dec 14 as docs + .txt):
   - The Longest Night: received Dec 16 (see Received)
   - Voyager: received Dec 16 (see Received)
-  - What NASA Is Really Building at the Moon's South Pole
+  - What NASA Is Really Building at the Moon's South Pole: SCRAPPED by Matthew Dec 28, 2026 (don't remind)
 - Tentative Short slots (confirm at queue time): Algol + Jupiter Fri 12/18, Saturn Sat 12/19, Ursids Mon 12/21 17:00, Europa Clipper Tue 12/22 12:00.
-- Matthew (Dec 16) decided to KEEP the Dec 4 long-form backlog and record it; keep reminding.
+- Matthew (Dec 16) decided to keep the Dec 4 long-form backlog; **reversed Dec 28: all four waiting long-forms are scrapped.**
 
 Scripts sent Dec 14, 2026 (Dec 14 idea chat):
 - Shorts, waiting for voiceover: none (all four received Dec 15, see Received)
