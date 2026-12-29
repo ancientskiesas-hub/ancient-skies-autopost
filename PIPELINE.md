@@ -69,7 +69,7 @@ Matthew only does two things: **picks/approves** and **records voice for long-fo
 
 **Audio**
 - **Voice (Matthew, Dec 28, 2026): Shorts use a clone of his own voice; long-form always uses his real recorded voice.**
-  - Shorts no longer wait for a voiceover. Flow: he picks ideas, Claude writes the script, makes the cloned voice, builds the video and sends it for approval. He still approves every video before it's queued.
+  - Shorts no longer wait for a voiceover. Flow: he picks ideas, Claude writes the script, makes the cloned voice, builds the video and sends it for approval. **He still personally approves every Short before it's queued or posted (repeated by him Dec 28, 2026). Never auto-post a cloned-voice video, whatever the deadline.** He approved the sound of the clone Dec 28.
   - Build it only from his own recordings, and use it only on his own channels. Re-transcribe every clip and check each word, number and name against the script; regenerate any line that is off.
   - YouTube lists cloning your own voice for voiceovers as something you don't have to disclose (support.google.com/youtube/answer/14328491, checked Dec 28, 2026). Keep each Short's script and scenes original, so nothing looks mass-produced.
 - Ancient Skies music bed under every voiceover (studio/audio/add_music.py), faded out around real sound clips.
