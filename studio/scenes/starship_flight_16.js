@@ -10,17 +10,17 @@ export const CAPS = 'starship_flight_16';
 const GOLD = '#FFD84D', GLOW = 'rgba(255,200,80,0.5)';
 const tag = (ctx, text, x, y, a, opt = {}) => label(ctx, text, x, y, { size: 40, alpha: a, ...opt });
 const pop = (t, t0, d = 0.3) => 0.88 + 0.12 * easeOut((t - t0) / d);
-const BASE_Y = K.MOUNT_TOP + 0.7;                         // booster bell exits sit on the mount clamps
+export const BASE_Y = K.MOUNT_TOP + 0.7;                         // booster bell exits sit on the mount clamps
 const SHIP_PIN = 34.1 - 0.35, BOOST_PIN = 64.0 - 0.45, RAIL = 2.53;  // pin heights above each vehicle's base; rail above carriage
-const shipBaseFor = (carY) => carY + RAIL - SHIP_PIN;
-const boostBaseFor = (carY) => carY + RAIL - BOOST_PIN;
+export const shipBaseFor = (carY) => carY + RAIL - SHIP_PIN;
+export const boostBaseFor = (carY) => carY + RAIL - BOOST_PIN;
 
 // golden late-afternoon light (the Nov 14 catch was mid-afternoon)
-const AFTERNOON = { sunDir: V(-0.86, 0.13, -0.48), zen: [0.07, 0.17, 0.44], hor: [1.0, 0.58, 0.3], away: [0.48, 0.55, 0.74], cloudCol: [1.0, 0.68, 0.42], glow: 1.1, clouds: 0.75, groundCol: [0.34, 0.27, 0.19] };
+export const AFTERNOON = { sunDir: V(-0.86, 0.13, -0.48), zen: [0.07, 0.17, 0.44], hor: [1.0, 0.58, 0.3], away: [0.48, 0.55, 0.74], cloudCol: [1.0, 0.68, 0.42], glow: 1.1, clouds: 0.75, groundCol: [0.34, 0.27, 0.19] };
 const SUNSET = { sunDir: V(-0.9, 0.07, -0.42), zen: [0.08, 0.14, 0.34], hor: [1.0, 0.5, 0.22], away: [0.42, 0.42, 0.6], cloudCol: [1.0, 0.5, 0.28], glow: 1.2, clouds: 0.8, groundCol: [0.28, 0.18, 0.12] };
 const DAWN = { sunDir: V(0.7, 0.02, 0.71), zen: [0.06, 0.1, 0.26], hor: [1.0, 0.56, 0.42], away: [0.3, 0.33, 0.5], cloudCol: [1.0, 0.55, 0.5], glow: 0.55, clouds: 0.75, sunK: 0.4, groundCol: [0.16, 0.13, 0.13] };
 
-async function padScene(sky, { fov = 40, sunK = 3.6, sunCol = 0xffc58a, hemi = 0.3, fog = 0.00045 } = {}) {
+export async function padScene(sky, { fov = 40, sunK = 3.6, sunCol = 0xffc58a, hemi = 0.3, fog = 0.00045 } = {}) {
   const scene = new THREE.Scene();
   const cam = new THREE.PerspectiveCamera(fov, E.W / E.H, 0.5, 30000);
   scene.add(K.skyDome(sky));
@@ -35,14 +35,14 @@ async function padScene(sky, { fov = 40, sunK = 3.6, sunCol = 0xffc58a, hemi = 0
   return { scene, cam, oc, sun, base };
 }
 // three sea-level Raptor plumes under the ship (blender coords mapped into the model's frame)
-function shipPlumes(ship, { len = 18, k = 1 } = {}) {
+export function shipPlumes(ship, { len = 18, k = 1 } = {}) {
   const m = ship.children[0]; const out = [];
   for (let i = 0; i < 3; i++) { const a = Math.PI * 2 * i / 3 + 0.3; const p = K.plume({ r0: 0.55, r1: 2.4, len, k });
     p.position.set(Math.cos(a) * 1.05, -0.45, -Math.sin(a) * 1.05); m.add(p); out.push(p);
     const gsp = K.glowSprite(7); gsp.position.copy(p.position).add(V(0, -1.0, 0)); m.add(gsp); out.push(gsp); }
   return out;
 }
-function boosterPlumes(b, { n = 13, len = 26, k = 1 } = {}) {
+export function boosterPlumes(b, { n = 13, len = 26, k = 1 } = {}) {
   const m = b.children[0]; const out = [];
   const rings = [[3, 0.95, 0.3], [10, 2.45, 0.0], [20, 3.85, 0.15]];
   let c = 0;
@@ -51,7 +51,7 @@ function boosterPlumes(b, { n = 13, len = 26, k = 1 } = {}) {
   const gsp = K.glowSprite(14); gsp.material.opacity = 0.7; gsp.position.set(0, -3, 0); m.add(gsp); out.push(gsp);
   return out;
 }
-const setPl = (pl, k, t) => pl.forEach((p) => { if (p.isSprite) { p.material.opacity = k; p.visible = k > 0.01; } else { p.userData.uni.k.value = k; p.userData.uni.t.value = t; p.visible = k > 0.01; } });
+export const setPl = (pl, k, t) => pl.forEach((p) => { if (p.isSprite) { p.material.opacity = k; p.visible = k > 0.01; } else { p.userData.uni.k.value = k; p.userData.uni.t.value = t; p.visible = k > 0.01; } });
 
 export async function config(caps) {
   const tEnd = caps[caps.length - 1].t1 + 0.4;
