@@ -23,6 +23,11 @@ if tok and os.environ.get("FB_PAGE_ID"):
     line("Facebook Page", r.ok, r.json().get("name", r.text[:200]))
 else:
     line("Facebook Page", False, "FB_PAGE_TOKEN / FB_PAGE_ID not set")
+if tok:  # which permissions the Page token has (names only); comments under our own posts need pages_manage_engagement
+    r = requests.get("https://graph.facebook.com/v21.0/debug_token", params={"input_token": tok, "access_token": tok}, timeout=30)
+    scopes = (r.json().get("data") or {}).get("scopes", []) if r.ok else []
+    print("     Facebook permissions:", ", ".join(sorted(scopes)) or f"couldn't read ({r.status_code})")
+    print("     Can comment on own posts:", "yes" if "pages_manage_engagement" in scopes else "NO, pages_manage_engagement is missing")
 if tok and os.environ.get("IG_USER_ID"):
     r = requests.get(f"https://graph.facebook.com/v21.0/{os.environ['IG_USER_ID']}", params={"fields": "username", "access_token": tok}, timeout=30)
     line("Instagram", r.ok, "@" + r.json().get("username", "") if r.ok else r.text[:200])

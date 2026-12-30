@@ -16,11 +16,13 @@ Queue layout (news only, no replies to other accounts):
      "image_alt": "alt text",            # optional
      "video": "clip.mp4",                # optional instead of image: short space-agency clip (MP4 H.264, <=2:20, <=50 MB)
      "gif": "clip.gif",                  # optional instead of image: animated GIF (<=15 MB)
-     "reply_text": "Source: <link>",     # optional, posted as a reply under our own post
+     "thread": [{"text": "why it matters"},          # optional: replies under our own post, in order
+                {"text": "comparison + question?", "image": "thread2.jpg", "image_alt": "..."}],
+     "reply_text": "Source: <link>",     # optional, always posted last in the thread
      "post_at": "2026-12-12T18:00:00Z"}
 After posting, the folder moves to x/posted/ with posted.json (tweet id + time).
 """
-import asyncio, datetime as dt, json, os, pathlib, shutil, sys
+import asyncio, datetime as dt, json, os, pathlib, random, shutil, sys
 from zoneinfo import ZoneInfo
 
 from twikit import Client
@@ -115,19 +117,41 @@ async def main():
                 print("alt text skipped:", e)
         media = [mid]
     tw = await client.create_tweet(text=post["text"], media_ids=media or None)
-    reply_id = None
+    # Thread under our own post (Matthew, Dec 30, 2026): why it matters -> comparison/picture + question -> source last.
+    # The main post is already up, so nothing here may raise (that would post it twice). If one part fails, the later
+    # story parts are skipped but the source link is still tried.
+    prev, thread_ids, thread_error, reply_id = tw.id, [], None, None
+    for i, part in enumerate((post.get("thread") or [])[:4]):
+        await asyncio.sleep(random.uniform(40, 80))
+        try:
+            pm = None
+            if part.get("image") and (folder / part["image"]).exists():
+                mid = await client.upload_media(str(folder / part["image"]), wait_for_completion=True)
+                if part.get("image_alt"):
+                    try:
+                        await client.create_media_metadata(mid, alt_text=part["image_alt"][:1000])
+                    except Exception as e:
+                        print("thread alt text skipped:", e)
+                pm = [mid]
+            r = await client.create_tweet(text=part["text"], media_ids=pm, reply_to=prev)
+            prev = r.id
+            thread_ids.append(r.id)
+        except Exception as e:
+            thread_error = f"part {i + 2}: {type(e).__name__}: {str(e)[:300]}"
+            print(f"thread stopped at {thread_error}")
+            break
     if post.get("reply_text"):
-        await asyncio.sleep(20)
-        try:  # the main post is already up: never let a failed source reply cause a re-post
-            r = await client.create_tweet(text=post["reply_text"], reply_to=tw.id)
+        await asyncio.sleep(random.uniform(20, 40))
+        try:
+            r = await client.create_tweet(text=post["reply_text"], reply_to=prev)
             reply_id = r.id
         except Exception as e:
             print(f"source reply failed: {type(e).__name__}: {e}")
-    return tw.id, reply_id
+    return tw.id, reply_id, thread_ids, thread_error
 
 
 try:
-    tid, rid = asyncio.run(main())
+    tid, rid, thread_ids, thread_error = asyncio.run(main())
 except Exception as e:
     # Any posting error (Matthew, Dec 15, 2026; 226 since Dec 14): wait 10 min and try again instead of holding.
     # Up to 3 automatic retries per post, then it waits for a person (error.txt).
@@ -143,8 +167,12 @@ except Exception as e:
     print(f"FAILED {folder.name}: {type(e).__name__}: {e}")
     sys.exit(1)
 
-(folder / "posted.json").write_text(json.dumps({"tweet_id": tid, "reply_id": rid, "posted_at": now.isoformat(),
-                                                 "url": f"https://x.com/i/status/{tid}"}, indent=1))
+record = {"tweet_id": tid, "reply_id": rid, "posted_at": now.isoformat(), "url": f"https://x.com/i/status/{tid}"}
+if thread_ids:
+    record["thread_ids"] = thread_ids
+if thread_error:
+    record["thread_error"] = thread_error
+(folder / "posted.json").write_text(json.dumps(record, indent=1))
 (folder / "error.txt").unlink(missing_ok=True)
 dest = ROOT / "posted" / folder.name
 dest.parent.mkdir(parents=True, exist_ok=True)

@@ -11,7 +11,7 @@ Uses the same secrets as the Shorts uploader: FB_PAGE_TOKEN, FB_PAGE_ID, IG_USER
 Results go into posted.json ("facebook", "instagram", "meta_errors", "meta_tries"); up to 3 tries per post.
 Instagram fetches the carousel images from the public repo, so the cards are committed and pushed first.
 """
-import datetime as dt, json, os, pathlib, subprocess, sys, time
+import datetime as dt, json, os, pathlib, random, subprocess, sys, time
 
 import requests
 
@@ -170,6 +170,21 @@ def fb_video(path, caption):
     return check(r, "Facebook video").get("id")
 
 
+def fb_comments(obj_id, texts):
+    """Our own comments under our own Facebook post (Matthew, Dec 30, 2026). Returns (ids, error); never raises.
+    Needs the pages_manage_engagement permission on the Page token."""
+    ids = []
+    for t in texts[:3]:
+        time.sleep(random.uniform(25, 50))
+        try:
+            ids.append(check(requests.post(f"{GRAPH}/{obj_id}/comments",
+                                           data={"message": t, "access_token": TOKEN}, timeout=60), "Facebook comment")["id"])
+        except Exception as e:
+            print(f"Facebook comment failed: {e}")
+            return ids, str(e)[:300]
+    return ids, None
+
+
 # ---------------------------------------------------------------- Instagram
 def ig_existing(caption):
     key = caption.strip()[:80]
@@ -273,6 +288,12 @@ def main():
                         rec["facebook"] = fb_photo(folder, caption)
                     else:
                         rec["facebook"] = fb_text(caption)
+                    if post.get("fb_comments"):
+                        # save the post id first, so a crash while commenting can't make the next run post it again
+                        (folder / "posted.json").write_text(json.dumps(rec, indent=1))
+                        rec["fb_comment_ids"], cerr = fb_comments(rec["facebook"], post["fb_comments"])
+                        if cerr:
+                            rec["fb_comment_error"] = cerr
                 else:
                     if (e := ig_existing(ig_caption)):
                         rec["instagram"] = e
