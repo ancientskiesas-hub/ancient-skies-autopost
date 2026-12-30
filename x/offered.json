@@ -865,11 +865,13 @@
  {
   "slug": "2026-12-30-otd-cassini-jupiter-flyby",
   "offered_at": "2026-12-30T19:59:40Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-30T20:55:32Z"
  },
  {
   "slug": "2026-12-30-otd-rxte-launch",
   "offered_at": "2026-12-30T19:59:40Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2026-12-30T20:55:32Z"
  }
 ]
