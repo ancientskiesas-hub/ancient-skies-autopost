@@ -26,6 +26,9 @@ else:
 if tok:  # which permissions the Page token has (names only); comments under our own posts need pages_manage_engagement
     r = requests.get("https://graph.facebook.com/v21.0/debug_token", params={"input_token": tok, "access_token": tok}, timeout=30)
     scopes = (r.json().get("data") or {}).get("scopes", []) if r.ok else []
+    d = (r.json().get("data") or {}) if r.ok else {}
+    exp = d.get("expires_at")
+    print("     Token type:", d.get("type"), "| expires:", "never" if exp == 0 else (__import__("datetime").datetime.utcfromtimestamp(exp).isoformat() + "Z" if exp else "unknown"))
     print("     Facebook permissions:", ", ".join(sorted(scopes)) or f"couldn't read ({r.status_code})")
     print("     Can comment on own posts:", "yes" if "pages_manage_engagement" in scopes else "NO, pages_manage_engagement is missing")
 if tok and os.environ.get("IG_USER_ID"):
