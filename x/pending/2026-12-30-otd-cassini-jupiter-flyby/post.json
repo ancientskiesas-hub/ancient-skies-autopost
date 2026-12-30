@@ -1,0 +1,18 @@
+{
+ "text": "On this day in 2000, Cassini made its closest approach to Jupiter, about 10 million km (6.2 million miles) away, using the giant planet's gravity to slingshot toward Saturn. Over six months it took some 26,000 images of Jupiter and its moons. 🪐\n\n📷 NASA/JPL",
+ "image": "image.jpg",
+ "image_alt": "Cassini true-color mosaic of Jupiter taken in December 2000, showing banded cream, tan and orange clouds and the Great Red Spot near the bottom.",
+ "reply_text": "Source: https://science.nasa.gov/mission/cassini/the-journey/timeline/ and https://science.nasa.gov/missions/cassini/cassini-celebrates-10-years-since-jupiter-encounter/",
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "2000: Cassini swung past Jupiter and took 26,000 pictures on the way to Saturn",
+  "highlight": [
+   "Jupiter"
+  ],
+  "slides": [
+   "On December 30, 2000, Cassini passed Jupiter at about 10 million km (6.2 million miles). The planet's gravity gave the spacecraft a speed boost toward Saturn.",
+   "Over six months, Cassini captured some 26,000 images of Jupiter and its moons. The Galileo spacecraft was still orbiting Jupiter at the time, so the two probes measured the edge of Jupiter's magnetic bubble together."
+  ],
+  "question": "If you could send a probe to any planet next, which would you pick?"
+ }
+}
