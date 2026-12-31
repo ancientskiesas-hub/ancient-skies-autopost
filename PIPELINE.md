@@ -236,8 +236,8 @@ Scripts sent Dec 28, 2026 (Dec 28 idea chat; .txt copies in `studio/scripts/2026
   - The Space Station Is Running on One Cooling Loop: APPROVED, thumbnail in, QUEUED Tue 12/29 12:00 CT (Black Hole Pair moved from that slot to Thu 1/7 12:00 CT)
   - 2026 in Space: APPROVED, thumbnail in, QUEUED Wed 12/30 17:00 CT
   - Voyager 1 Went Silent for 35 Days: APPROVED by Matthew Dec 31, thumbnail in, QUEUED Thu 12/31 14:30 CT (3rd post that day, news override)
-  - Quadrantids / Deleted Constellation (Fri 1/1 17:00; must post before Sun 1/3 night)
-  - That Bright Light Before Sunrise (Venus) (Sat 1/2 12:00; must post before Sun 1/3 morning)
+  - Quadrantids / Deleted Constellation: video finished Dec 31, staged in queue/pending/quadrantids/, WAITING FOR MATTHEW'S APPROVAL + Gemini thumbnail; when both are in, move to queue/approved/2027-01-01-quadrantids (planned Fri 1/1 17:00 CT, backup Sat 1/2 17:00; must post before Sun 1/3 night)
+  - That Bright Light Before Sunrise (Venus): video finished Dec 31, staged in queue/pending/venus-before-sunrise/, WAITING FOR MATTHEW'S APPROVAL + Gemini thumbnail; when both are in, move to queue/approved/2027-01-02-venus-before-sunrise (planned Sat 1/2 12:00 CT; must post before Sun 1/3 morning)
   - NASA Rolled Out a Moon Rocket With No Top (Tue 1/5 17:00; must post before the Jan 6 tanking test)
   - The Astronaut Covered in Frozen Ammonia (Wed 1/6 17:00)
   - The Moon Has Been Keeping a Diary of Exploding Stars (Mon 1/11 17:00)
