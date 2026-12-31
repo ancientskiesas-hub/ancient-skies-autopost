@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://images-assets.nasa.gov/image/0300983/0300983~large.jpg",
+    "title": "History of Hubble Space Telescope (HST)",
+    "credit": "NASA (MSFC)",
+    "date": "2002-12-01",
+    "page": "https://images.nasa.gov/details/0300983",
+    "file": "0300983_large.jpg",
+    "bytes": 321201
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/0400394/0400394~large.jpg",
+    "title": "History of Hubble Space Telescope (HST)",
+    "credit": "NASA (MSFC)",
+    "date": "2004-02-08",
+    "page": "https://images.nasa.gov/details/0400394",
+    "file": "0400394_large.jpg",
+    "bytes": 371727
+  },
+  {
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002156/GSFC_20171208_Archive_e002156~large.jpg",
+    "title": "Light Echo",
+    "credit": "NASA (GSFC)",
+    "date": "2017-12-08",
+    "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002156",
+    "file": "GSFC_20171208_Archive_e002156_large.jpg",
+    "bytes": 618428
+  }
+]
