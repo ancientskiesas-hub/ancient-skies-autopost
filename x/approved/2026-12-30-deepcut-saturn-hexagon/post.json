@@ -1,0 +1,33 @@
+{
+  "text": "Saturn has a giant six-sided wind pattern sitting on its north pole. Nobody built it. It's just wind. 🪐\n\n📷 NASA/JPL-Caltech/SSI/Hampton University (false color)",
+  "image": "image.jpg",
+  "image_alt": "False-color Cassini view looking straight down on the six-sided jet stream at Saturn's north pole, blue inside with pink clouds and a dark round storm at the center.",
+  "thread": [
+    {
+      "text": "Voyager caught the first glimpses of it in the early 1980s. When Cassini got a clear look almost 30 years later, it hadn't lost its shape or moved."
+    },
+    {
+      "text": "For scale: you could line up two Earths side by side across it. If you could hover above one spot on Saturn, would you pick the hexagon or the rings?\n\n📷 NASA/JPL-Caltech/SSI/Cornell",
+      "image": "thread2.jpg",
+      "image_alt": "Cassini view of Saturn and its rings from above, with the hexagon visible around the north pole."
+    }
+  ],
+  "reply_text": "Source: https://science.nasa.gov/mission/cassini/science/saturn/hexagon-in-motion/ and https://www.jpl.nasa.gov/news/saturns-mysterious-hexagon-emerges-from-winter-darkness/",
+  "fb_comments": [
+    "There's a hurricane-like storm spinning right in the middle of it, and its eye is about 50 times the size of a typical hurricane's eye on Earth 🌀",
+    "Be honest, did you know Saturn had a hexagon before today?"
+  ],
+  "card": {
+    "tag": "DEEP CUT",
+    "headline": "Saturn has a six-sided jet stream wide enough to fit two Earths",
+    "highlight": [
+      "six-sided"
+    ],
+    "slides": [
+      "The hexagon is a jet stream circling Saturn's north pole, about 20,000 miles (30,000 km) across. The two Voyager spacecraft first glimpsed it in 1980 and 1981.",
+      "When Cassini photographed it in sunlight decades later, it had the same shape in the same place. One idea for why it lasts: Saturn has no solid ground to break up the wind."
+    ],
+    "question": "Would you rather hover over the hexagon or the rings?"
+  },
+  "post_at": "2026-12-31T00:42:15Z"
+}
