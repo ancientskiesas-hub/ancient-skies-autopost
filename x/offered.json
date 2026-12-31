@@ -883,11 +883,13 @@
   {
     "slug": "2026-12-31-eve-venus-balloon",
     "offered_at": "2026-12-31T19:03:22Z",
-    "status": "offered"
+    "status": "approved",
+    "approved": "2026-12-31T19:05:50Z"
   },
   {
     "slug": "2026-12-31-v838-mon-dimming",
     "offered_at": "2026-12-31T19:03:22Z",
-    "status": "offered"
+    "status": "approved",
+    "approved": "2026-12-31T19:05:50Z"
   }
 ]
