@@ -1,0 +1,30 @@
+{
+  "text": "NASA is funding a Phase II study of a Venus balloon that could refill its own lifting gas. 🎈 The idea: use electrolysis to replace gas lost through tiny pinhole leaks.\n\n📷 NASA (artist's concept)",
+  "image": "image.jpg",
+  "image_alt": "Artist's concept of a large solar-covered airship with a domed garden and a small rocket on top, floating in golden Venus clouds.",
+  "thread": [
+    {
+      "text": "Run the same process in reverse and it works like a fuel cell, which could power the balloon on Venus's night side. One system, two jobs."
+    },
+    {
+      "text": "Phase II will build a technology roadmap, a prototype electrolysis stack made for Venus's conditions, and software that runs it on its own. Would you ride a balloon through Venus's clouds someday?"
+    }
+  ],
+  "reply_text": "Source: https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
+  "fb_comments": [
+    "The team will also work with a separate Venus concept called TOBIAS as part of this study 🪐",
+    "Venus clouds or Mars surface: which would you rather visit?"
+  ],
+  "card": {
+    "tag": "SPACE NEWS",
+    "headline": "NASA funds a Venus balloon that could refill its own lifting gas",
+    "highlight": [
+      "Venus balloon"
+    ],
+    "slides": [
+      "The concept is called EVE, Exploring Venus with Electrolysis. Phase I showed electrolysis could replace buoyant gas a balloon loses through tiny pinholes.",
+      "Run in reverse, the same stack acts as a fuel cell that could give power at night. Phase II will build a prototype and software to run it."
+    ],
+    "question": "Would you ride a balloon through Venus's clouds?"
+  }
+}

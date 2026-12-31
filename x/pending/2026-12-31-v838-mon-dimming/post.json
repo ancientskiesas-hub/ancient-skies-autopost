@@ -1,0 +1,30 @@
+{
+  "text": "The merged star V838 Mon is dimming again. A new study says it entered its deepest dimming since 2006 in late 2025. Here's an archive Hubble view of the dust around it. 🔭\n\n📷 NASA/ESA/Hubble (archive)",
+  "image": "image.jpg",
+  "image_alt": "Hubble image of V838 Monocerotis: a bright red-glowing star at the center of a swirling shell of tan dust lit up by its outburst, with blue stars around it.",
+  "thread": [
+    {
+      "text": "V838 Mon is thought to be what's left of a stellar merger in 2002. The study ties the new dimming to dust blocking its light, set off by a pulsation shock in 2025."
+    },
+    {
+      "text": "It sits about 20,000 light-years away, so the light astronomers study left before humans built cities. Would you rather watch two stars merge, or one explode?"
+    }
+  ],
+  "reply_text": "Source: https://arxiv.org/abs/2606.10981",
+  "fb_comments": [
+    "Astronomers tracked this with spectra from big telescopes including the VLT and the Large Binocular Telescope 🔭",
+    "Have you ever seen a light echo like the glowing shells in this image?"
+  ],
+  "card": {
+    "tag": "SPACE NEWS",
+    "headline": "A star-merger remnant is dimming again, its deepest fade since 2006",
+    "highlight": [
+      "dimming"
+    ],
+    "slides": [
+      "V838 Mon is thought to come from a stellar merger in 2002. In late 2025 it began its deepest dimming since 2006, and dust is blocking its light.",
+      "The new study used light curves and spectra from telescopes like the VLT. It points to a pulsation shock in 2025 as the trigger."
+    ],
+    "question": "Would you rather watch a star merger or a supernova?"
+  }
+}
