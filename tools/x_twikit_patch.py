@@ -13,6 +13,7 @@ from urllib.parse import urljoin
 from twikit.x_client_transaction import transaction as tx
 
 _ENTRY_RE = re.compile(r'https://abs\.twimg\.com/x-web/x-web/entry-client[\w-]*\.js')
+_PAGE_JS_RE = re.compile(r'https://abs\.twimg\.com/[\w./-]+\.js')
 _IMPORT_RE = re.compile(r"""from\s*["'`]([^"'`]+\.js)["'`]""")
 _DYN_RE = re.compile(r"import\(`([^`]+\.js)`\)\.then\(e=>e\.default\(\)\)")
 _INDEX_RE = re.compile(r""",(\d+):["']ondemand\.s["']""")
@@ -29,15 +30,20 @@ def _indices(js):
 
 
 async def _xweb_indices(page, session, headers):
+    mods = []
+    # Dec 31, 2026: the page now lists startup-*.js files directly (no entry-client-*.js), so look at those first
+    mods += [u for u in dict.fromkeys(_PAGE_JS_RE.findall(page)) if "startup-dynamic" in u]
     m = _ENTRY_RE.search(page)
-    if not m:
+    if m:
+        entry = m.group(0)
+        entry_js = await _get(session, entry, headers)
+        # modules the entry imports statically; the transaction-id code sits in startup-dynamic-*
+        found = [urljoin(entry, p) for p in dict.fromkeys(_IMPORT_RE.findall(entry_js))]
+        found.sort(key=lambda u: "startup-dynamic" not in u)
+        mods += [u for u in found if u not in mods]
+    if not mods:
         return []
-    entry = m.group(0)
-    entry_js = await _get(session, entry, headers)
-    # modules the entry imports statically; the transaction-id code sits in startup-dynamic-*
-    mods = [urljoin(entry, p) for p in dict.fromkeys(_IMPORT_RE.findall(entry_js))]
-    mods.sort(key=lambda u: "startup-dynamic" not in u)
-    for mod_url in mods[:6]:
+    for mod_url in mods[:8]:
         mod = await _get(session, mod_url, headers)
         if "x-client-transaction-id" not in mod:
             continue
