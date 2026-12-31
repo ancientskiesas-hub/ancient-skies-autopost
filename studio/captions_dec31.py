@@ -1,0 +1,12 @@
+"""Captions for the Quadrantids and Venus Shorts (cloned voice; ^ = yellow), aligned to the Whisper word times. Usage: python captions_dec31.py [names]"""
+import json, re, sys, captions as C
+C.TEXT.clear(); C.TEXT.update({
+"quadrantids": """The first ^meteor ^shower of ^2027 is named after a ^constellation that ^doesn't ^exist anymore. It's called the ^Quadrantids, and it peaks this ^Sunday ^night, January ^3rd. Back in ^1795, a French astronomer drew a ^new constellation up near the ^Big ^Dipper. He named it after one of his ^tools, a ^wall ^quadrant. Then in ^1922, astronomers made the official list of ^88, and his ^didn't make the cut. The ^meteors kept the name ^anyway. And here's another ^weird one. Most meteor showers come from ^comets. This one comes from what looks like an ^asteroid, and it might be a comet that ^died. Now, the ^catch. Some showers go for ^days. The strong part of this one only lasts about ^four to ^six ^hours. So for the ^U.S., look from after ^midnight until ^dawn, Monday morning. Get somewhere ^dark, face ^northeast, and give your eyes ^twenty ^minutes. No ^phone. The Moon's just a thin ^sliver, so the sky's gonna be nice and ^dark. And dress ^warm. It's ^January. Follow, and I'll tell you when the ^next one's coming.""",
+"venus_dawn": """If you're up before ^sunrise this weekend, there's a light out there ^brighter than any ^star in the night sky. It's not a ^plane, and it's not a ^drone. It's ^Venus. Look ^southeast about an ^hour before sunrise, and you ^can't miss it. It's around ^13 ^times brighter than ^Sirius, the brightest star we've got at night. So ^why's it so bright? It's wrapped in ^clouds that bounce back about ^three ^quarters of the sunlight that hits them. It's basically a giant ^mirror ^ball. Except those clouds are made of ^sulfuric ^acid. And under them, it's about ^870 ^degrees. So, ^pretty from here. And right now, it's as ^far from the Sun as it gets in our morning sky. It comes up more than ^three ^hours before the Sun does. But here's the ^cool part. Point a small ^telescope at it, and it isn't a ^dot. It's ^half lit, like a tiny ^half ^moon. And ^Sunday morning, January ^3rd, the ^real Moon is hanging out nearby, a thin little ^crescent. Follow, and I'll tell you what to look for ^next.""",
+})
+def spoken(t):
+    t = t.replace('"', '').lower(); m = re.fullmatch(r"([\d,]+)[.?!,]*", t)
+    return [m.group(1).replace(',', '')] if m else [re.sub(r"[^a-z0-9']", '', t)]
+C.spoken = spoken
+if __name__ == '__main__':
+    for n in sys.argv[1:] or C.TEXT: C.build(n)
