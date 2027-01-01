@@ -1,0 +1,30 @@
+{
+ "text": "On this day in 1801, Giuseppe Piazzi spotted a faint moving point of light from Palermo, Sicily. He first reported it as a comet. It was Ceres, the first object of its kind found between Mars and Jupiter. 🔭\n\n📷 NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+ "image": "image.jpg",
+ "image_alt": "A collage of twelve Dawn spacecraft views of Ceres: a color globe with bright spots, craters, a tall pyramid-shaped mountain and bright salt deposits.",
+ "thread": [
+  {
+   "text": "Piazzi lost it after about six weeks, when Ceres slipped into the Sun's glare. Gauss then calculated its orbit from just three of Piazzi's observations, and on Dec. 7, 1801, Franz von Zach found it right where the math said."
+  },
+  {
+   "text": "Astronomers first counted Ceres as a planet. In 2006 it became a dwarf planet, and NASA's Dawn spacecraft went into orbit around it on March 6, 2015. Would you rather visit Ceres or Pluto?"
+  }
+ ],
+ "reply_text": "Source: https://www.jpl.nasa.gov/news/ceres-keeping-well-guarded-secrets-for-215-years/",
+ "fb_comments": [
+  "In a letter, Piazzi said the object lacked the fuzziness of a comet and might be 'something better than a comet, perhaps.' He was right.",
+  "Would you have trusted the math enough to point a telescope where Gauss said to look?"
+ ],
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "A faint moving light in Sicily turned out to be a whole new world",
+  "highlight": [
+   "new world"
+  ],
+  "slides": [
+   "On Jan. 1, 1801, Giuseppe Piazzi spotted Ceres from Palermo and first reported it as a comet. He tracked it for about six weeks before the Sun's glare hid it.",
+   "Gauss calculated its orbit from just three observations, and on Dec. 7, 1801, Franz von Zach found it again. Ceres became a dwarf planet in 2006, and Dawn orbited it from 2015."
+  ],
+  "question": "Would you have trusted the math and pointed the telescope?"
+ }
+}
