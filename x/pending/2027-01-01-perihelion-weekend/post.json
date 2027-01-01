@@ -1,0 +1,30 @@
+{
+ "text": "Earth is closest to the Sun this weekend, about 147.1 million km (91.4 million miles), on Jan. 2–3. Yet it's mid-winter up north. Our seasons come from Earth's 23.4° tilt, not distance. ☀️\n\n📷 NASA/GSFC/SDO",
+ "image": "image.jpg",
+ "image_alt": "The Sun in extreme ultraviolet light from NASA's Solar Dynamics Observatory, glowing gold with bright looping magnetic arcs above active regions.",
+ "thread": [
+  {
+   "text": "Six months from now, around July 5, Earth will be at its farthest: about 152.1 million km from the Sun. That's roughly 5 million km more, or about 3.4%. July is still summer in the north."
+  },
+  {
+   "text": "That 5 million km gap is about 13 times the distance from Earth to the Moon. Small next to the whole trip to the Sun, and not what sets the seasons. Did you think winter meant we were farther away?"
+  }
+ ],
+ "reply_text": "Source: https://www.timeanddate.com/astronomy/perihelion-aphelion-solstice.html",
+ "fb_comments": [
+  "Earth's closest point to the Sun is called perihelion. The farthest point, in early July, is called aphelion.",
+  "Quick poll: did you think winter meant Earth was farther from the Sun?"
+ ],
+ "card": {
+  "tag": "SPACE NEWS",
+  "headline": "Earth is closest to the Sun this weekend, in the middle of winter",
+  "highlight": [
+   "closest to the Sun"
+  ],
+  "slides": [
+   "Around Jan. 2–3, Earth reaches perihelion, about 147.1 million km from the Sun. In early July it will be at aphelion, about 152.1 million km away, roughly 3.4% farther.",
+   "So why is it winter in the north? Seasons come from Earth's 23.4° axial tilt, not from how far we are from the Sun."
+  ],
+  "question": "Did you think winter meant Earth was farther from the Sun?"
+ }
+}
