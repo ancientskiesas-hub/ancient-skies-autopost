@@ -907,6 +907,7 @@
  {
   "slug": "2027-01-01-perihelion-weekend",
   "offered_at": "2027-01-01T20:00:21Z",
-  "status": "offered"
+  "status": "auto_approved",
+  "auto_approved": "2027-01-01T20:58:35Z"
  }
 ]
