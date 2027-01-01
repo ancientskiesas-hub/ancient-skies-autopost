@@ -891,5 +891,10 @@
     "offered_at": "2026-12-31T19:03:22Z",
     "status": "approved",
     "approved": "2026-12-31T19:05:50Z"
+  },
+  {
+    "slug": "2027-01-01-otd-arrokoth-flyby",
+    "offered_at": "2027-01-01T15:56:34Z",
+    "status": "offered"
   }
 ]

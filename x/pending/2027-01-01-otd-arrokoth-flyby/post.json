@@ -1,0 +1,24 @@
+{
+ "text": "On this day in 2019, New Horizons flew past Arrokoth, the most distant object ever explored up close at the time. Here's the team celebrating that day. 🔭\n\n📷 NASA/Bill Ingalls",
+ "image": "image.jpg",
+ "image_alt": "Members of the New Horizons team and guests cheering and waving small American flags in an auditorium on New Year's Day 2019.",
+ "thread": [
+  {"text": "Arrokoth is a contact binary: two lobes gently joined, about 22 miles (35 km) end to end. It was the first primordial contact binary explored up close, and its surface is red, likely from organic compounds called tholins."},
+  {"text": "New Horizons passed about 2,200 miles (3,500 km) away, and the first images took more than six hours to reach Earth at light speed. Would you wait six hours for a photo like that?"}
+ ],
+ "reply_text": "Source: https://newhorizons.jhuapl.edu/Arrokoth/Arrokoth.php",
+ "fb_comments": [
+  "Arrokoth means 'sky' in the Powhatan/Algonquin language. Before it was officially named in 2019, the team nicknamed it Ultima Thule.",
+  "If you got to name a world at the edge of the solar system, what would you call it?"
+ ],
+ "card": {
+  "tag": "ON THIS DAY",
+  "headline": "New Horizons flew past the most distant world ever explored up close",
+  "highlight": ["most distant"],
+  "slides": [
+   "On Jan. 1, 2019, New Horizons passed Arrokoth about 3,500 km away. It is a red contact binary about 35 km long, made of two joined lobes.",
+   "The first images took more than six hours to reach Earth, even at the speed of light. Arrokoth means 'sky' in the Powhatan/Algonquin language."
+  ],
+  "question": "What would you name a world at the edge of the solar system?"
+ }
+}
